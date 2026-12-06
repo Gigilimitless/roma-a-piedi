@@ -154,7 +154,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribu
 const FitC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomUtil.create("div","leaflet-bar"),a=L.DomUtil.create("a","fitc",d);a.href="#";a.textContent="ALL";a.title="Fit all stops";a.setAttribute("role","button");L.DomEvent.on(a,"click",e=>{L.DomEvent.preventDefault(e);fitTo(P.filter(vis))});L.DomEvent.disableClickPropagation(d);return d}});
 map.addControl(new FitC());
 const lines={};Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(map));
-const marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{sel=p.i;renderCard();draw()});return m});
+const marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{touched=true;sel=p.i;renderCard();draw()});return m});
 function icon(p){const on=p.i===sel,sn=!!seen[p.i],r=on?30:24;
  return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--ok)":zc(p.z)}">${sn?"✓":p.no}${p.must&&!sn?"<i>★</i>":""}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
 function draw(){
@@ -169,7 +169,7 @@ function renderCard(){
  <h2>${esc(p.n)}</h2><p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>
  <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Route to</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${seen[p.i]?"isseen":""}">${seen[p.i]?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
  $("seenB").onclick=()=>toggle(p.i);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
-function step(d){let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
+function step(d){touched=true;let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
 function toggle(i){seen[i]=!seen[i];if(!seen[i])delete seen[i];save();renderCard();renderList();draw()}
 
 // list
@@ -190,6 +190,10 @@ function setTab(t){const m=t==="map";$("mapView").hidden=!m;Lv.hidden=m;$("tabMa
 $("tabMap").onclick=()=>setTab("map");$("tabList").onclick=()=>setTab("list");
 
 renderChips();renderList();renderCard();draw();fitTo(P);
+// refit once the box has its real size (it can be 0 or small at load), until the user pans
+let touched=false;map.on("dragstart",()=>touched=true);
+const ro=new ResizeObserver(()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});ro.observe($("map"));
+window.addEventListener("load",()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});
 try{if(localStorage.getItem("ro-tab")==="list")setTab("list")}catch(e){}
 }
 </script>
