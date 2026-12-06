@@ -81,7 +81,7 @@ ol{list-style:none;margin:0;padding:0}
 </style></head>
 <body>
 <div class="wrap">
-<header><h1>Roma a Piedi</h1><p class="sub">One big loop from Hotel Tempio di Pallade: 28 stops, ≈22 km, all on foot. About 5 hours of walking, a full day with stops. Everything below can be seen free from the street.</p></header>
+<header><h1>Roma a Piedi</h1><p class="sub">One big loop from Hotel Tempio di Pallade: 25 stops, ≈20 km, all on foot. About 4½ hours of walking, a full day with stops. Everything below can be seen free from the street.</p></header>
 <div class="bar">
 <div class="tabs" role="group" aria-label="View"><button id="tabMap" aria-pressed="true">Map</button><button id="tabList" aria-pressed="false">List</button></div>
 <div class="chips" id="chips" role="group" aria-label="Filter"></div>
@@ -104,7 +104,7 @@ const Z=[
 {id:"B",n:"2 · Antica Roma",k:"≈4 km",i:"Colosseum to the river: the Forum from above, Michelangelo’s piazza, and the oldest bridge in Rome.",go:"From Santa Prassede walk ≈20 min down Via Merulana and Via Labicana to the Colosseum."},
 {id:"C",n:"3 · Centro Storico",k:"≈2.5 km",i:"The baroque knot of lanes and piazzas. Good place for lunch, around Campo de’ Fiori or Navona.",go:"From Isola Tiberina, 10 min through the Ghetto to Largo Argentina."},
 {id:"D",n:"4 · Trevi → Popolo",k:"≈3 km",i:"The fountain, the Steps and the Tridente, up to the old northern gate.",go:"From Sant’Ignazio it’s 5 min east to Trevi."},
-{id:"E",n:"5 · Vaticano & Trastevere",k:"≈6 km + ≈4.5 km home",i:"Across the river to St Peter’s, up the Gianicolo for the view, down into Trastevere for dinner, then the long walk home.",go:"From the Mausoleo, 15 min along the river to Ponte Sant’Angelo.",bk:"Piazza Trilussa → hotel: ≈55 min via Ponte Sisto, the Ghetto, Piazza Venezia and Via Cavour."}];
+{id:"E",n:"5 · Gianicolo & Trastevere",k:"≈4 km + ≈4.5 km home",i:"Over the angels’ bridge, up the Gianicolo for the view across the city, then down into Trastevere for dinner and the walk home.",go:"From the Mausoleo, 15 min along the river to Ponte Sant’Angelo.",bk:"Piazza Trilussa → hotel: ≈55 min via Ponte Sisto, the Ghetto, Piazza Venezia and Via Cavour."}];
 const P=[
 {z:"A",n:"Tempio di Minerva Medica",lat:41.8937,lon:12.5139,d:"Ten-sided brick dome-hall from the 4th century, a garden pavilion long mislabelled a temple of Minerva. It sits on the hotel’s own street.",f:"Free to view from the street."},
 {z:"A",n:"Porta Maggiore",lat:41.8916,lon:12.5156,d:"Massive double-arched gate where two aqueducts crossed the roads into Rome. Look for the odd round-holed tomb of Eurysaces the baker outside.",f:"Free."},
@@ -127,11 +127,8 @@ const P=[
 {z:"D",n:"Via Margutta",lat:41.9078,lon:12.4795,d:"Quiet artists’ lane with ivy courtyards and galleries, a short detour off the crowds.",f:"Free."},
 {z:"D",n:"Piazza del Popolo",lat:41.9108,lon:12.4763,must:1,d:"Grand oval at the old northern gate: Egyptian obelisk, twin churches, and two Caravaggios inside Santa Maria del Popolo.",f:"Square and church free."},
 {z:"D",n:"Mausoleo di Augusto",lat:41.9063,lon:12.4759,d:"The first emperor’s tomb: a huge brick drum sunk below street level, beside the Ara Pacis. Down Via di Ripetta from Popolo.",f:"Exterior free."},
-{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels.",f:"Bridge free. Castle paid."},
-{z:"E",n:"Borgo Pio",lat:41.9040,lon:12.4565,d:"Quiet lane behind the Vatican walls, lined with local lunch spots rather than souvenir stalls.",f:"Free."},
-{z:"E",n:"Via della Conciliazione",lat:41.9017,lon:12.4600,d:"The long 1930s avenue that frames St Peter’s dome ahead of you the whole way.",f:"Free."},
-{z:"E",n:"Piazza San Pietro",lat:41.9022,lon:12.4539,must:1,d:"Bernini’s colonnade wraps the square, with the basilica front and its dome behind.",f:"Square free. Basilica entry free after security. Dome climb paid."},
-{z:"E",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. ≈25 min uphill from St Peter’s along the Passeggiata del Gianicolo. A cannon fires at noon.",f:"Free."},
+{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels. St Peter’s dome is in view from the bridge.",f:"Bridge free. Castle paid."},
+{z:"E",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. From Castel Sant’Angelo it’s ≈30 min: along Via della Lungara, then up Salita di Sant’Onofrio. A cannon fires at noon.",f:"Free."},
 {z:"E",n:"Santa Maria in Trastevere",lat:41.8896,lon:12.4698,must:1,d:"One of Rome’s oldest churches, with a glittering gold apse mosaic and a fountain-centred piazza outside. Dinner is all around it.",f:"Free."},
 {z:"E",n:"Piazza Trilussa",lat:41.8892,lon:12.4707,d:"Fountain, street musicians and Ponte Sisto: the gateway out of Trastevere and the start of the walk home.",f:"Free."}];
 P.forEach((p,i)=>{p.i=i;p.no=i+1});
