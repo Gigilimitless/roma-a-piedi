@@ -42,6 +42,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .mk.on{outline:2px solid var(--ink);outline-offset:3px;font-size:12px}
 .mk i{position:absolute;top:-9px;right:-8px;font-style:normal;font-size:12px;color:var(--accent);text-shadow:0 0 2px var(--surface),0 0 2px var(--surface)}
 .mk b{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 11.5px var(--body);color:var(--ink);background:var(--surface);padding:1px 6px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+.hm{width:30px;height:30px;border-radius:7px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 14px var(--body);border:2px solid var(--surface);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.leg{font-size:.82rem;margin:.25rem 0}.leg b{color:var(--ink)}
 .zl-A{stroke:var(--zA)}.zl-B{stroke:var(--zB)}.zl-C{stroke:var(--zC)}.zl-D{stroke:var(--zD)}.zl-E{stroke:var(--zE)}
 .card{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 .card h2{font:700 1.5rem/1.1 var(--display);margin:.2rem 0 .3rem}
@@ -79,7 +81,7 @@ ol{list-style:none;margin:0;padding:0}
 </style></head>
 <body>
 <div class="wrap">
-<header><h1>Roma a Piedi</h1><p class="sub">A free-sights walking plan in five zones. Everything below can be seen from the street.</p></header>
+<header><h1>Roma a Piedi</h1><p class="sub">Five walks from Hotel Tempio di Pallade (Esquilino), all on foot, door to door. Everything below can be seen free from the street.</p></header>
 <div class="bar">
 <div class="tabs" role="group" aria-label="View"><button id="tabMap" aria-pressed="true">Map</button><button id="tabList" aria-pressed="false">List</button></div>
 <div class="chips" id="chips" role="group" aria-label="Filter"></div>
@@ -90,54 +92,60 @@ ol{list-style:none;margin:0;padding:0}
 </section>
 <section id="listView" hidden></section>
 <div class="notes">
-<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. “Route to” opens Google Maps walking directions from where you are.</p>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The H is the hotel; dotted lines show the order of each walk, door to door. “Walk here” and “Walk home” open Google Maps walking directions from where you are. Distances and times are rough.</p>
 <p>“Free” describes what the stop costs from the street. Ticket rules and fees change, so check locally. Churches ask for covered shoulders and knees.</p>
 </div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
+const HOME={n:"Hotel Tempio di Pallade",a:"Via Giovanni Giolitti 425/427",lat:41.89325,lon:12.51233};
 const Z=[
-{id:"A",n:"Trevi & Spagna",i:"Start near Barberini or Spagna metro. Rome’s two most famous staging posts, then north along the old Corso."},
-{id:"B",n:"Centro Storico",i:"The baroque knot of lanes and piazzas between the Corso and the river. Slow down here."},
-{id:"C",n:"Antica Roma",i:"Capitoline hill, the Forum from above, and the Colosseum. Ancient Rome on foot."},
-{id:"D",n:"Isola & Trastevere",i:"Over the oldest bridge to ivy lanes, mosaics and a hilltop view. Best at sunset into dinner."},
-{id:"E",n:"Vaticano & Borgo",i:"Hadrian’s tomb, the long approach avenue, and the square that ends it."}];
+{id:"A",n:"Esquilino doorstep",k:"≈3.5 km · 1–1.5 h",h:[1,1],i:"A short loop for the arrival afternoon or any evening: Roman ruins and a gate east of the hotel, two mosaic churches to the west.",go:"Head east along Via Giolitti, towards Porta Maggiore: the ruin is a couple of minutes away on the same street.",bk:"Santa Prassede → hotel: ≈15 min down Via Carlo Alberto or past Piazza Vittorio."},
+{id:"B",n:"Antica Roma",k:"≈5 km incl. walk in",h:[1,0],i:"Ancient Rome, from the Colosseum to the river. Flows straight into Centro Storico, so do them as one long day.",go:"Walk ≈25 min west: Via Merulana, then down Via Labicana straight to the Colosseum.",bk:"Carry on: Isola Tiberina → Largo Argentina is 10 min through the Ghetto."},
+{id:"C",n:"Centro Storico",k:"≈2 km + ≈3 km home",h:[0,1],i:"The baroque knot of lanes and piazzas between the Ghetto and the Corso. Slow down here.",go:"Continue from Isola Tiberina via the Ghetto.",bk:"Sant’Ignazio → hotel: ≈40 min via Via del Corso, Via Nazionale and Santa Maria Maggiore. Trevi is 5 min off this route if you have legs left."},
+{id:"D",n:"Trevi → Popolo",k:"≈9 km round trip",h:[1,1],i:"West over the Quirinale to Trevi, then north through the Tridente to the old northern gate.",go:"Walk ≈35 min: Santa Maria Maggiore, Via Panisperna, Via Nazionale, down to Trevi. Get there early for space at the fountain.",bk:"Mausoleo → hotel: ≈50 min. Via del Corso to Piazza Venezia, then Via Cavour back up the Esquiline."},
+{id:"E",n:"Vaticano & Trastevere",k:"≈14 km · the big day",h:[1,1],i:"The long one: across the centre to the Vatican, up the Gianicolo for sunset, down into Trastevere for dinner.",go:"Walk ≈60 min: Via Cavour, Piazza Venezia, Corso Vittorio Emanuele, then the river to Ponte Sant’Angelo.",bk:"Piazza Trilussa → hotel: ≈55 min. Ponte Sisto, the Ghetto, Piazza Venezia, Via Cavour. A taxi is fair game after dinner."}];
 const P=[
-{z:"A",n:"Fontana di Trevi",lat:41.9009,lon:12.4833,must:1,d:"Baroque fountain that fills an entire palazzo front. Go early or late: midday is a scrum. Coins go over the left shoulder.",f:"Viewing from the piazza was free at last check. Rome has been trialling a small fee for the front basin area, so check."},
-{z:"A",n:"Piazza di Spagna & Spanish Steps",lat:41.9060,lon:12.4823,must:1,d:"135 steps up to Trinità dei Monti, with the Barcaccia fountain at the foot. The top gives a rooftop view at sunset.",f:"Free. Sitting on the steps is not allowed."},
-{z:"A",n:"Via Margutta",lat:41.9078,lon:12.4795,d:"Quiet artists’ lane with ivy courtyards and galleries, a short detour off the crowds.",f:"Free."},
-{z:"A",n:"Piazza del Popolo",lat:41.9108,lon:12.4763,must:1,d:"Grand oval at the old northern gate: Egyptian obelisk, twin churches, and two Caravaggios inside Santa Maria del Popolo.",f:"Square and church free."},
-{z:"A",n:"Mausoleo di Augusto",lat:41.9063,lon:12.4759,d:"The first emperor’s tomb: a huge brick drum sunk below street level, beside the Ara Pacis.",f:"Exterior free."},
-{z:"B",n:"Pantheon",lat:41.8986,lon:12.4769,must:1,d:"Nearly 2,000-year-old temple under the world’s largest unreinforced concrete dome. The oculus lets in a moving shaft of light.",f:"Piazza and portico free. Entry is ticketed for most visitors."},
-{z:"B",n:"Sant’Ignazio",lat:41.8989,lon:12.4802,d:"Plain facade, extraordinary painted ceiling. Stand on the marked disc in the nave to see a flat fresco turn into a dome.",f:"Free."},
-{z:"B",n:"Largo di Torre Argentina",lat:41.8958,lon:12.4768,d:"Sunken Republican temples where Julius Caesar was killed, now also a cat sanctuary.",f:"Free to view from street level."},
-{z:"B",n:"Campo de’ Fiori",lat:41.8956,lon:12.4722,d:"Produce market by day, bars by night, with Giordano Bruno’s hooded statue overseeing it.",f:"Free."},
-{z:"B",n:"Piazza Navona",lat:41.8992,lon:12.4731,must:1,d:"Baroque oval on the footprint of Domitian’s stadium, anchored by Bernini’s Fountain of the Four Rivers.",f:"Free."},
-{z:"C",n:"Piazza Venezia & Vittoriano",lat:41.8946,lon:12.4831,d:"The white marble monument to Italy’s unification dominates the square. The steps and terraces are open to walk.",f:"Monument free to climb. Panoramic lift paid."},
-{z:"C",n:"Piazza del Campidoglio",lat:41.8933,lon:12.4828,must:1,d:"Michelangelo’s hilltop piazza, with a copy of the Marcus Aurelius equestrian statue. Walk round the side to look down on the Forum.",f:"Piazza free. Capitoline Museums paid."},
-{z:"C",n:"Roman Forum viewpoint",lat:41.8925,lon:12.4853,must:1,d:"From the terrace by the Campidoglio or along Via dei Fori Imperiali you can see the Forum’s columns and arches laid out below.",f:"Views from above free. Entry to the site paid."},
-{z:"C",n:"Colosseo",lat:41.8902,lon:12.4922,must:1,d:"Walk the full outer ring. Dusk, when the arches light up, is the best hour.",f:"Exterior free. Interior paid."},
-{z:"C",n:"Arco di Costantino",lat:41.8898,lon:12.4906,d:"Triumphal arch of 315 AD, wedged between the Colosseum and the Palatine hill.",f:"Free."},
-{z:"D",n:"Bocca della Verità",lat:41.8883,lon:12.4813,d:"Stone mask in the porch of Santa Maria in Cosmedin. Legend says it bites the hand of a liar.",f:"Church free. The mask has a short queue."},
-{z:"D",n:"Isola Tiberina",lat:41.8905,lon:12.4786,d:"Boat-shaped island in the river, reached by Ponte Fabricio, the city’s oldest standing bridge (62 BC).",f:"Free."},
-{z:"D",n:"Piazza Trilussa",lat:41.8892,lon:12.4707,d:"Fountain, street musicians and steps down toward Ponte Sisto. The gateway to Trastevere’s lanes.",f:"Free."},
-{z:"D",n:"Santa Maria in Trastevere",lat:41.8896,lon:12.4698,must:1,d:"One of Rome’s oldest churches, with a glittering gold apse mosaic and a fountain-centred piazza outside.",f:"Free."},
-{z:"D",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. A cannon is fired at noon every day.",f:"Free."},
-{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels. Cross at dusk.",f:"Bridge free. Castle paid."},
-{z:"E",n:"Via della Conciliazione",lat:41.9017,lon:12.4600,d:"The long 1930s avenue that frames St Peter’s dome ahead of you the whole way.",f:"Free."},
+{z:"A",n:"Tempio di Minerva Medica",lat:41.8937,lon:12.5139,d:"Ten-sided brick dome-hall from the 4th century, a garden pavilion long mislabelled a temple of Minerva. It sits on the hotel’s own street.",f:"Free to view from the street."},
+{z:"A",n:"Porta Maggiore",lat:41.8916,lon:12.5156,d:"Massive double-arched gate where two aqueducts crossed the roads into Rome. Look for the odd round-holed tomb of Eurysaces the baker outside.",f:"Free."},
+{z:"A",n:"Santa Maria Maggiore",lat:41.8976,lon:12.4986,must:1,d:"One of the four papal basilicas: 5th-century nave mosaics and a gilded coffered ceiling. Pope Francis was buried here in 2025.",f:"Free, after a security check."},
+{z:"A",n:"Santa Prassede",lat:41.8961,lon:12.4983,d:"Small church a minute away that hides the Chapel of San Zeno, the finest Byzantine mosaics in Rome.",f:"Free. Chapel lights may be coin-operated."},
+{z:"B",n:"Colosseo",lat:41.8902,lon:12.4922,must:1,d:"Walk the full outer ring. Dusk, when the arches light up, is the best hour if you reverse this walk.",f:"Exterior free. Interior paid."},
+{z:"B",n:"Arco di Costantino",lat:41.8898,lon:12.4906,d:"Triumphal arch of 315 AD, wedged between the Colosseum and the Palatine hill.",f:"Free."},
+{z:"B",n:"Roman Forum viewpoint",lat:41.8925,lon:12.4853,must:1,d:"Walk Via dei Fori Imperiali: the Forum’s columns and arches are laid out below you on the left.",f:"Views from above free. Entry to the site paid."},
+{z:"B",n:"Piazza Venezia & Vittoriano",lat:41.8946,lon:12.4831,d:"The white marble monument to Italy’s unification dominates the square. The steps and terraces are open to walk.",f:"Monument free to climb. Panoramic lift paid."},
+{z:"B",n:"Piazza del Campidoglio",lat:41.8933,lon:12.4828,must:1,d:"Michelangelo’s hilltop piazza. Walk round the right side of the town hall for the best free view over the Forum.",f:"Piazza free. Capitoline Museums paid."},
+{z:"B",n:"Bocca della Verità",lat:41.8883,lon:12.4813,d:"Stone mask in the porch of Santa Maria in Cosmedin. Legend says it bites the hand of a liar.",f:"Church free. The mask has a short queue."},
+{z:"B",n:"Isola Tiberina",lat:41.8905,lon:12.4786,d:"Boat-shaped island in the river, reached by Ponte Fabricio, the city’s oldest standing bridge (62 BC).",f:"Free."},
+{z:"C",n:"Largo di Torre Argentina",lat:41.8958,lon:12.4768,d:"Sunken Republican temples where Julius Caesar was killed, now also a cat sanctuary.",f:"Free to view from street level."},
+{z:"C",n:"Campo de’ Fiori",lat:41.8956,lon:12.4722,d:"Produce market by day, bars by night, with Giordano Bruno’s hooded statue overseeing it.",f:"Free."},
+{z:"C",n:"Piazza Navona",lat:41.8992,lon:12.4731,must:1,d:"Baroque oval on the footprint of Domitian’s stadium, anchored by Bernini’s Fountain of the Four Rivers.",f:"Free."},
+{z:"C",n:"Pantheon",lat:41.8986,lon:12.4769,must:1,d:"Nearly 2,000-year-old temple under the world’s largest unreinforced concrete dome. The oculus lets in a moving shaft of light.",f:"Piazza and portico free. Entry is ticketed for most visitors."},
+{z:"C",n:"Sant’Ignazio",lat:41.8989,lon:12.4802,d:"Plain facade, extraordinary painted ceiling. Stand on the marked disc in the nave to see a flat fresco turn into a dome.",f:"Free."},
+{z:"D",n:"Fontana di Trevi",lat:41.9009,lon:12.4833,must:1,d:"Baroque fountain that fills an entire palazzo front. Early morning is the only calm hour. Coins go over the left shoulder.",f:"Viewing from the piazza was free at last check. Rome has been trialling a small fee for the front basin area, so check."},
+{z:"D",n:"Piazza di Spagna & Spanish Steps",lat:41.9060,lon:12.4823,must:1,d:"135 steps up to Trinità dei Monti, with the Barcaccia fountain at the foot. Climb them for the rooftop view.",f:"Free. Sitting on the steps is not allowed."},
+{z:"D",n:"Via Margutta",lat:41.9078,lon:12.4795,d:"Quiet artists’ lane with ivy courtyards and galleries, a short detour off the crowds.",f:"Free."},
+{z:"D",n:"Piazza del Popolo",lat:41.9108,lon:12.4763,must:1,d:"Grand oval at the old northern gate: Egyptian obelisk, twin churches, and two Caravaggios inside Santa Maria del Popolo.",f:"Square and church free."},
+{z:"D",n:"Mausoleo di Augusto",lat:41.9063,lon:12.4759,d:"The first emperor’s tomb: a huge brick drum sunk below street level, beside the Ara Pacis. Down Via di Ripetta from Popolo.",f:"Exterior free."},
+{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels.",f:"Bridge free. Castle paid."},
 {z:"E",n:"Borgo Pio",lat:41.9040,lon:12.4565,d:"Quiet lane behind the Vatican walls, lined with local lunch spots rather than souvenir stalls.",f:"Free."},
-{z:"E",n:"Piazza San Pietro",lat:41.9022,lon:12.4539,must:1,d:"Bernini’s colonnade wraps the square, with the basilica front and its dome behind.",f:"Square free. Basilica entry free after security. Dome climb paid."}];
+{z:"E",n:"Via della Conciliazione",lat:41.9017,lon:12.4600,d:"The long 1930s avenue that frames St Peter’s dome ahead of you the whole way.",f:"Free."},
+{z:"E",n:"Piazza San Pietro",lat:41.9022,lon:12.4539,must:1,d:"Bernini’s colonnade wraps the square, with the basilica front and its dome behind.",f:"Square free. Basilica entry free after security. Dome climb paid."},
+{z:"E",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. ≈25 min uphill from St Peter’s along the Passeggiata del Gianicolo. A cannon fires at noon.",f:"Free."},
+{z:"E",n:"Santa Maria in Trastevere",lat:41.8896,lon:12.4698,must:1,d:"One of Rome’s oldest churches, with a glittering gold apse mosaic and a fountain-centred piazza outside. Dinner is all around it.",f:"Free."},
+{z:"E",n:"Piazza Trilussa",lat:41.8892,lon:12.4707,d:"Fountain, street musicians and Ponte Sisto: the gateway out of Trastevere and the start of the walk home.",f:"Free."}];
 P.forEach((p,i)=>{p.i=i;p.no=i+1});
 const zc=z=>`var(--z${z})`;
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
 let filter="all",sel=0,seen={};
-try{seen=JSON.parse(localStorage.getItem("ro-seen")||"{}")||{}}catch(e){}
-const save=()=>{try{localStorage.setItem("ro-seen",JSON.stringify(seen))}catch(e){}};
+try{seen=JSON.parse(localStorage.getItem("ro-seen-v2")||"{}")||{}}catch(e){}
+const save=()=>{try{localStorage.setItem("ro-seen-v2",JSON.stringify(seen))}catch(e){}};
 const vis=p=>filter==="all"||(filter==="must"?p.must:p.z===filter);
 const GQ={"Piazza di Spagna & Spanish Steps":"Scalinata di Trinità dei Monti","Castel & Ponte Sant’Angelo":"Castel Sant’Angelo","Piazza Venezia & Vittoriano":"Altare della Patria","Roman Forum viewpoint":"Via dei Fori Imperiali Belvedere","Gianicolo terrace":"Terrazza del Gianicolo"};
 const q=p=>encodeURIComponent((GQ[p.n]||p.n)+", Roma");
 const gRoute=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`;
+const gHome=`https://www.google.com/maps/dir/?api=1&destination=${HOME.lat},${HOME.lon}&travelmode=walking`;
 const gMap=p=>`https://www.google.com/maps/search/?api=1&query=${q(p)}`;
 const gOsm=p=>`https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
 const gPic=p=>`https://www.google.com/search?tbm=isch&q=${q(p)}`;
@@ -155,19 +163,20 @@ const FitC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomU
 map.addControl(new FitC());
 const lines={};Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(map));
 const marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{touched=true;sel=p.i;renderCard();draw()});return m});
+L.marker([HOME.lat,HOME.lon],{title:HOME.n,zIndexOffset:2000,icon:L.divIcon({className:"",iconSize:[30,30],iconAnchor:[15,15],html:'<div class="hm">H</div>'})}).bindPopup(`<b>${esc(HOME.n)}</b><br>${esc(HOME.a)}<br>Every walk starts and ends here.`).addTo(map);
 function icon(p){const on=p.i===sel,sn=!!seen[p.i],r=on?30:24;
  return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--ok)":zc(p.z)}">${sn?"✓":p.no}${p.must&&!sn?"<i>★</i>":""}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
 function draw(){
- Z.forEach(z=>lines[z.id].setLatLngs(P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon])));
+ Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon]),hm=[HOME.lat,HOME.lon],full=filter!=="must"&&l.length;if(full&&z.h[0])l.unshift(hm);if(full&&z.h[1])l.push(hm);lines[z.id].setLatLngs(l)});
  P.forEach(p=>{const m=marks[p.i];if(vis(p)){m.setIcon(icon(p));m.setZIndexOffset(p.i===sel?1000:0);if(!map.hasLayer(m))m.addTo(map)}else if(map.hasLayer(m))m.remove()})}
-function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds(l.map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
+function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds([...l,HOME].map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
 
 // card
 function renderCard(){
- const p=P[sel],z=Z.find(z=>z.id===p.z);
+ const p=P[sel],z=Z.find(z=>z.id===p.z),zl=P.filter(q=>q.z===p.z),first=zl[0]===p,last=zl[zl.length-1]===p;
  $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
- <h2>${esc(p.n)}</h2><p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>
- <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Route to</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${seen[p.i]?"isseen":""}">${seen[p.i]?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
+ <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>${last?`<p class="leg"><b>Next:</b> ${esc(z.bk)}</p>`:""}
+ <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${seen[p.i]?"isseen":""}">${seen[p.i]?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
  $("seenB").onclick=()=>toggle(p.i);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
 function step(d){touched=true;let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
 function toggle(i){seen[i]=!seen[i];if(!seen[i])delete seen[i];save();renderCard();renderList();draw()}
@@ -178,8 +187,8 @@ function renderList(){
  let o="";
  Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p));if(!l.length)return;
   const done=l.filter(p=>seen[p.i]).length;
-  o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${l.length} stops · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><ol>`;
-  l.forEach(p=>{o+=`<li class="poi${seen[p.i]?" seen":""}"><span class="num">${seen[p.i]?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Route to</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${seen[p.i]?"checked":""}>Seen</label></li>`});
+  o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${esc(z.k)} · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><p class="leg"><b>Out:</b> ${esc(z.go)}</p><p class="leg"><b>After:</b> ${esc(z.bk)}</p><ol>`;
+  l.forEach(p=>{o+=`<li class="poi${seen[p.i]?" seen":""}"><span class="num">${seen[p.i]?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${seen[p.i]?"checked":""}>Seen</label></li>`});
   o+=`</ol></section>`});
  Lv.innerHTML=o}
 Lv.addEventListener("click",e=>{const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});
