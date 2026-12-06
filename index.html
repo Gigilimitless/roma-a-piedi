@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roma a Piedi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#f7f2ea;--surface:#fff;--ink:#231c17;--muted:#6f655b;--line:#e4dccf;--accent:#9c3b24;--accent-ink:#fff;--ok:#2e8b4e;
+--zA:#9c3b24;--zB:#1f6f8b;--zC:#4a5560;--zD:#3f7d3a;--zE:#a07a10;
+--display:"Cormorant Garamond",Georgia,serif;--body:"Work Sans",system-ui,-apple-system,sans-serif;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
+ :root:not([data-theme="light"]) .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}}
+:root[data-theme="dark"]{--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
+:root[data-theme="dark"] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
+.wrap{max-width:900px;margin:0 auto;padding:14px 16px 40px}
+h1{font:700 1.9rem/1 var(--display);margin:0;letter-spacing:-.01em}
+.sub{margin:.3rem 0 0;color:var(--muted);font-size:.88rem}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:1001;background:var(--bg);padding:10px 0;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line);margin-top:8px}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1;font:600 .9rem var(--body);padding:.55rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:500 .8rem var(--body);padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.chip[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#mapView{margin-top:12px}
+.mapbox{position:relative;height:min(48vh,460px);min-height:260px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+#map{width:100%;height:100%;font:12px var(--body)}
+.leaflet-container{background:var(--bg)}
+.leaflet-bar a{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.leaflet-control-attribution{font-size:10px}
+.fitc{font:600 .62rem var(--body)!important;letter-spacing:.04em}
+.mk{position:relative;border-radius:50%;border:2px solid var(--surface);color:#fff;display:grid;place-items:center;font:700 11px var(--body);box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer}
+.mk.on{outline:2px solid var(--ink);outline-offset:3px;font-size:12px}
+.mk i{position:absolute;top:-9px;right:-8px;font-style:normal;font-size:12px;color:var(--accent);text-shadow:0 0 2px var(--surface),0 0 2px var(--surface)}
+.mk b{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 11.5px var(--body);color:var(--ink);background:var(--surface);padding:1px 6px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+.zl-A{stroke:var(--zA)}.zl-B{stroke:var(--zB)}.zl-C{stroke:var(--zC)}.zl-D{stroke:var(--zD)}.zl-E{stroke:var(--zE)}
+.card{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h2{font:700 1.5rem/1.1 var(--display);margin:.2rem 0 .3rem}
+.eyebrow{font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card p{margin:.3rem 0;max-width:65ch}
+.free{font-size:.82rem;color:var(--muted)}
+.free b{color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.links a,.links button{font:600 .8rem var(--body);padding:.45rem .75rem;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--bg);cursor:pointer}
+.links a.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.links button.isseen{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.sp{flex:1}
+#listView{margin-top:14px}
+.zone{margin-top:22px}
+.zone header{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:2px solid var(--zc);padding-bottom:4px}
+.zone h3{font:700 1.4rem var(--display);margin:0}
+.meta{font-size:.78rem;color:var(--muted);white-space:nowrap}
+.intro{color:var(--muted);font-size:.85rem;margin:.4rem 0 .2rem}
+ol{list-style:none;margin:0;padding:0}
+.poi{display:grid;grid-template-columns:30px 1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.num{width:28px;height:28px;border-radius:50%;background:var(--zc);color:#fff;display:grid;place-items:center;font:600 .78rem var(--body)}
+.poi.seen .num{background:var(--ok)}
+.poi.seen .name{color:var(--muted);text-decoration:line-through}
+.name{font-weight:600;margin:0}
+.star{color:var(--accent);font-size:.8rem;margin-left:4px}
+.desc{margin:.15rem 0;font-size:.88rem}
+.acts{display:flex;gap:12px;margin-top:4px;font-size:.8rem;flex-wrap:wrap}
+.acts a,.acts button{color:var(--accent);background:none;border:0;padding:0;font:500 .8rem var(--body);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.seenbox{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.seenbox input{width:20px;height:20px;accent-color:var(--accent)}
+.notes{margin-top:28px;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.notes p{margin:.3rem 0;max-width:70ch}
+.notes a{color:inherit}
+[hidden]{display:none!important}
+</style></head>
+<body>
+<div class="wrap">
+<header><h1>Roma a Piedi</h1><p class="sub">A free-sights walking plan in five zones. Everything below can be seen from the street.</p></header>
+<div class="bar">
+<div class="tabs" role="group" aria-label="View"><button id="tabMap" aria-pressed="true">Map</button><button id="tabList" aria-pressed="false">List</button></div>
+<div class="chips" id="chips" role="group" aria-label="Filter"></div>
+</div>
+<section id="mapView">
+<div class="mapbox"><div id="map" role="region" aria-label="Map of central Rome with numbered stops"></div></div>
+<div class="card" id="card"></div>
+</section>
+<section id="listView" hidden></section>
+<div class="notes">
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. “Route to” opens Google Maps walking directions from where you are.</p>
+<p>“Free” describes what the stop costs from the street. Ticket rules and fees change, so check locally. Churches ask for covered shoulders and knees.</p>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const Z=[
+{id:"A",n:"Trevi & Spagna",i:"Start near Barberini or Spagna metro. Rome’s two most famous staging posts, then north along the old Corso."},
+{id:"B",n:"Centro Storico",i:"The baroque knot of lanes and piazzas between the Corso and the river. Slow down here."},
+{id:"C",n:"Antica Roma",i:"Capitoline hill, the Forum from above, and the Colosseum. Ancient Rome on foot."},
+{id:"D",n:"Isola & Trastevere",i:"Over the oldest bridge to ivy lanes, mosaics and a hilltop view. Best at sunset into dinner."},
+{id:"E",n:"Vaticano & Borgo",i:"Hadrian’s tomb, the long approach avenue, and the square that ends it."}];
+const P=[
+{z:"A",n:"Fontana di Trevi",lat:41.9009,lon:12.4833,must:1,d:"Baroque fountain that fills an entire palazzo front. Go early or late: midday is a scrum. Coins go over the left shoulder.",f:"Viewing from the piazza was free at last check. Rome has been trialling a small fee for the front basin area, so check."},
+{z:"A",n:"Piazza di Spagna & Spanish Steps",lat:41.9060,lon:12.4823,must:1,d:"135 steps up to Trinità dei Monti, with the Barcaccia fountain at the foot. The top gives a rooftop view at sunset.",f:"Free. Sitting on the steps is not allowed."},
+{z:"A",n:"Via Margutta",lat:41.9078,lon:12.4795,d:"Quiet artists’ lane with ivy courtyards and galleries, a short detour off the crowds.",f:"Free."},
+{z:"A",n:"Piazza del Popolo",lat:41.9108,lon:12.4763,must:1,d:"Grand oval at the old northern gate: Egyptian obelisk, twin churches, and two Caravaggios inside Santa Maria del Popolo.",f:"Square and church free."},
+{z:"A",n:"Mausoleo di Augusto",lat:41.9063,lon:12.4759,d:"The first emperor’s tomb: a huge brick drum sunk below street level, beside the Ara Pacis.",f:"Exterior free."},
+{z:"B",n:"Pantheon",lat:41.8986,lon:12.4769,must:1,d:"Nearly 2,000-year-old temple under the world’s largest unreinforced concrete dome. The oculus lets in a moving shaft of light.",f:"Piazza and portico free. Entry is ticketed for most visitors."},
+{z:"B",n:"Sant’Ignazio",lat:41.8989,lon:12.4802,d:"Plain facade, extraordinary painted ceiling. Stand on the marked disc in the nave to see a flat fresco turn into a dome.",f:"Free."},
+{z:"B",n:"Largo di Torre Argentina",lat:41.8958,lon:12.4768,d:"Sunken Republican temples where Julius Caesar was killed, now also a cat sanctuary.",f:"Free to view from street level."},
+{z:"B",n:"Campo de’ Fiori",lat:41.8956,lon:12.4722,d:"Produce market by day, bars by night, with Giordano Bruno’s hooded statue overseeing it.",f:"Free."},
+{z:"B",n:"Piazza Navona",lat:41.8992,lon:12.4731,must:1,d:"Baroque oval on the footprint of Domitian’s stadium, anchored by Bernini’s Fountain of the Four Rivers.",f:"Free."},
+{z:"C",n:"Piazza Venezia & Vittoriano",lat:41.8946,lon:12.4831,d:"The white marble monument to Italy’s unification dominates the square. The steps and terraces are open to walk.",f:"Monument free to climb. Panoramic lift paid."},
+{z:"C",n:"Piazza del Campidoglio",lat:41.8933,lon:12.4828,must:1,d:"Michelangelo’s hilltop piazza, with a copy of the Marcus Aurelius equestrian statue. Walk round the side to look down on the Forum.",f:"Piazza free. Capitoline Museums paid."},
+{z:"C",n:"Roman Forum viewpoint",lat:41.8925,lon:12.4853,must:1,d:"From the terrace by the Campidoglio or along Via dei Fori Imperiali you can see the Forum’s columns and arches laid out below.",f:"Views from above free. Entry to the site paid."},
+{z:"C",n:"Colosseo",lat:41.8902,lon:12.4922,must:1,d:"Walk the full outer ring. Dusk, when the arches light up, is the best hour.",f:"Exterior free. Interior paid."},
+{z:"C",n:"Arco di Costantino",lat:41.8898,lon:12.4906,d:"Triumphal arch of 315 AD, wedged between the Colosseum and the Palatine hill.",f:"Free."},
+{z:"D",n:"Bocca della Verità",lat:41.8883,lon:12.4813,d:"Stone mask in the porch of Santa Maria in Cosmedin. Legend says it bites the hand of a liar.",f:"Church free. The mask has a short queue."},
+{z:"D",n:"Isola Tiberina",lat:41.8905,lon:12.4786,d:"Boat-shaped island in the river, reached by Ponte Fabricio, the city’s oldest standing bridge (62 BC).",f:"Free."},
+{z:"D",n:"Piazza Trilussa",lat:41.8892,lon:12.4707,d:"Fountain, street musicians and steps down toward Ponte Sisto. The gateway to Trastevere’s lanes.",f:"Free."},
+{z:"D",n:"Santa Maria in Trastevere",lat:41.8896,lon:12.4698,must:1,d:"One of Rome’s oldest churches, with a glittering gold apse mosaic and a fountain-centred piazza outside.",f:"Free."},
+{z:"D",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. A cannon is fired at noon every day.",f:"Free."},
+{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels. Cross at dusk.",f:"Bridge free. Castle paid."},
+{z:"E",n:"Via della Conciliazione",lat:41.9017,lon:12.4600,d:"The long 1930s avenue that frames St Peter’s dome ahead of you the whole way.",f:"Free."},
+{z:"E",n:"Borgo Pio",lat:41.9040,lon:12.4565,d:"Quiet lane behind the Vatican walls, lined with local lunch spots rather than souvenir stalls.",f:"Free."},
+{z:"E",n:"Piazza San Pietro",lat:41.9022,lon:12.4539,must:1,d:"Bernini’s colonnade wraps the square, with the basilica front and its dome behind.",f:"Square free. Basilica entry free after security. Dome climb paid."}];
+P.forEach((p,i)=>{p.i=i;p.no=i+1});
+const zc=z=>`var(--z${z})`;
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+let filter="all",sel=0,seen={};
+try{seen=JSON.parse(localStorage.getItem("ro-seen")||"{}")||{}}catch(e){}
+const save=()=>{try{localStorage.setItem("ro-seen",JSON.stringify(seen))}catch(e){}};
+const vis=p=>filter==="all"||(filter==="must"?p.must:p.z===filter);
+const GQ={"Piazza di Spagna & Spanish Steps":"Scalinata di Trinità dei Monti","Castel & Ponte Sant’Angelo":"Castel Sant’Angelo","Piazza Venezia & Vittoriano":"Altare della Patria","Roman Forum viewpoint":"Via dei Fori Imperiali Belvedere","Gianicolo terrace":"Terrazza del Gianicolo"};
+const q=p=>encodeURIComponent((GQ[p.n]||p.n)+", Roma");
+const gRoute=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`;
+const gMap=p=>`https://www.google.com/maps/search/?api=1&query=${q(p)}`;
+const gOsm=p=>`https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
+const gPic=p=>`https://www.google.com/search?tbm=isch&q=${q(p)}`;
+
+function renderChips(){
+ const defs=[{id:"all",l:"All "+P.length},{id:"must",l:"★ Essentials"},...Z.map(z=>({id:z.id,l:z.n,c:zc(z.id)}))];
+ $("chips").innerHTML=defs.map(d=>`<button class="chip" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.c?`<span class="dot" style="background:${d.c}"></span>`:""}${esc(d.l)}</button>`).join("");
+}
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;renderChips();renderList();const v=P.filter(vis);if(v.length&&!vis(P[sel]))sel=v[0].i;renderCard();draw();fitTo(v)});
+
+// map
+const map=L.map("map",{zoomSnap:.5,tap:true}).setView([41.898,12.474],14);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+const FitC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomUtil.create("div","leaflet-bar"),a=L.DomUtil.create("a","fitc",d);a.href="#";a.textContent="ALL";a.title="Fit all stops";a.setAttribute("role","button");L.DomEvent.on(a,"click",e=>{L.DomEvent.preventDefault(e);fitTo(P.filter(vis))});L.DomEvent.disableClickPropagation(d);return d}});
+map.addControl(new FitC());
+const lines={};Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(map));
+const marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{sel=p.i;renderCard();draw()});return m});
+function icon(p){const on=p.i===sel,sn=!!seen[p.i],r=on?30:24;
+ return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--ok)":zc(p.z)}">${sn?"✓":p.no}${p.must&&!sn?"<i>★</i>":""}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
+function draw(){
+ Z.forEach(z=>lines[z.id].setLatLngs(P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon])));
+ P.forEach(p=>{const m=marks[p.i];if(vis(p)){m.setIcon(icon(p));m.setZIndexOffset(p.i===sel?1000:0);if(!map.hasLayer(m))m.addTo(map)}else if(map.hasLayer(m))m.remove()})}
+function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds(l.map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
+
+// card
+function renderCard(){
+ const p=P[sel],z=Z.find(z=>z.id===p.z);
+ $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
+ <h2>${esc(p.n)}</h2><p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>
+ <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Route to</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${seen[p.i]?"isseen":""}">${seen[p.i]?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
+ $("seenB").onclick=()=>toggle(p.i);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
+function step(d){let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
+function toggle(i){seen[i]=!seen[i];if(!seen[i])delete seen[i];save();renderCard();renderList();draw()}
+
+// list
+const Lv=$("listView");
+function renderList(){
+ let o="";
+ Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p));if(!l.length)return;
+  const done=l.filter(p=>seen[p.i]).length;
+  o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${l.length} stops · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><ol>`;
+  l.forEach(p=>{o+=`<li class="poi${seen[p.i]?" seen":""}"><span class="num">${seen[p.i]?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Route to</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${seen[p.i]?"checked":""}>Seen</label></li>`});
+  o+=`</ol></section>`});
+ Lv.innerHTML=o}
+Lv.addEventListener("click",e=>{const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});
+Lv.addEventListener("change",e=>{const c=e.target.closest("[data-seen]");if(c)toggle(+c.dataset.seen)});
+
+// tabs
+function setTab(t){const m=t==="map";$("mapView").hidden=!m;Lv.hidden=m;$("tabMap").setAttribute("aria-pressed",m);$("tabList").setAttribute("aria-pressed",!m);try{localStorage.setItem("ro-tab",t)}catch(e){}if(m)setTimeout(()=>map.invalidateSize(),0)}
+$("tabMap").onclick=()=>setTab("map");$("tabList").onclick=()=>setTab("list");
+
+renderChips();renderList();renderCard();draw();fitTo(P);
+try{if(localStorage.getItem("ro-tab")==="list")setTab("list")}catch(e){}
+}
+</script>
+</body></html>
