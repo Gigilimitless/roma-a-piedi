@@ -2,6 +2,13 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A Piedi</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#9c3b24">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="A Piedi">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
@@ -213,6 +220,7 @@ loadCity(start);
 const ro=new ResizeObserver(()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});ro.observe($("map"));
 window.addEventListener("load",()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});
 if(store.get("ro-tab")==="list")setTab("list");
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 }
 </script>
 </body></html>
