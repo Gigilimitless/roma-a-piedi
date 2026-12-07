@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Roma a Piedi</title>
+<title>A Piedi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
@@ -78,129 +78,141 @@ ol{list-style:none;margin:0;padding:0}
 .notes p{margin:.3rem 0;max-width:70ch}
 .notes a{color:inherit}
 [hidden]{display:none!important}
+.top{display:flex;align-items:center;gap:12px}
+.burger{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;content:""}
+.burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:2000}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(300px,84vw);background:var(--surface);z-index:2001;padding:calc(env(safe-area-inset-top,0px) + 16px) 14px 20px;box-shadow:4px 0 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+.drawer h2{font:700 1.4rem var(--display);margin:0 4px 8px}
+.drawer .lbl{font-size:.72rem;color:var(--muted);margin:8px 4px 2px}
+.city{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font:600 1rem var(--body)}
+.city small{font:400 .78rem var(--body);color:var(--muted)}
+.city[aria-current="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.drawer .close{align-self:flex-end;margin-top:auto;font:600 .85rem var(--body);padding:.5rem .9rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 </style></head>
 <body>
 <div class="wrap">
-<header><h1>Roma a Piedi</h1><p class="sub">One big loop from Hotel Tempio di Pallade: 25 stops, ≈20 km, all on foot. About 4½ hours of walking, a full day with stops. Everything below can be seen free from the street.</p></header>
+<header><div class="top"><button class="burger" id="burger" aria-label="Choose city" aria-expanded="false" aria-controls="drawer"><span></span></button><h1 id="title">A Piedi</h1></div><p class="sub" id="sub"></p></header>
 <div class="bar">
 <div class="tabs" role="group" aria-label="View"><button id="tabMap" aria-pressed="true">Map</button><button id="tabList" aria-pressed="false">List</button></div>
 <div class="chips" id="chips" role="group" aria-label="Filter"></div>
 </div>
 <section id="mapView">
-<div class="mapbox"><div id="map" role="region" aria-label="Map of central Rome with numbered stops"></div></div>
+<div class="mapbox"><div id="map" role="region" aria-label="Map with numbered stops"></div></div>
 <div class="card" id="card"></div>
 </section>
 <section id="listView" hidden></section>
 <div class="notes">
-<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The H is the hotel; the dotted line is the route, in order, door to door. Colours mark the five stretches of the day. “Walk here” and “Walk home” open Google Maps walking directions from where you are. Distances and times are rough.</p>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The H is your base; the dotted line is the route, in order, door to door. Colours mark the five stretches of the day. “Walk here” and “Walk home” open Google Maps walking directions from where you are. Distances and times are rough.</p>
 <p>“Free” describes what the stop costs from the street. Ticket rules and fees change, so check locally. Churches ask for covered shoulders and knees, and many close for a few hours around midday, so you may need to come back to one or two.</p>
 </div></div>
+<div class="scrim" id="scrim" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Cities" hidden><h2>A Piedi</h2><div class="lbl">Your cities</div><div id="cityList"></div><button class="close" id="closeD">Close</button></nav>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="cities/rome.js"></script>
+<script src="cities/naples.js"></script>
 <script>
 {
-const HOME={n:"Hotel Tempio di Pallade",a:"Via Giovanni Giolitti 425/427",lat:41.89325,lon:12.51233};
-const Z=[
-{id:"A",n:"1 · Esquilino",k:"≈3 km",i:"Start early, around 8:00. Warm up on your own doorstep: Roman ruins and a gate east of the hotel, then two mosaic churches west.",go:"Head east along Via Giolitti, towards Porta Maggiore: the ruin is a couple of minutes away on the same street."},
-{id:"B",n:"2 · Antica Roma",k:"≈4 km",i:"Colosseum to the river: the Forum from above, Michelangelo’s piazza, and the oldest bridge in Rome.",go:"From Santa Prassede walk ≈20 min down Via Merulana and Via Labicana to the Colosseum."},
-{id:"C",n:"3 · Centro Storico",k:"≈2.5 km",i:"The baroque knot of lanes and piazzas. Good place for lunch, around Campo de’ Fiori or Navona.",go:"From Isola Tiberina, 10 min through the Ghetto to Largo Argentina."},
-{id:"D",n:"4 · Trevi → Popolo",k:"≈3 km",i:"The fountain, the Steps and the Tridente, up to the old northern gate.",go:"From Sant’Ignazio it’s 5 min east to Trevi."},
-{id:"E",n:"5 · Gianicolo & Trastevere",k:"≈4 km + ≈4.5 km home",i:"Over the angels’ bridge, up the Gianicolo for the view across the city, then down into Trastevere for dinner and the walk home.",go:"From the Mausoleo, 15 min along the river to Ponte Sant’Angelo.",bk:"Piazza Trilussa → hotel: ≈55 min via Ponte Sisto, the Ghetto, Piazza Venezia and Via Cavour."}];
-const P=[
-{z:"A",n:"Tempio di Minerva Medica",lat:41.8937,lon:12.5139,d:"Ten-sided brick dome-hall from the 4th century, a garden pavilion long mislabelled a temple of Minerva. It sits on the hotel’s own street.",f:"Free to view from the street."},
-{z:"A",n:"Porta Maggiore",lat:41.8916,lon:12.5156,d:"Massive double-arched gate where two aqueducts crossed the roads into Rome. Look for the odd round-holed tomb of Eurysaces the baker outside.",f:"Free."},
-{z:"A",n:"Santa Maria Maggiore",lat:41.8976,lon:12.4986,must:1,d:"One of the four papal basilicas: 5th-century nave mosaics and a gilded coffered ceiling. Pope Francis was buried here in 2025.",f:"Free, after a security check."},
-{z:"A",n:"Santa Prassede",lat:41.8961,lon:12.4983,d:"Small church a minute away that hides the Chapel of San Zeno, the finest Byzantine mosaics in Rome.",f:"Free. Chapel lights may be coin-operated."},
-{z:"B",n:"Colosseo",lat:41.8902,lon:12.4922,must:1,d:"Walk the full outer ring. Come back one evening if you can: the arches are lit after dark.",f:"Exterior free. Interior paid."},
-{z:"B",n:"Arco di Costantino",lat:41.8898,lon:12.4906,d:"Triumphal arch of 315 AD, wedged between the Colosseum and the Palatine hill.",f:"Free."},
-{z:"B",n:"Roman Forum viewpoint",lat:41.8925,lon:12.4853,must:1,d:"Walk Via dei Fori Imperiali: the Forum’s columns and arches are laid out below you on the left.",f:"Views from above free. Entry to the site paid."},
-{z:"B",n:"Piazza Venezia & Vittoriano",lat:41.8946,lon:12.4831,d:"The white marble monument to Italy’s unification dominates the square. The steps and terraces are open to walk.",f:"Monument free to climb. Panoramic lift paid."},
-{z:"B",n:"Piazza del Campidoglio",lat:41.8933,lon:12.4828,must:1,d:"Michelangelo’s hilltop piazza. Walk round the right side of the town hall for the best free view over the Forum.",f:"Piazza free. Capitoline Museums paid."},
-{z:"B",n:"Bocca della Verità",lat:41.8883,lon:12.4813,d:"Stone mask in the porch of Santa Maria in Cosmedin. Legend says it bites the hand of a liar.",f:"Church free. The mask has a short queue."},
-{z:"B",n:"Isola Tiberina",lat:41.8905,lon:12.4786,d:"Boat-shaped island in the river, reached by Ponte Fabricio, the city’s oldest standing bridge (62 BC).",f:"Free."},
-{z:"C",n:"Largo di Torre Argentina",lat:41.8958,lon:12.4768,d:"Sunken Republican temples where Julius Caesar was killed, now also a cat sanctuary.",f:"Free to view from street level."},
-{z:"C",n:"Campo de’ Fiori",lat:41.8956,lon:12.4722,d:"Produce market by day, bars by night, with Giordano Bruno’s hooded statue overseeing it.",f:"Free."},
-{z:"C",n:"Piazza Navona",lat:41.8992,lon:12.4731,must:1,d:"Baroque oval on the footprint of Domitian’s stadium, anchored by Bernini’s Fountain of the Four Rivers.",f:"Free."},
-{z:"C",n:"Pantheon",lat:41.8986,lon:12.4769,must:1,d:"Nearly 2,000-year-old temple under the world’s largest unreinforced concrete dome. The oculus lets in a moving shaft of light.",f:"Piazza and portico free. Entry is ticketed for most visitors."},
-{z:"C",n:"Sant’Ignazio",lat:41.8989,lon:12.4802,d:"Plain facade, extraordinary painted ceiling. Stand on the marked disc in the nave to see a flat fresco turn into a dome.",f:"Free."},
-{z:"D",n:"Fontana di Trevi",lat:41.9009,lon:12.4833,must:1,d:"Baroque fountain that fills an entire palazzo front. On this loop you reach it around midday, its busiest hour; only dawn is calm. Coins go over the left shoulder.",f:"Viewing from the piazza was free at last check. Rome has been trialling a small fee for the front basin area, so check."},
-{z:"D",n:"Piazza di Spagna & Spanish Steps",lat:41.9060,lon:12.4823,must:1,d:"135 steps up to Trinità dei Monti, with the Barcaccia fountain at the foot. Climb them for the rooftop view.",f:"Free. Sitting on the steps is not allowed."},
-{z:"D",n:"Via Margutta",lat:41.9078,lon:12.4795,d:"Quiet artists’ lane with ivy courtyards and galleries, a short detour off the crowds.",f:"Free."},
-{z:"D",n:"Piazza del Popolo",lat:41.9108,lon:12.4763,must:1,d:"Grand oval at the old northern gate: Egyptian obelisk, twin churches, and two Caravaggios inside Santa Maria del Popolo.",f:"Square and church free."},
-{z:"D",n:"Mausoleo di Augusto",lat:41.9063,lon:12.4759,d:"The first emperor’s tomb: a huge brick drum sunk below street level, beside the Ara Pacis. Down Via di Ripetta from Popolo.",f:"Exterior free."},
-{z:"E",n:"Castel & Ponte Sant’Angelo",lat:41.9031,lon:12.4663,must:1,d:"Hadrian’s tomb turned papal fortress, reached by Bernini’s bridge of angels. St Peter’s dome is in view from the bridge.",f:"Bridge free. Castle paid."},
-{z:"E",n:"Gianicolo terrace",lat:41.8920,lon:12.4617,must:1,d:"Hilltop terrace with the whole city spread out. From Castel Sant’Angelo it’s ≈30 min: along Via della Lungara, then up Salita di Sant’Onofrio. A cannon fires at noon.",f:"Free."},
-{z:"E",n:"Santa Maria in Trastevere",lat:41.8896,lon:12.4698,must:1,d:"One of Rome’s oldest churches, with a glittering gold apse mosaic and a fountain-centred piazza outside. Dinner is all around it.",f:"Free."},
-{z:"E",n:"Piazza Trilussa",lat:41.8892,lon:12.4707,d:"Fountain, street musicians and Ponte Sisto: the gateway out of Trastevere and the start of the walk home.",f:"Free."}];
-P.forEach((p,i)=>{p.i=i;p.no=i+1});
+const ORDER=["rome","naples"];
+const CITIES=ORDER.map(id=>window.CITIES&&window.CITIES[id]).filter(Boolean);
 const zc=z=>`var(--z${z})`;
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
-let filter="all",sel=0,seen={};
-try{seen=JSON.parse(localStorage.getItem("ro-seen-v2")||"{}")||{}}catch(e){}
-const save=()=>{try{localStorage.setItem("ro-seen-v2",JSON.stringify(seen))}catch(e){}};
+let C,Z,P,HOME,filter="all",sel=0,seen={},touched=false;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const save=()=>store.set("apiedi-seen-"+C.id,JSON.stringify(seen));
 const vis=p=>filter==="all"||(filter==="must"?p.must:p.z===filter);
-const GQ={"Piazza di Spagna & Spanish Steps":"Scalinata di Trinità dei Monti","Castel & Ponte Sant’Angelo":"Castel Sant’Angelo","Piazza Venezia & Vittoriano":"Altare della Patria","Roman Forum viewpoint":"Via dei Fori Imperiali Belvedere","Gianicolo terrace":"Terrazza del Gianicolo"};
-const q=p=>encodeURIComponent((GQ[p.n]||p.n)+", Roma");
+const q=p=>encodeURIComponent(p.n+", "+C.name);
 const gRoute=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`;
-const gHome=`https://www.google.com/maps/dir/?api=1&destination=${HOME.lat},${HOME.lon}&travelmode=walking`;
+const gHome=()=>`https://www.google.com/maps/dir/?api=1&destination=${HOME.lat},${HOME.lon}&travelmode=walking`;
 const gMap=p=>`https://www.google.com/maps/search/?api=1&query=${q(p)}`;
 const gOsm=p=>`https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
 const gPic=p=>`https://www.google.com/search?tbm=isch&q=${q(p)}`;
 
-function renderChips(){
- const defs=[{id:"all",l:"All "+P.length},{id:"must",l:"★ Essentials"},...Z.map(z=>({id:z.id,l:z.n,c:zc(z.id)}))];
- $("chips").innerHTML=defs.map(d=>`<button class="chip" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.c?`<span class="dot" style="background:${d.c}"></span>`:""}${esc(d.l)}</button>`).join("");
-}
-$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;renderChips();renderList();const v=P.filter(vis);if(v.length&&!vis(P[sel]))sel=v[0].i;renderCard();draw();fitTo(v)});
-
-// map
-const map=L.map("map",{zoomSnap:.5,tap:true}).setView([41.898,12.474],14);
+// map scaffolding (shared across cities)
+const map=L.map("map",{zoomSnap:.5}).setView([41.9,12.5],14);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
 const FitC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomUtil.create("div","leaflet-bar"),a=L.DomUtil.create("a","fitc",d);a.href="#";a.textContent="ALL";a.title="Fit all stops";a.setAttribute("role","button");L.DomEvent.on(a,"click",e=>{L.DomEvent.preventDefault(e);fitTo(P.filter(vis))});L.DomEvent.disableClickPropagation(d);return d}});
 map.addControl(new FitC());
-const lines={};Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(map));
-const marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{touched=true;sel=p.i;renderCard();draw()});return m});
-L.marker([HOME.lat,HOME.lon],{title:HOME.n,zIndexOffset:2000,icon:L.divIcon({className:"",iconSize:[30,30],iconAnchor:[15,15],html:'<div class="hm">H</div>'})}).bindPopup(`<b>${esc(HOME.n)}</b><br>${esc(HOME.a)}<br>Every walk starts and ends here.`).addTo(map);
-function icon(p){const on=p.i===sel,sn=!!seen[p.i],r=on?30:24;
+const layer=L.layerGroup().addTo(map);
+let lines={},marks=[];
+map.on("dragstart",()=>touched=true);
+
+function loadCity(id){
+ C=CITIES.find(c=>c.id===id)||CITIES[0];Z=C.zones;HOME=C.home;
+ P=C.stops.map((p,i)=>Object.assign({},p,{i,no:i+1}));
+ filter="all";sel=0;touched=false;
+ try{seen=JSON.parse(store.get("apiedi-seen-"+C.id)||(C.id==="rome"?store.get("ro-seen-v2"):null)||"{}")||{}}catch(e){seen={}}
+ // old Rome storage was keyed by index of a different stop list; only trust name keys
+ for(const k in seen)if(!isNaN(+k))delete seen[k];
+ document.title=C.title;$("title").textContent=C.title;$("sub").textContent=C.sub;
+ store.set("apiedi-city",C.id);
+ if(location.hash.slice(1)!==C.id)history.replaceState(null,"","#"+C.id);
+ layer.clearLayers();lines={};
+ Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(layer));
+ marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{touched=true;sel=p.i;renderCard();draw()});return m});
+ L.marker([HOME.lat,HOME.lon],{title:HOME.n,zIndexOffset:2000,icon:L.divIcon({className:"",iconSize:[30,30],iconAnchor:[15,15],html:`<div class="hm">${esc(HOME.k||"H")}</div>`})}).bindPopup(`<b>${esc(HOME.n)}</b><br>${esc(HOME.a)}<br>The loop starts and ends here.`).addTo(layer);
+ renderMenu();renderChips();renderList();renderCard();draw();map.invalidateSize();fitTo(P);
+}
+const isSeen=p=>!!seen[p.n];
+function icon(p){const on=p.i===sel,sn=isSeen(p),r=on?30:24;
  return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--ok)":zc(p.z)}">${sn?"✓":p.no}${p.must&&!sn?"<i>★</i>":""}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
 function draw(){
- const hm=[HOME.lat,HOME.lon],onlyZone=filter.length===1;Z.forEach((z,zi)=>{const l=P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon]);if(!l.length){lines[z.id].setLatLngs([]);return}if(zi===0)l.unshift(hm);if(zi===Z.length-1)l.push(hm);else if(!onlyZone){const nx=P.find(p=>p.i>P.filter(q=>q.z===z.id).pop().i&&vis(p));if(nx)l.push([nx.lat,nx.lon])}lines[z.id].setLatLngs(l)});
- P.forEach(p=>{const m=marks[p.i];if(vis(p)){m.setIcon(icon(p));m.setZIndexOffset(p.i===sel?1000:0);if(!map.hasLayer(m))m.addTo(map)}else if(map.hasLayer(m))m.remove()})}
+ const hm=[HOME.lat,HOME.lon],onlyZone=filter.length===1;
+ Z.forEach((z,zi)=>{const l=P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon]);if(!l.length){lines[z.id].setLatLngs([]);return}
+  if(zi===0)l.unshift(hm);if(zi===Z.length-1)l.push(hm);else if(!onlyZone){const lastI=P.filter(q=>q.z===z.id).pop().i,nx=P.find(p=>p.i>lastI&&vis(p));if(nx)l.push([nx.lat,nx.lon])}
+  lines[z.id].setLatLngs(l)});
+ P.forEach(p=>{const m=marks[p.i];if(vis(p)){m.setIcon(icon(p));m.setZIndexOffset(p.i===sel?1000:0);if(!layer.hasLayer(m))m.addTo(layer)}else if(layer.hasLayer(m))layer.removeLayer(m)})}
 function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds([...l,HOME].map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
+
+// menu
+function renderMenu(){
+ $("cityList").innerHTML=CITIES.map(c=>`<button class="city" data-city="${esc(c.id)}" aria-current="${c.id===C.id}">${esc(c.title)}<small>${c.stops.length} stops · from ${esc(c.home.a)}</small></button>`).join("")}
+function openMenu(o){$("drawer").hidden=!o;$("scrim").hidden=!o;$("burger").setAttribute("aria-expanded",o);if(o)$("drawer").querySelector('[aria-current="true"]')?.focus();else $("burger").focus()}
+$("burger").onclick=()=>openMenu(true);$("scrim").onclick=()=>openMenu(false);$("closeD").onclick=()=>openMenu(false);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden)openMenu(false)});
+$("cityList").addEventListener("click",e=>{const b=e.target.closest("[data-city]");if(!b)return;openMenu(false);if(b.dataset.city!==C.id){loadCity(b.dataset.city);setTab("map");window.scrollTo({top:0})}});
+window.addEventListener("hashchange",()=>{const id=location.hash.slice(1);if(id&&C&&id!==C.id&&CITIES.some(c=>c.id===id))loadCity(id)});
+
+// chips
+function renderChips(){
+ const defs=[{id:"all",l:"All "+P.length},{id:"must",l:"★ Essentials"},...Z.map(z=>({id:z.id,l:z.n,c:zc(z.id)}))];
+ $("chips").innerHTML=defs.map(d=>`<button class="chip" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.c?`<span class="dot" style="background:${d.c}"></span>`:""}${esc(d.l)}</button>`).join("")}
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;renderChips();renderList();const v=P.filter(vis);if(v.length&&!vis(P[sel]))sel=v[0].i;renderCard();draw();fitTo(v)});
 
 // card
 function renderCard(){
  const p=P[sel],z=Z.find(z=>z.id===p.z),zl=P.filter(q=>q.z===p.z),first=zl[0]===p,last=zl[zl.length-1]===p;
  $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
  <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>${last&&z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}
- <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${seen[p.i]?"isseen":""}">${seen[p.i]?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
- $("seenB").onclick=()=>toggle(p.i);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
+ <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
+ $("seenB").onclick=()=>toggle(p);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
 function step(d){touched=true;let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
-function toggle(i){seen[i]=!seen[i];if(!seen[i])delete seen[i];save();renderCard();renderList();draw()}
+function toggle(p){if(seen[p.n])delete seen[p.n];else seen[p.n]=1;save();renderCard();renderList();draw()}
 
 // list
 const Lv=$("listView");
 function renderList(){
  let o="";
  Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p));if(!l.length)return;
-  const done=l.filter(p=>seen[p.i]).length;
+  const done=l.filter(isSeen).length;
   o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${esc(z.k)} · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>${z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}<ol>`;
-  l.forEach(p=>{o+=`<li class="poi${seen[p.i]?" seen":""}"><span class="num">${seen[p.i]?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${seen[p.i]?"checked":""}>Seen</label></li>`});
+  l.forEach(p=>{const sn=isSeen(p);o+=`<li class="poi${sn?" seen":""}"><span class="num">${sn?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${sn?"checked":""}>Seen</label></li>`});
   o+=`</ol></section>`});
  Lv.innerHTML=o}
 Lv.addEventListener("click",e=>{const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});
-Lv.addEventListener("change",e=>{const c=e.target.closest("[data-seen]");if(c)toggle(+c.dataset.seen)});
+Lv.addEventListener("change",e=>{const c=e.target.closest("[data-seen]");if(c)toggle(P[+c.dataset.seen])});
 
 // tabs
-function setTab(t){const m=t==="map";$("mapView").hidden=!m;Lv.hidden=m;$("tabMap").setAttribute("aria-pressed",m);$("tabList").setAttribute("aria-pressed",!m);try{localStorage.setItem("ro-tab",t)}catch(e){}if(m)setTimeout(()=>map.invalidateSize(),0)}
+function setTab(t){const m=t==="map";$("mapView").hidden=!m;Lv.hidden=m;$("tabMap").setAttribute("aria-pressed",m);$("tabList").setAttribute("aria-pressed",!m);store.set("ro-tab",t);if(m)setTimeout(()=>map.invalidateSize(),0)}
 $("tabMap").onclick=()=>setTab("map");$("tabList").onclick=()=>setTab("list");
 
-renderChips();renderList();renderCard();draw();fitTo(P);
-// refit once the box has its real size (it can be 0 or small at load), until the user pans
-let touched=false;map.on("dragstart",()=>touched=true);
+const start=location.hash.slice(1)||store.get("apiedi-city")||"rome";
+loadCity(start);
 const ro=new ResizeObserver(()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});ro.observe($("map"));
 window.addEventListener("load",()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});
-try{if(localStorage.getItem("ro-tab")==="list")setTab("list")}catch(e){}
+if(store.get("ro-tab")==="list")setTab("list");
 }
 </script>
 </body></html>
