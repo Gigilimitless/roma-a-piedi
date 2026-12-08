@@ -1,1324 +1,702 @@
 {
- "naples": [
+ "pompeii": [
   {
-   "n": "Your base",
-   "skip": true
-  },
-  {
-   "n": "Porta Capuana",
-   "q": "Porta Capuana",
-   "lat": 40.8548,
-   "lon": 14.2652,
+   "n": "Porta Marina entrance",
+   "q": "Pompei Scavi Porta Marina",
+   "lat": 40.74848,
+   "lon": 14.48193,
    "cands": [
     {
-     "name": "Porta Capuana",
-     "type": "building/yes",
-     "lat": 40.85445,
-     "lon": 14.26539,
-     "d": 42
-    },
-    {
-     "name": "Porta Capuana",
-     "type": "place/neighbourhood",
-     "lat": 40.85477,
-     "lon": 14.26635,
-     "d": 97
+     "name": "Archaeological Park of Pompeii - Ticket Office Porta Marina",
+     "type": "shop/ticket",
+     "lat": 40.74848,
+     "lon": 14.48193,
+     "d": 0
     }
    ]
   },
   {
-   "n": "San Gennaro mural by Jorit",
-   "q": "San Gennaro Jorit",
-   "lat": 40.8509,
-   "lon": 14.2614,
-   "cands": []
-  },
-  {
-   "n": "Duomo di Napoli",
-   "q": "Duomo di Napoli",
-   "lat": 40.8526,
-   "lon": 14.2598,
+   "n": "Piazza Anfiteatro exit",
+   "q": "Piazza Anfiteatro, Pompei",
+   "lat": 40.74961,
+   "lon": 14.49521,
    "cands": [
     {
-     "name": "Cattedrale di Santa Maria Assunta",
-     "type": "amenity/place_of_worship",
-     "lat": 40.85265,
-     "lon": 14.25987,
-     "d": 8
-    }
-   ]
-  },
-  {
-   "n": "Banksy’s Madonna con la pistola",
-   "q": "Madonna con la pistola",
-   "lat": 40.8513,
-   "lon": 14.2582,
-   "cands": [
-    {
-     "name": "Madonna con la pistola",
-     "type": "tourism/artwork",
-     "lat": 40.85157,
-     "lon": 14.25884,
-     "d": 62
-    }
-   ]
-  },
-  {
-   "n": "San Lorenzo Maggiore",
-   "q": "San Lorenzo Maggiore",
-   "lat": 40.8508,
-   "lon": 14.2578,
-   "cands": [
-    {
-     "name": "Basilica di San Lorenzo Maggiore",
-     "type": "amenity/place_of_worship",
-     "lat": 40.85092,
-     "lon": 14.25804,
-     "d": 24
-    },
-    {
-     "name": "Basilica di San Paolo Maggiore",
-     "type": "amenity/place_of_worship",
-     "lat": 40.8514,
-     "lon": 14.25692,
-     "d": 99
-    },
-    {
-     "name": "Chiesa di Santa Maria Maggiore alla Pietrasanta",
-     "type": "building/church",
-     "lat": 40.85043,
-     "lon": 14.25442,
-     "d": 287
-    },
-    {
-     "name": "Chiesa di Sant'Aniello a Caponapoli",
-     "type": "building/church",
-     "lat": 40.85314,
-     "lon": 14.25254,
-     "d": 513
-    },
-    {
-     "name": "Chiesa di Santa Maria delle Grazie Maggiore a Caponapoli",
-     "type": "amenity/place_of_worship",
-     "lat": 40.85308,
-     "lon": 14.254,
-     "d": 407
-    }
-   ]
-  },
-  {
-   "n": "Purgatorio ad Arco",
-   "q": "Santa Maria delle Anime del Purgatorio ad Arco",
-   "lat": 40.8505,
-   "lon": 14.2566,
-   "cands": [
-    {
-     "name": "Chiesa di Santa Maria delle Anime del Purgatorio ad Arco",
-     "type": "amenity/place_of_worship",
-     "lat": 40.85064,
-     "lon": 14.25568,
-     "d": 79
-    },
-    {
-     "name": "Museo dell'Opera Pia Purgatorio ad Arco",
-     "type": "tourism/museum",
-     "lat": 40.85085,
-     "lon": 14.25553,
-     "d": 98
-    }
-   ]
-  },
-  {
-   "n": "Via dei Tribunali",
-   "q": "Via dei Tribunali",
-   "lat": 40.8504,
-   "lon": 14.2556,
-   "cands": [
-    {
-     "name": "Via dei Tribunali",
-     "type": "highway/residential",
-     "lat": 40.8507,
-     "lon": 14.25643,
-     "d": 77
-    },
-    {
-     "name": "Via dei Tribunali",
-     "type": "highway/residential",
-     "lat": 40.85258,
-     "lon": 14.26215,
-     "d": 602
-    },
-    {
-     "name": "Via dei Tribunali",
+     "name": "Piazza Anfiteatro",
      "type": "highway/pedestrian",
-     "lat": 40.84988,
-     "lon": 14.25394,
-     "d": 151
+     "lat": 40.74961,
+     "lon": 14.49521,
+     "d": 0
     },
     {
-     "name": "Via dei Tribunali",
-     "type": "highway/residential",
-     "lat": 40.85181,
-     "lon": 14.25977,
-     "d": 384
-    },
-    {
-     "name": "Via dei Tribunali",
-     "type": "highway/residential",
-     "lat": 40.8516,
-     "lon": 14.25913,
-     "d": 325
-    }
-   ]
-  },
-  {
-   "n": "Via San Gregorio Armeno",
-   "q": "Via San Gregorio Armeno",
-   "lat": 40.8505,
-   "lon": 14.2577,
-   "cands": [
-    {
-     "name": "Via San Gregorio Armeno",
-     "type": "highway/pedestrian",
-     "lat": 40.85041,
-     "lon": 14.25762,
-     "d": 13
-    },
-    {
-     "name": "Via San Gregorio Armeno",
-     "type": "highway/service",
-     "lat": 40.85079,
-     "lon": 14.25742,
-     "d": 40
-    },
-    {
-     "name": "San Gregorio Armeno Street",
-     "type": "highway/pedestrian",
-     "lat": 40.84978,
-     "lon": 14.25798,
-     "d": 83
-    }
-   ]
-  },
-  {
-   "n": "Corpo di Napoli (Nile statue)",
-   "q": "Statua del Nilo",
-   "lat": 40.8484,
-   "lon": 14.2557,
-   "cands": [
-    {
-     "name": "Statua del dio Nilo",
-     "type": "tourism/artwork",
-     "lat": 40.84874,
-     "lon": 14.25621,
-     "d": 58
-    }
-   ]
-  },
-  {
-   "n": "Piazza San Domenico Maggiore",
-   "q": "Piazza San Domenico Maggiore",
-   "lat": 40.8487,
-   "lon": 14.2545,
-   "cands": [
-    {
-     "name": "Piazza San Domenico Maggiore",
-     "type": "highway/pedestrian",
-     "lat": 40.8485,
-     "lon": 14.2549,
-     "d": 41
-    },
-    {
-     "name": "Piazza San Domenico Maggiore",
-     "type": "emergency/assembly_point",
-     "lat": 40.84847,
-     "lon": 14.25484,
-     "d": 38
-    }
-   ]
-  },
-  {
-   "n": "Santa Chiara",
-   "q": "Basilica di Santa Chiara",
-   "lat": 40.8467,
-   "lon": 14.2526,
-   "cands": [
-    {
-     "name": "Basilica of Santa Chiara",
-     "type": "amenity/place_of_worship",
-     "lat": 40.84682,
-     "lon": 14.25291,
-     "d": 29
-    },
-    {
-     "name": "Basilica di Santa Chiara",
-     "type": "tourism/attraction",
-     "lat": 40.84641,
-     "lon": 14.25324,
-     "d": 63
-    }
-   ]
-  },
-  {
-   "n": "Gesù Nuovo",
-   "q": "Chiesa del Gesù Nuovo",
-   "lat": 40.8478,
-   "lon": 14.2511,
-   "cands": [
-    {
-     "name": "Church of Gesù Nuovo",
-     "type": "amenity/place_of_worship",
-     "lat": 40.84756,
-     "lon": 14.25187,
-     "d": 70
-    }
-   ]
-  },
-  {
-   "n": "Piazza Dante & Port’Alba",
-   "q": "Port'Alba",
-   "lat": 40.8491,
-   "lon": 14.25,
-   "cands": [
-    {
-     "name": "Port'Alba",
-     "type": "historic/city_gate",
-     "lat": 40.84944,
-     "lon": 14.25076,
-     "d": 74
-    }
-   ]
-  },
-  {
-   "n": "Galleria Principe di Napoli",
-   "q": "Galleria Principe di Napoli",
-   "lat": 40.8529,
-   "lon": 14.2504,
-   "cands": [
-    {
-     "name": "Galleria Principe di Napoli",
-     "type": "highway/pedestrian",
-     "lat": 40.85245,
-     "lon": 14.25031,
-     "d": 50
-    }
-   ]
-  },
-  {
-   "n": "Pignasecca market",
-   "q": "Via Pignasecca",
-   "lat": 40.8468,
-   "lon": 14.2469,
-   "cands": [
-    {
-     "name": "Via Pignasecca",
-     "type": "highway/residential",
-     "lat": 40.84528,
-     "lon": 14.24837,
-     "d": 209
-    },
-    {
-     "name": "Via Pignasecca",
-     "type": "highway/pedestrian",
-     "lat": 40.84613,
-     "lon": 14.24788,
-     "d": 111
-    },
-    {
-     "name": "Via Pignasecca",
-     "type": "highway/residential",
-     "lat": 40.84464,
-     "lon": 14.249,
-     "d": 297
-    }
-   ]
-  },
-  {
-   "n": "Pedamentina di San Martino",
-   "q": "Pedamentina",
-   "lat": 40.8443,
-   "lon": 14.2412,
-   "cands": [
-    {
-     "name": "Via Pedamentina San Martino",
-     "type": "highway/steps",
-     "lat": 40.84487,
-     "lon": 14.24232,
-     "d": 114
-    },
-    {
-     "name": "Vico Pedamentina San Martino",
-     "type": "highway/footway",
-     "lat": 40.8453,
-     "lon": 14.24108,
-     "d": 111
-    },
-    {
-     "name": "Vico Pedamentina San Martino",
-     "type": "highway/steps",
-     "lat": 40.8451,
-     "lon": 14.24135,
-     "d": 89
-    },
-    {
-     "name": "La Pedamentina",
-     "type": "tourism/guest_house",
-     "lat": 40.84476,
-     "lon": 14.24238,
-     "d": 112
-    }
-   ]
-  },
-  {
-   "n": "Largo San Martino belvedere",
-   "q": "Largo San Martino",
-   "lat": 40.8436,
-   "lon": 14.2393,
-   "cands": [
-    {
-     "name": "Largo San Martino",
-     "type": "highway/residential",
-     "lat": 40.84483,
-     "lon": 14.23929,
-     "d": 136
-    },
-    {
-     "name": "Largo San Martino",
-     "type": "highway/pedestrian",
-     "lat": 40.84402,
-     "lon": 14.24082,
-     "d": 136
-    },
-    {
-     "name": "Largo San Martino",
-     "type": "highway/residential",
-     "lat": 40.8442,
-     "lon": 14.24035,
-     "d": 110
-    }
-   ]
-  },
-  {
-   "n": "Largo Maradona",
-   "q": "Largo Maradona",
-   "lat": 40.8417,
-   "lon": 14.2462,
-   "cands": [
-    {
-     "name": "Largo Maradona",
-     "type": "shop/gift",
-     "lat": 40.84138,
-     "lon": 14.24511,
-     "d": 99
-    }
-   ]
-  },
-  {
-   "n": "Galleria Umberto I",
-   "q": "Galleria Umberto I",
-   "lat": 40.8386,
-   "lon": 14.2498,
-   "cands": [
-    {
-     "name": "Galleria Umberto I",
-     "type": "shop/mall",
-     "lat": 40.83851,
-     "lon": 14.24924,
-     "d": 48
-    },
-    {
-     "name": "Galleria Umberto I",
-     "type": "highway/pedestrian",
-     "lat": 40.83846,
-     "lon": 14.24934,
-     "d": 42
-    },
-    {
-     "name": "Galleria Umberto I",
-     "type": "highway/footway",
-     "lat": 40.83909,
-     "lon": 14.24955,
-     "d": 58
-    },
-    {
-     "name": "Galleria Umberto I",
-     "type": "highway/steps",
-     "lat": 40.83903,
-     "lon": 14.24954,
-     "d": 52
-    }
-   ]
-  },
-  {
-   "n": "Teatro di San Carlo",
-   "q": "Teatro di San Carlo",
-   "lat": 40.8376,
-   "lon": 14.2497,
-   "cands": [
-    {
-     "name": "Theatre of Saint Charles",
-     "type": "amenity/theatre",
-     "lat": 40.83737,
-     "lon": 14.24981,
-     "d": 27
-    }
-   ]
-  },
-  {
-   "n": "Piazza del Plebiscito",
-   "q": "Piazza del Plebiscito",
-   "lat": 40.8359,
-   "lon": 14.2486,
-   "cands": [
-    {
-     "name": "Piazza del Plebiscito",
-     "type": "place/square",
-     "lat": 40.83586,
-     "lon": 14.24857,
-     "d": 6
-    },
-    {
-     "name": "Piazza del Plebiscito",
-     "type": "highway/pedestrian",
-     "lat": 40.83605,
-     "lon": 14.24924,
-     "d": 56
-    },
-    {
-     "name": "Piazza del Plebiscito",
-     "type": "highway/residential",
-     "lat": 40.83521,
-     "lon": 14.24913,
-     "d": 89
-    },
-    {
-     "name": "Piazza del Plebiscito",
-     "type": "highway/residential",
-     "lat": 40.83647,
-     "lon": 14.24822,
-     "d": 71
-    }
-   ]
-  },
-  {
-   "n": "Castel dell’Ovo & Borgo Marinari",
-   "q": "Castel dell'Ovo",
-   "lat": 40.8282,
-   "lon": 14.2478,
-   "cands": [
-    {
-     "name": "Castle dell'Ovo",
-     "type": "building/yes",
-     "lat": 40.82774,
-     "lon": 14.24803,
-     "d": 54
-    }
-   ]
-  },
-  {
-   "n": "Fontana dell’Immacolatella",
-   "q": "Fontana dell'Immacolatella",
-   "lat": 40.8302,
-   "lon": 14.2468,
-   "cands": []
-  },
-  {
-   "n": "Castel Nuovo (Maschio Angioino)",
-   "q": "Maschio Angioino",
-   "lat": 40.8384,
-   "lon": 14.2526,
-   "cands": [
-    {
-     "name": "Castel Nuovo",
-     "type": "building/castle",
-     "lat": 40.83832,
-     "lon": 14.25373,
-     "d": 96
-    }
-   ]
-  },
-  {
-   "n": "Corso Umberto I",
-   "skip": true
-  },
-  {
-   "n": "Mercato di Porta Nolana",
-   "q": "Porta Nolana",
-   "lat": 40.848,
-   "lon": 14.2711,
-   "cands": [
-    {
-     "name": "Porta Nolana",
-     "type": "historic/city_gate",
-     "lat": 40.85032,
-     "lon": 14.26788,
-     "d": 373
-    },
-    {
-     "name": "Porta Nolana",
-     "type": "place/neighbourhood",
-     "lat": 40.8504,
-     "lon": 14.2685,
-     "d": 344
-    },
-    {
-     "name": "Porta Nolana",
-     "type": "railway/tram_stop",
-     "lat": 40.84895,
-     "lon": 14.2687,
-     "d": 228
-    },
-    {
-     "name": "Porta Nolana",
+     "name": "Piazza Anfiteatro",
      "type": "highway/bus_stop",
-     "lat": 40.84907,
-     "lon": 14.26877,
-     "d": 230
-    }
-   ]
-  }
- ],
- "rome": [
-  {
-   "n": "Hotel Tempio di Pallade",
-   "q": "Hotel Tempio di Pallade, Roma",
-   "lat": 41.89325,
-   "lon": 12.51233,
-   "cands": [
-    {
-     "name": "Hotel Tempio di Pallade",
-     "type": "tourism/hotel",
-     "lat": 41.89318,
-     "lon": 12.5123,
-     "d": 9
-    }
-   ]
-  },
-  {
-   "n": "Tempio di Minerva Medica",
-   "q": "Tempio di Minerva Medica",
-   "lat": 41.8937,
-   "lon": 12.5139,
-   "cands": [
-    {
-     "name": "Tempio di Minerva Medica",
-     "type": "historic/archaeological_site",
-     "lat": 41.894,
-     "lon": 12.51187,
-     "d": 171
-    }
-   ]
-  },
-  {
-   "n": "Porta Maggiore",
-   "q": "Porta Maggiore",
-   "lat": 41.8916,
-   "lon": 12.5156,
-   "cands": [
-    {
-     "name": "Porta Maggiore",
-     "type": "building/yes",
-     "lat": 41.89143,
-     "lon": 12.51518,
-     "d": 39
-    },
-    {
-     "name": "Porta Maggiore",
-     "type": "railway/platform",
-     "lat": 41.89181,
-     "lon": 12.51514,
-     "d": 45
-    },
-    {
-     "name": "Porta Maggiore",
-     "type": "amenity/car_sharing",
-     "lat": 41.89143,
-     "lon": 12.51428,
-     "d": 111
-    },
-    {
-     "name": "Porta Maggiore",
-     "type": "railway/proposed",
-     "lat": 41.892,
-     "lon": 12.51624,
-     "d": 69
-    }
-   ]
-  },
-  {
-   "n": "Porta Magica",
-   "q": "Porta Alchemica",
-   "lat": 41.8951,
-   "lon": 12.5051,
-   "cands": [
-    {
-     "name": "Porta Magica",
-     "type": "historic/ruins",
-     "lat": 41.8955,
-     "lon": 12.50374,
-     "d": 121
-    }
-   ]
-  },
-  {
-   "n": "Santa Maria Maggiore",
-   "q": "Basilica di Santa Maria Maggiore",
-   "lat": 41.8976,
-   "lon": 12.4986,
-   "cands": [
-    {
-     "name": "Basilica di Santa Maria Maggiore",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89763,
-     "lon": 12.49847,
-     "d": 11
-    }
-   ]
-  },
-  {
-   "n": "Santa Prassede",
-   "q": "Basilica di Santa Prassede",
-   "lat": 41.8961,
-   "lon": 12.4983,
-   "cands": [
-    {
-     "name": "Basilica di Santa Prassede",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89624,
-     "lon": 12.49867,
-     "d": 35
-    },
-    {
-     "name": "Basilica di Santa Prassede",
-     "type": "information/board",
-     "lat": 41.8964,
-     "lon": 12.49885,
-     "d": 56
-    }
-   ]
-  },
-  {
-   "n": "Basilica di San Clemente",
-   "q": "Basilica di San Clemente",
-   "lat": 41.8893,
-   "lon": 12.4975,
-   "cands": [
-    {
-     "name": "Basilica di San Clemente",
-     "type": "information/board",
-     "lat": 41.8892,
-     "lon": 12.49754,
-     "d": 12
-    }
-   ]
-  },
-  {
-   "n": "Colosseo",
-   "q": "Colosseo",
-   "lat": 41.8902,
-   "lon": 12.4922,
-   "cands": [
-    {
-     "name": "Colosseo",
-     "type": "highway/pedestrian",
-     "lat": 41.89094,
-     "lon": 12.4919,
-     "d": 86
-    },
-    {
-     "name": "Colosseo",
-     "type": "historic/archaeological_site",
-     "lat": 41.89026,
-     "lon": 12.49238,
-     "d": 17
-    },
-    {
-     "name": "Colosseo",
-     "type": "railway/station",
-     "lat": 41.89127,
-     "lon": 12.49131,
-     "d": 139
-    },
-    {
-     "name": "Colosseo – Fori Imperiali",
-     "type": "railway/stop",
-     "lat": 41.89157,
-     "lon": 12.49021,
-     "d": 224
-    },
-    {
-     "name": "Colosseo – Fori Imperiali",
-     "type": "railway/stop",
-     "lat": 41.89171,
-     "lon": 12.49029,
-     "d": 230
-    }
-   ]
-  },
-  {
-   "n": "Arco di Costantino",
-   "q": "Arco di Costantino",
-   "lat": 41.8898,
-   "lon": 12.4906,
-   "cands": [
-    {
-     "name": "Arco di Costantino",
-     "type": "building/triumphal_arch",
-     "lat": 41.88976,
-     "lon": 12.49067,
-     "d": 7
-    }
-   ]
-  },
-  {
-   "n": "Roman Forum viewpoint",
-   "q": "Foro Romano",
-   "lat": 41.8925,
-   "lon": 12.4853,
-   "cands": [
-    {
-     "name": "Foro Romano",
-     "type": "tourism/attraction",
-     "lat": 41.89164,
-     "lon": 12.48673,
-     "d": 152
-    }
-   ]
-  },
-  {
-   "n": "Colonna Traiana",
-   "q": "Colonna Traiana",
-   "lat": 41.8958,
-   "lon": 12.4843,
-   "cands": []
-  },
-  {
-   "n": "Piazza Venezia & Vittoriano",
-   "q": "Altare della Patria",
-   "lat": 41.8946,
-   "lon": 12.4831,
-   "cands": [
-    {
-     "name": "Monument to Vittorio Emanuele II",
-     "type": "tourism/attraction",
-     "lat": 41.89469,
-     "lon": 12.48307,
-     "d": 10
-    }
-   ]
-  },
-  {
-   "n": "Piazza del Campidoglio",
-   "q": "Piazza del Campidoglio",
-   "lat": 41.8933,
-   "lon": 12.4828,
-   "cands": [
-    {
-     "name": "Piazza del Campidoglio",
-     "type": "place/square",
-     "lat": 41.89325,
-     "lon": 12.48299,
-     "d": 16
-    },
-    {
-     "name": "Piazza del Campidoglio",
-     "type": "highway/pedestrian",
-     "lat": 41.89332,
-     "lon": 12.48293,
-     "d": 11
-    },
-    {
-     "name": "Piazza del Campidoglio",
-     "type": "highway/pedestrian",
-     "lat": 41.89331,
-     "lon": 12.48263,
-     "d": 14
-    }
-   ]
-  },
-  {
-   "n": "Bocca della Verità",
-   "q": "Bocca della Verità",
-   "lat": 41.8883,
-   "lon": 12.4813,
-   "cands": [
-    {
-     "name": "Bocca della Verità",
-     "type": "tourism/artwork",
-     "lat": 41.88826,
-     "lon": 12.48154,
-     "d": 21
-    },
-    {
-     "name": "Bocca della Verità",
-     "type": "highway/bus_stop",
-     "lat": 41.88849,
-     "lon": 12.48153,
-     "d": 28
-    }
-   ]
-  },
-  {
-   "n": "Teatro di Marcello",
-   "q": "Teatro di Marcello",
-   "lat": 41.8918,
-   "lon": 12.4799,
-   "cands": [
-    {
-     "name": "Teatro di Marcello",
-     "type": "tourism/attraction",
-     "lat": 41.89194,
-     "lon": 12.47976,
-     "d": 20
-    }
-   ]
-  },
-  {
-   "n": "Isola Tiberina",
-   "q": "Isola Tiberina",
-   "lat": 41.8905,
-   "lon": 12.4786,
-   "cands": [
-    {
-     "name": "Tiber Island",
-     "type": "place/islet",
-     "lat": 41.89047,
-     "lon": 12.47776,
-     "d": 69
-    }
-   ]
-  },
-  {
-   "n": "Portico d’Ottavia & the Ghetto",
-   "q": "Portico di Ottavia",
-   "lat": 41.8925,
-   "lon": 12.4776,
-   "cands": [
-    {
-     "name": "Il Portico",
-     "type": "amenity/restaurant",
-     "lat": 41.89312,
-     "lon": 12.4771,
-     "d": 81
-    }
-   ]
-  },
-  {
-   "n": "Fontana delle Tartarughe",
-   "q": "Fontana delle Tartarughe",
-   "lat": 41.8938,
-   "lon": 12.4776,
-   "cands": [
-    {
-     "name": "Fontana delle Tartarughe",
-     "type": "amenity/fountain",
-     "lat": 41.89383,
-     "lon": 12.47758,
-     "d": 4
-    }
-   ]
-  },
-  {
-   "n": "Largo di Torre Argentina",
-   "q": "Area Sacra di Largo Argentina",
-   "lat": 41.8958,
-   "lon": 12.4768,
-   "cands": [
-    {
-     "name": "Largo di Torre Argentina",
-     "type": "historic/archaeological_site",
-     "lat": 41.89532,
-     "lon": 12.47688,
+     "lat": 40.74913,
+     "lon": 14.49527,
      "d": 53
     }
    ]
   },
   {
-   "n": "Campo de’ Fiori",
-   "q": "Campo de' Fiori",
-   "lat": 41.8956,
-   "lon": 12.4722,
+   "n": "Porta Marina",
+   "q": "Porta Marina, Pompei",
+   "lat": 40.74851,
+   "lon": 14.48309,
    "cands": [
     {
-     "name": "Campo de' Fiori",
-     "type": "place/square",
-     "lat": 41.89558,
-     "lon": 12.47216,
-     "d": 4
-    },
-    {
-     "name": "Campo de' Fiori",
-     "type": "highway/pedestrian",
-     "lat": 41.89548,
-     "lon": 12.47204,
-     "d": 19
+     "name": "Porta Marina",
+     "type": "historic/city_gate",
+     "lat": 40.74851,
+     "lon": 14.48309,
+     "d": 0
     }
    ]
   },
   {
-   "n": "Piazza Navona",
-   "q": "Piazza Navona",
-   "lat": 41.8992,
-   "lon": 12.4731,
+   "n": "Antiquarium",
+   "q": "Antiquarium, Pompei",
+   "lat": 40.7484,
+   "lon": 14.4834,
    "cands": [
     {
-     "name": "Piazza Navona",
-     "type": "place/square",
-     "lat": 41.89893,
-     "lon": 12.47312,
-     "d": 30
-    },
-    {
-     "name": "Piazza Navona",
-     "type": "highway/pedestrian",
-     "lat": 41.89826,
-     "lon": 12.47293,
-     "d": 105
+     "name": "Antiquarium di Pompei",
+     "type": "tourism/museum",
+     "lat": 40.7483,
+     "lon": 14.48333,
+     "d": 13
     }
    ]
   },
   {
-   "n": "San Luigi dei Francesi",
-   "q": "San Luigi dei Francesi",
-   "lat": 41.8996,
-   "lon": 12.4746,
+   "n": "Temple of Venus",
+   "q": "Tempio di Venere, Pompei",
+   "lat": 40.7479,
+   "lon": 14.4834,
    "cands": [
     {
-     "name": "Church of Saint Louis the French",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89959,
-     "lon": 12.47454,
-     "d": 5
+     "name": "Temple of Venus (VIII.1.3)",
+     "type": "tourism/attraction",
+     "lat": 40.74842,
+     "lon": 14.48372,
+     "d": 64
     }
    ]
   },
   {
-   "n": "Pantheon",
-   "q": "Pantheon",
-   "lat": 41.8986,
-   "lon": 12.4769,
+   "n": "Basilica",
+   "q": "Basilica di Pompei",
+   "lat": 40.74873,
+   "lon": 14.48448,
    "cands": [
     {
-     "name": "Pantheon",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89862,
-     "lon": 12.47683,
-     "d": 6
+     "name": "Basilica di Pompei (VIII.1.1)",
+     "type": "tourism/attraction",
+     "lat": 40.74873,
+     "lon": 14.48448,
+     "d": 1
     }
    ]
   },
   {
-   "n": "Santa Maria sopra Minerva",
-   "q": "Santa Maria sopra Minerva",
-   "lat": 41.898,
-   "lon": 12.4778,
+   "n": "Sanctuary of Apollo",
+   "q": "Tempio di Apollo",
+   "lat": 40.74915,
+   "lon": 14.48445,
    "cands": [
     {
-     "name": "Basilica di Santa Maria sopra Minerva",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89798,
-     "lon": 12.47836,
+     "name": "Temple of Apollo (VII.7.32)",
+     "type": "tourism/attraction",
+     "lat": 40.74915,
+     "lon": 14.48445,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Forum",
+   "q": "Foro di Pompei",
+   "lat": 40.74933,
+   "lon": 14.48485,
+   "cands": [
+    {
+     "name": "Forum (VII.8)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74933,
+     "lon": 14.48485,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Mensa Ponderaria",
+   "q": "Mensa Ponderaria",
+   "lat": 40.74945,
+   "lon": 14.48427,
+   "cands": [
+    {
+     "name": "Mensa Ponderaria (VII.7.31)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74945,
+     "lon": 14.48427,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Building of Eumachia",
+   "q": "Edificio di Eumachia",
+   "lat": 40.749,
+   "lon": 14.4856,
+   "cands": [
+    {
+     "name": "Edificio di Eumachia (VII.9.1)",
+     "type": "historic/ruins",
+     "lat": 40.74942,
+     "lon": 14.4856,
+     "d": 46
+    }
+   ]
+  },
+  {
+   "n": "Temple of Vespasian",
+   "q": "Tempio di Vespasiano",
+   "lat": 40.7493,
+   "lon": 14.4855,
+   "cands": [
+    {
+     "name": "Tempio di Vespasiano",
+     "type": "tourism/attraction",
+     "lat": 40.7496,
+     "lon": 14.4852,
+     "d": 42
+    }
+   ]
+  },
+  {
+   "n": "Macellum",
+   "q": "Macellum",
+   "lat": 40.75006,
+   "lon": 14.48512,
+   "cands": [
+    {
+     "name": "Macellum (VII.9.7)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75006,
+     "lon": 14.48512,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Temple of Jupiter",
+   "q": "Tempio di Giove",
+   "lat": 40.74999,
+   "lon": 14.48448,
+   "cands": [
+    {
+     "name": "Temple of Jupiter (VII.8.1)",
+     "type": "tourism/attraction",
+     "lat": 40.74999,
+     "lon": 14.48448,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Forum Baths",
+   "q": "Terme del Foro",
+   "lat": 40.75034,
+   "lon": 14.48413,
+   "cands": [
+    {
+     "name": "Forum Baths (VII.5.2)",
+     "type": "building/yes",
+     "lat": 40.75034,
+     "lon": 14.48413,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "Temple of Fortuna Augusta & Arch",
+   "q": "Tempio della Fortuna Augusta",
+   "lat": 40.7505,
+   "lon": 14.4849,
+   "cands": [
+    {
+     "name": "Tempio della Fortuna Augusta",
+     "type": "historic/archaeological_site",
+     "lat": 40.75071,
+     "lon": 14.48441,
      "d": 47
     }
    ]
   },
   {
-   "n": "Sant’Ignazio",
-   "q": "Sant'Ignazio di Loyola in Campo Marzio",
-   "lat": 41.8989,
-   "lon": 12.4802,
+   "n": "House of Pansa",
+   "q": "Casa di Pansa",
+   "lat": 40.7508,
+   "lon": 14.4833,
    "cands": [
     {
-     "name": "Church of St. Ignatius of Loyola at Campus Martius",
-     "type": "amenity/place_of_worship",
-     "lat": 41.89875,
-     "lon": 12.47981,
-     "d": 36
-    },
+     "name": "Casa di Pansa (VI.6.1)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75083,
+     "lon": 14.48332,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "n": "House of the Tragic Poet",
+   "q": "Casa del Poeta Tragico",
+   "lat": 40.75073,
+   "lon": 14.48378,
+   "cands": [
     {
-     "name": "Piazza di Sant'Ignazio",
-     "type": "highway/pedestrian",
-     "lat": 41.89934,
-     "lon": 12.47969,
+     "name": "Casa del Poeta Tragico (VI.8.5)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75073,
+     "lon": 14.48378,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of the Faun",
+   "q": "Casa del Fauno",
+   "lat": 40.75139,
+   "lon": 14.48453,
+   "cands": [
+    {
+     "name": "House of the Faun",
+     "type": "tourism/attraction",
+     "lat": 40.75139,
+     "lon": 14.48453,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of the Small Fountain",
+   "q": "Casa della Fontana Piccola",
+   "lat": 40.75133,
+   "lon": 14.48359,
+   "cands": [
+    {
+     "name": "House of the Small Fountain (VI.8.23)",
+     "type": "historic/ruins",
+     "lat": 40.75133,
+     "lon": 14.48359,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of the Vettii",
+   "q": "Casa dei Vettii",
+   "lat": 40.75209,
+   "lon": 14.48465,
+   "cands": [
+    {
+     "name": "House of the Vettii",
+     "type": "historic/archaeological_site",
+     "lat": 40.75209,
+     "lon": 14.48465,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "House of Sallust",
+   "q": "Casa di Sallustio",
+   "lat": 40.7515,
+   "lon": 14.4826,
+   "cands": [
+    {
+     "name": "Casa di Sallustio (VI.2.4)",
+     "type": "historic/archaeological_site",
+     "lat": 40.7512,
+     "lon": 14.48262,
+     "d": 34
+    }
+   ]
+  },
+  {
+   "n": "House of the Surgeon",
+   "q": "Casa del Chirurgo",
+   "lat": 40.7521,
+   "lon": 14.4823,
+   "cands": [
+    {
+     "name": "Casa del Chirurgo (VI.1.10)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75162,
+     "lon": 14.48186,
      "d": 65
     }
    ]
   },
   {
-   "n": "Piazza di Pietra",
-   "q": "Piazza di Pietra",
-   "lat": 41.8998,
-   "lon": 12.4798,
+   "n": "Porta Ercolano & Street of Tombs",
+   "q": "Porta Ercolano",
+   "lat": 40.75183,
+   "lon": 14.48111,
    "cands": [
     {
-     "name": "Piazza di Pietra",
-     "type": "place/square",
-     "lat": 41.90003,
-     "lon": 12.47938,
-     "d": 43
-    },
-    {
-     "name": "Piazza di Pietra",
-     "type": "highway/service",
-     "lat": 41.90002,
-     "lon": 12.47975,
-     "d": 25
-    }
-   ]
-  },
-  {
-   "n": "Fontana di Trevi",
-   "q": "Fontana di Trevi",
-   "lat": 41.9009,
-   "lon": 12.4833,
-   "cands": [
-    {
-     "name": "Fontana di Trevi",
-     "type": "amenity/fountain",
-     "lat": 41.90098,
-     "lon": 12.48328,
-     "d": 9
-    },
-    {
-     "name": "Barberini",
-     "type": "railway/station",
-     "lat": 41.90381,
-     "lon": 12.48862,
-     "d": 545
-    }
-   ]
-  },
-  {
-   "n": "Piazza di Spagna & Spanish Steps",
-   "q": "Scalinata di Trinità dei Monti",
-   "lat": 41.906,
-   "lon": 12.4823,
-   "cands": [
-    {
-     "name": "Scalinata di Trinità dei Monti",
-     "type": "highway/footway",
-     "lat": 41.90639,
-     "lon": 12.48308,
-     "d": 78
-    }
-   ]
-  },
-  {
-   "n": "Via Margutta",
-   "q": "Via Margutta",
-   "lat": 41.9078,
-   "lon": 12.4795,
-   "cands": [
-    {
-     "name": "Via Margutta",
-     "type": "highway/pedestrian",
-     "lat": 41.90862,
-     "lon": 12.47953,
-     "d": 90
-    }
-   ]
-  },
-  {
-   "n": "Piazza del Popolo",
-   "q": "Piazza del Popolo",
-   "lat": 41.9108,
-   "lon": 12.4763,
-   "cands": [
-    {
-     "name": "Piazza del Popolo",
-     "type": "place/square",
-     "lat": 41.91075,
-     "lon": 12.47636,
-     "d": 8
-    },
-    {
-     "name": "Flaminio",
-     "type": "railway/station",
-     "lat": 41.91275,
-     "lon": 12.47726,
-     "d": 230
-    },
-    {
-     "name": "Piazza del Popolo",
-     "type": "highway/pedestrian",
-     "lat": 41.91075,
-     "lon": 12.47682,
-     "d": 44
-    },
-    {
-     "name": "Piazza del Popolo",
-     "type": "highway/pedestrian",
-     "lat": 41.91069,
-     "lon": 12.47636,
-     "d": 13
-    },
-    {
-     "name": "Piazza del Popolo",
-     "type": "highway/tertiary",
-     "lat": 41.9112,
-     "lon": 12.47696,
-     "d": 70
-    }
-   ]
-  },
-  {
-   "n": "Mausoleo di Augusto",
-   "q": "Mausoleo di Augusto",
-   "lat": 41.9063,
-   "lon": 12.4759,
-   "cands": [
-    {
-     "name": "Mausoleum of Augustus",
-     "type": "building/yes",
-     "lat": 41.90603,
-     "lon": 12.47603,
-     "d": 32
-    }
-   ]
-  },
-  {
-   "n": "Castel & Ponte Sant’Angelo",
-   "q": "Ponte Sant'Angelo",
-   "lat": 41.9031,
-   "lon": 12.4663,
-   "cands": [
-    {
-     "name": "Ponte Sant'Angelo",
-     "type": "man_made/bridge",
-     "lat": 41.90192,
-     "lon": 12.46646,
-     "d": 131
-    },
-    {
-     "name": "Ponte Sant'Angelo",
-     "type": "highway/pedestrian",
-     "lat": 41.90189,
-     "lon": 12.46646,
-     "d": 134
-    },
-    {
-     "name": "Ponte Sant'Angelo",
-     "type": "highway/pedestrian",
-     "lat": 41.90125,
-     "lon": 12.46652,
-     "d": 206
-    },
-    {
-     "name": "Ponte Sant'Angelo",
-     "type": "highway/pedestrian",
-     "lat": 41.90249,
-     "lon": 12.46641,
-     "d": 68
-    }
-   ]
-  },
-  {
-   "n": "Gianicolo terrace",
-   "q": "Piazzale Giuseppe Garibaldi",
-   "lat": 41.892,
-   "lon": 12.4617,
-   "cands": [
-    {
-     "name": "Piazzale Giuseppe Garibaldi",
-     "type": "place/square",
-     "lat": 41.89142,
-     "lon": 12.46078,
-     "d": 100
-    },
-    {
-     "name": "Piazzale Giuseppe Garibaldi",
-     "type": "highway/tertiary",
-     "lat": 41.8916,
-     "lon": 12.46095,
-     "d": 76
-    },
-    {
-     "name": "Piazzale Giuseppe Garibaldi",
-     "type": "highway/residential",
-     "lat": 41.89131,
-     "lon": 12.46083,
+     "name": "Necropoli di Porta Ercolano",
+     "type": "historic/ruins",
+     "lat": 40.75234,
+     "lon": 14.48006,
      "d": 105
-    }
-   ]
-  },
-  {
-   "n": "Fontana dell’Acqua Paola",
-   "q": "Fontana dell'Acqua Paola",
-   "lat": 41.8882,
-   "lon": 12.4642,
-   "cands": [
-    {
-     "name": "Fontana Dell'Acqua Paola",
-     "type": "amenity/fountain",
-     "lat": 41.88881,
-     "lon": 12.46429,
-     "d": 68
-    }
-   ]
-  },
-  {
-   "n": "Tempietto del Bramante",
-   "q": "Tempietto di San Pietro in Montorio",
-   "lat": 41.8887,
-   "lon": 12.4663,
-   "cands": [
-    {
-     "name": "Tempietto di S. Pietro in Montorio",
-     "type": "building/yes",
-     "lat": 41.88874,
-     "lon": 12.46639,
-     "d": 9
-    }
-   ]
-  },
-  {
-   "n": "Santa Maria in Trastevere",
-   "q": "Basilica di Santa Maria in Trastevere",
-   "lat": 41.8896,
-   "lon": 12.4698,
-   "cands": [
-    {
-     "name": "Basilica di Santa Maria in Trastevere",
-     "type": "amenity/place_of_worship",
-     "lat": 41.88942,
-     "lon": 12.4695,
-     "d": 32
-    }
-   ]
-  },
-  {
-   "n": "Piazza Trilussa",
-   "q": "Piazza Trilussa",
-   "lat": 41.8892,
-   "lon": 12.4707,
-   "cands": [
-    {
-     "name": "Piazza Trilussa",
-     "type": "place/square",
-     "lat": 41.89182,
-     "lon": 12.47004,
-     "d": 295
     },
     {
-     "name": "Piazza Trilussa",
-     "type": "place/square",
-     "lat": 41.89175,
-     "lon": 12.47,
-     "d": 288
-    },
+     "name": "Porta di Ercolano",
+     "type": "historic/city_gate",
+     "lat": 40.75183,
+     "lon": 14.48111,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Villa of the Mysteries",
+   "q": "Villa dei Misteri",
+   "lat": 40.75372,
+   "lon": 14.47748,
+   "cands": [
     {
-     "name": "Piazza Trilussa",
-     "type": "highway/residential",
-     "lat": 41.89171,
-     "lon": 12.47013,
-     "d": 281
-    },
+     "name": "Villa of the Mysteries",
+     "type": "historic/archaeological_site",
+     "lat": 40.75372,
+     "lon": 14.47748,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Bakery of Modestus",
+   "q": "Panificio di Modesto",
+   "lat": 40.75045,
+   "lon": 14.48705,
+   "cands": [
     {
-     "name": "Piazza Trilussa",
-     "type": "highway/primary",
-     "lat": 41.89198,
-     "lon": 12.47016,
+     "name": "House with a bakery (VI.6.17)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75055,
+     "lon": 14.48337,
      "d": 311
+    }
+   ]
+  },
+  {
+   "n": "Lupanar",
+   "q": "Lupanare",
+   "lat": 40.75031,
+   "lon": 14.48678,
+   "cands": [
+    {
+     "name": "Lupanar (VII.12.18)",
+     "type": "historic/ruins",
+     "lat": 40.75031,
+     "lon": 14.48678,
+     "d": 0
+    },
+    {
+     "name": "Lupanare (VII.6.35)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74971,
+     "lon": 14.48369,
+     "d": 269
+    }
+   ]
+  },
+  {
+   "n": "Central Baths",
+   "q": "Terme Centrali",
+   "lat": 40.751,
+   "lon": 14.4884,
+   "cands": [
+    {
+     "name": "Terme centrali di Pompei",
+     "type": "historic/archaeological_site",
+     "lat": 40.75156,
+     "lon": 14.48678,
+     "d": 150
+    }
+   ]
+  },
+  {
+   "n": "Stabian Baths",
+   "q": "Terme Stabiane",
+   "lat": 40.74999,
+   "lon": 14.4876,
+   "cands": [
+    {
+     "name": "Terme Stabiane (VII.1.8)",
+     "type": "tourism/attraction",
+     "lat": 40.74999,
+     "lon": 14.4876,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Holconius Crossroads",
+   "q": "Quadrivio di Olconio",
+   "lat": 40.74968,
+   "lon": 14.48805,
+   "cands": []
+  },
+  {
+   "n": "Temple of Isis",
+   "q": "Tempio di Iside",
+   "lat": 40.74919,
+   "lon": 14.48826,
+   "cands": [
+    {
+     "name": "Temple of Isis",
+     "type": "historic/archaeological_site",
+     "lat": 40.74919,
+     "lon": 14.48826,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Triangular Forum",
+   "q": "Foro Triangolare",
+   "lat": 40.74847,
+   "lon": 14.48794,
+   "cands": [
+    {
+     "name": "Triangular Forum (VIII.7.30)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74847,
+     "lon": 14.48794,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Large Theatre",
+   "q": "Teatro Grande",
+   "lat": 40.74882,
+   "lon": 14.4882,
+   "cands": [
+    {
+     "name": "Large Theatre (VIII.7.20)",
+     "type": "amenity/theatre",
+     "lat": 40.74882,
+     "lon": 14.4882,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "Odeion (Small Theatre)",
+   "q": "Teatro Piccolo",
+   "lat": 40.74883,
+   "lon": 14.48892,
+   "cands": [
+    {
+     "name": "Small Theater (VIII.7.17)",
+     "type": "amenity/theatre",
+     "lat": 40.74883,
+     "lon": 14.48892,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "Quadriporticus (Gladiators’ Barracks)",
+   "q": "Quadriportico dei Teatri",
+   "lat": 40.74835,
+   "lon": 14.48888,
+   "cands": [
+    {
+     "name": "Quadriporticus of the theatres",
+     "type": "historic/archaeological_site",
+     "lat": 40.74835,
+     "lon": 14.48888,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of Menander",
+   "q": "Casa del Menandro",
+   "lat": 40.74981,
+   "lon": 14.48995,
+   "cands": [
+    {
+     "name": "House of the Menander (I.10.4)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74981,
+     "lon": 14.48995,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "House of the Ceii",
+   "q": "Casa dei Ceii",
+   "lat": 40.75001,
+   "lon": 14.48951,
+   "cands": [
+    {
+     "name": "House of the Ceii (I.6.15)",
+     "type": "historic/ruins",
+     "lat": 40.75001,
+     "lon": 14.48951,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Fullonica of Stephanus",
+   "q": "Fullonica di Stephanus",
+   "lat": 40.75029,
+   "lon": 14.48912,
+   "cands": [
+    {
+     "name": "Fullonica of Stephanus (I.6.7)",
+     "type": "historic/ruins",
+     "lat": 40.75029,
+     "lon": 14.48912,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "Thermopolium of Vetutius Placidus",
+   "q": "Thermopolium di Vetutius Placidus",
+   "lat": 40.75045,
+   "lon": 14.49085,
+   "cands": []
+  },
+  {
+   "n": "House of Octavius Quartio",
+   "q": "Casa di Octavius Quartio",
+   "lat": 40.75105,
+   "lon": 14.49175,
+   "cands": []
+  },
+  {
+   "n": "House of Venus in the Shell",
+   "q": "Casa della Venere in Conchiglia",
+   "lat": 40.75181,
+   "lon": 14.49273,
+   "cands": [
+    {
+     "name": "House of Venus in the shell",
+     "type": "historic/archaeological_site",
+     "lat": 40.75181,
+     "lon": 14.49273,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Estate of Julia Felix",
+   "q": "Praedia di Giulia Felice",
+   "lat": 40.75196,
+   "lon": 14.49327,
+   "cands": [
+    {
+     "name": "House of Julia Felix",
+     "type": "historic/archaeological_site",
+     "lat": 40.75196,
+     "lon": 14.49327,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Large Palaestra",
+   "q": "Palestra Grande",
+   "lat": 40.75076,
+   "lon": 14.49388,
+   "cands": [
+    {
+     "name": "Large Palaestra (II.7.1)",
+     "type": "leisure/garden",
+     "lat": 40.75076,
+     "lon": 14.49388,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Amphitheatre",
+   "q": "Anfiteatro di Pompei",
+   "lat": 40.75126,
+   "lon": 14.49473,
+   "cands": [
+    {
+     "name": "Anfiteatro",
+     "type": "amenity/restaurant",
+     "lat": 40.7489,
+     "lon": 14.4948,
+     "d": 261
+    },
+    {
+     "name": "Amphitheatre of Pompeii (II.6.1)",
+     "type": "building/amphitheatre",
+     "lat": 40.75126,
+     "lon": 14.49473,
+     "d": 0
+    },
+    {
+     "name": "Piazzale dell'Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.75116,
+     "lon": 14.49443,
+     "d": 28
+    },
+    {
+     "name": "Vicolo dell'Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.75213,
+     "lon": 14.49393,
+     "d": 118
+    },
+    {
+     "name": "Viale dell'Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.74997,
+     "lon": 14.49516,
+     "d": 148
+    }
+   ]
+  },
+  {
+   "n": "Garden of the Fugitives",
+   "q": "Orto dei Fuggiaschi",
+   "lat": 40.7495,
+   "lon": 14.49263,
+   "cands": [
+    {
+     "name": "Garden of the Fugitives (I.21.6)",
+     "type": "landuse/vineyard",
+     "lat": 40.7495,
+     "lon": 14.49263,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "Necropolis of Porta Nocera",
+   "q": "Necropoli di Porta Nocera",
+   "lat": 40.74936,
+   "lon": 14.49428,
+   "cands": [
+    {
+     "name": "Necropoli di Porta Nocera",
+     "type": "landuse/cemetery",
+     "lat": 40.74936,
+     "lon": 14.49428,
+     "d": 0
     }
    ]
   }
