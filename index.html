@@ -110,7 +110,10 @@ body.hasplayer .wrap{padding-bottom:96px}
 .drawer select{width:100%;font:500 .95rem var(--body);padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .drawer .row{display:flex;gap:8px}.drawer .row>*{flex:1}
 .drawer .test{font:600 .85rem var(--body);padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.ahint{font-size:.72rem;color:var(--muted);margin:2px 4px 0}
+.ahint{font-size:.78rem;color:var(--muted);margin:2px 4px 0}
+.drawer .dl{font:600 .9rem var(--body);padding:12px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;margin-top:6px}
+.drawer .dl:disabled{opacity:.5}
+.drawer .dl.done{background:var(--ok);border-color:var(--ok)}
 </style></head>
 <body>
 <div class="wrap">
@@ -129,7 +132,7 @@ body.hasplayer .wrap{padding-bottom:96px}
 <p id="note2"></p>
 </div></div>
 <div class="scrim" id="scrim" hidden></div>
-<nav class="drawer" id="drawer" aria-label="Cities" hidden><h2>A Piedi</h2><div class="lbl">Your cities</div><div id="cityList"></div><div class="lbl">Audio guide voice</div><select id="voiceSel" aria-label="Voice"></select><div class="row"><select id="rateSel" aria-label="Speed"><option value="0.9">Slower</option><option value="1">Normal speed</option><option value="1.1">Faster</option></select><button class="test" id="testV">Test</button></div><p class="ahint">Voices come from your phone. On Android, Google voices sound best: Settings → Text-to-speech.</p><button class="close" id="closeD">Close</button></nav>
+<nav class="drawer" id="drawer" aria-label="Cities" hidden><h2>A Piedi</h2><div class="lbl">Your cities</div><div id="cityList"></div><div class="lbl">Audio guide</div><select id="rateSel" aria-label="Playback speed"><option value="0.9">Slower</option><option value="1">Normal speed</option><option value="1.15">Faster</option></select><button class="dl" id="dlBtn">Download audio for offline</button><p class="ahint" id="dlStat"></p><button class="close" id="closeD">Close</button></nav>
 <div class="player" id="player" hidden role="region" aria-label="Audio guide"><div class="t" id="ptext"></div><button id="pPause" class="pri">Pause</button><button id="pStop">Stop</button></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="cities/rome.js"></script>
@@ -198,7 +201,7 @@ function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds([...l,HOME,..
 // menu
 function renderMenu(){
  $("cityList").innerHTML=CITIES.map(c=>`<button class="city" data-city="${esc(c.id)}" aria-current="${c.id===C.id}">${esc(c.title)}<small>${c.stops.length} stops · from ${esc(c.home.a)}</small></button>`).join("")}
-function openMenu(o){$("drawer").hidden=!o;$("scrim").hidden=!o;$("burger").setAttribute("aria-expanded",o);if(o)$("drawer").querySelector('[aria-current="true"]')?.focus();else $("burger").focus()}
+function openMenu(o){if(o&&typeof dlStatus==="function")dlStatus();$("drawer").hidden=!o;$("scrim").hidden=!o;$("burger").setAttribute("aria-expanded",o);if(o)$("drawer").querySelector('[aria-current="true"]')?.focus();else $("burger").focus()}
 $("burger").onclick=()=>openMenu(true);$("scrim").onclick=()=>openMenu(false);$("closeD").onclick=()=>openMenu(false);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden)openMenu(false)});
 $("cityList").addEventListener("click",e=>{const b=e.target.closest("[data-city]");if(!b)return;openMenu(false);if(b.dataset.city!==C.id){loadCity(b.dataset.city);setTab("map");window.scrollTo({top:0})}});
@@ -240,14 +243,30 @@ $("tabMap").onclick=()=>setTab("map");$("tabList").onclick=()=>setTab("list");
 // ---------- audio guide (speech synthesis) ----------
 const synth=window.speechSynthesis||null;let voices=[],cur=null;
 const prefVoice=()=>store.get("apiedi-voice")||"",prefRate=()=>+(store.get("apiedi-rate")||1);
-function loadVoices(){if(!synth)return;voices=synth.getVoices().filter(v=>/^en/i.test(v.lang));renderVoiceOpts()}
+function loadVoices(){if(!synth)return;voices=synth.getVoices().filter(v=>/^en/i.test(v.lang))}
 function vScore(v){return(/google|natural|enhanced|premium|neural/i.test(v.name)?4:0)+(/en[-_]GB/i.test(v.lang)?2:/en[-_]US/i.test(v.lang)?1:0)}
 function pickVoice(){if(!voices.length)return null;return voices.find(v=>v.name===prefVoice())||[...voices].sort((a,b)=>vScore(b)-vScore(a))[0]}
-function renderVoiceOpts(){const sel=$("voiceSel");if(!sel)return;const best=pickVoice();sel.innerHTML=voices.length?[...voices].sort((a,b)=>vScore(b)-vScore(a)).map(v=>`<option value="${esc(v.name)}"${best&&v.name===best.name?" selected":""}>${esc(v.name)} (${esc(v.lang)})</option>`).join(""):'<option value="">Default voice</option>';$("rateSel").value=String(prefRate())}
+$("rateSel").value=String(prefRate());if(!$("rateSel").value)$("rateSel").value="1";
 if(synth){loadVoices();synth.onvoiceschanged=loadVoices}
-$("voiceSel").onchange=e=>store.set("apiedi-voice",e.target.value);
 $("rateSel").onchange=e=>{store.set("apiedi-rate",e.target.value);AU.playbackRate=+e.target.value};
-$("testV").onclick=()=>sayRaw("This is your audio guide. Enjoy the walk.");
+// ---------- offline audio download ----------
+const AUDIO_CACHE="apiedi-audio";
+const cityFiles=()=>C&&AUD[C.id]?Object.values(AUD[C.id]).map(x=>x.f):[];
+async function dlStatus(){const b=$("dlBtn"),st=$("dlStat"),fs=cityFiles();b.textContent=`Download ${C.name} audio for offline`;b.classList.remove("done");
+ if(!fs.length){b.disabled=true;st.textContent=`No recorded audio for ${C.name} yet; the phone voice is used.`;return}
+ if(!("caches" in window)){b.disabled=true;st.textContent="This browser cannot store audio offline.";return}
+ b.disabled=false;try{const c=await caches.open(AUDIO_CACHE);let have=0;for(const f of fs)if(await c.match(f))have++;
+  const mins=Math.round(Object.values(AUD[C.id]).reduce((a,x)=>a+(x.s||0),0)/60);
+  if(have===fs.length){b.textContent=`✓ ${C.name} audio downloaded`;b.classList.add("done");st.textContent=`${fs.length} stops · ≈${mins} min · plays without signal.`}
+  else st.textContent=`${fs.length} stops · ≈${mins} min of audio${have?` · ${have} already saved`:""}. Use Wi-Fi.`}catch(e){st.textContent=""}}
+async function dlAll(){const fs=cityFiles(),b=$("dlBtn"),st=$("dlStat");if(!fs.length)return;b.disabled=true;let done=0,bytes=0,fail=0;
+ try{const c=await caches.open(AUDIO_CACHE);
+  for(const f of fs){if(!(await c.match(f))){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;const blob=await r.blob();bytes+=blob.size;await c.put(f,new Response(blob,{headers:{"Content-Type":"audio/mpeg","Content-Length":String(blob.size)}}))}catch(e){fail++}}
+   done++;b.textContent=`Downloading… ${done}/${fs.length}`;st.textContent=bytes?`${(bytes/1048576).toFixed(1)} MB saved`:""}
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+ }catch(e){fail=fs.length}
+ await dlStatus();if(fail)st.textContent=`${fail} file(s) failed. Check your connection and tap again.`}
+$("dlBtn").onclick=dlAll;
 const scriptFor=p=>p.au||`${p.n}. ${p.d}`;
 // Pre-recorded neural audio (audio/index.json, made by the GitHub workflow). Falls back to the phone voice.
 let AUD={};(typeof fetch==="function"?fetch("audio/index.json",{cache:"no-cache"}):Promise.reject()).then(r=>r.ok?r.json():{}).then(j=>{AUD=j||{};if(P)renderCard()}).catch(()=>{});
