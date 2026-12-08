@@ -1,0 +1,37 @@
+name: OSM feature inventory
+
+on:
+  workflow_dispatch:
+    inputs:
+      area:
+        description: Name for the output file
+        default: pompeii
+      bbox:
+        description: "S,W,N,E"
+        default: "40.7455,14.4760,40.7550,14.4995"
+
+permissions:
+  contents: write
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Query Overpass for named features
+        env:
+          AREA: ${{ inputs.area }}
+          BBOX: ${{ inputs.bbox }}
+        run: node scripts/osm-list.mjs
+      - name: Commit inventory
+        run: |
+          git config user.name "a-piedi-bot"
+          git config user.email "a-piedi-bot@users.noreply.github.com"
+          git add tools
+          git diff --cached --quiet && exit 0
+          git commit -m "OSM feature inventory [skip ci]"
+          git pull --rebase
+          git push
