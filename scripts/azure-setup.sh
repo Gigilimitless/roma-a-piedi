@@ -18,22 +18,22 @@ az account show -o none 2>/dev/null || az login -o none
 gh auth status >/dev/null 2>&1 || gh auth login
 
 echo "Azure subscription: $(az account show --query name -o tsv)"
-echo "Creating resource group $RG in $LOC…"
-az group create -n "$RG" -l "$LOC" -o none
+echo "Creating resource group ${RG} in ${LOC}..."
+az group create -n "${RG}" -l "${LOC}" -o none
 
-if az cognitiveservices account show -n "$NAME" -g "$RG" -o none 2>/dev/null; then
-  echo "Speech resource $NAME already exists, reusing it."
+if az cognitiveservices account show -n "${NAME}" -g "${RG}" -o none 2>/dev/null; then
+  echo "Speech resource ${NAME} already exists, reusing it."
 else
-  echo "Creating Speech resource $NAME (SKU $SKU)…"
-  az cognitiveservices account create -n "$NAME" -g "$RG" -l "$LOC" --kind SpeechServices --sku "$SKU" --yes -o none
+  echo "Creating Speech resource ${NAME} (SKU ${SKU})..."
+  az cognitiveservices account create -n "${NAME}" -g "${RG}" -l "${LOC}" --kind SpeechServices --sku "${SKU}" --yes -o none
 fi
 
-echo "Saving key and region as GitHub secrets on $REPO…"
-az cognitiveservices account keys list -n "$NAME" -g "$RG" --query key1 -o tsv | gh secret set AZURE_SPEECH_KEY -R "$REPO"
-gh secret set AZURE_SPEECH_REGION -R "$REPO" -b "$LOC"
+echo "Saving key and region as GitHub secrets on ${REPO}..."
+az cognitiveservices account keys list -n "${NAME}" -g "${RG}" --query key1 -o tsv | gh secret set AZURE_SPEECH_KEY -R "${REPO}"
+gh secret set AZURE_SPEECH_REGION -R "${REPO}" -b "${LOC}"
 
-echo "Starting audio generation…"
-gh workflow run tts.yml -R "$REPO"
+echo "Starting audio generation..."
+gh workflow run tts.yml -R "${REPO}"
 sleep 5
-gh run list -R "$REPO" -w tts.yml -L 1
+gh run list -R "${REPO}" -w tts.yml -L 1
 echo "Done. Audio appears in the app a few minutes after the run turns green."
