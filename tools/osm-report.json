@@ -55,30 +55,30 @@
   {
    "n": "Antiquarium",
    "q": "Antiquarium, Pompei",
-   "lat": 40.7484,
-   "lon": 14.4834,
+   "lat": 40.7483,
+   "lon": 14.48333,
    "cands": [
     {
      "name": "Antiquarium di Pompei",
      "type": "tourism/museum",
      "lat": 40.7483,
      "lon": 14.48333,
-     "d": 13
+     "d": 1
     }
    ]
   },
   {
    "n": "Temple of Venus",
    "q": "Tempio di Venere, Pompei",
-   "lat": 40.7479,
-   "lon": 14.4834,
+   "lat": 40.74842,
+   "lon": 14.48372,
    "cands": [
     {
      "name": "Temple of Venus (VIII.1.3)",
      "type": "tourism/attraction",
      "lat": 40.74842,
      "lon": 14.48372,
-     "d": 64
+     "d": 0
     }
    ]
   },
@@ -90,7 +90,7 @@
    "cands": [
     {
      "name": "Basilica di Pompei (VIII.1.1)",
-     "type": "tourism/attraction",
+     "type": "historic/archaeological_site",
      "lat": 40.74873,
      "lon": 14.48448,
      "d": 1
@@ -105,7 +105,7 @@
    "cands": [
     {
      "name": "Temple of Apollo (VII.7.32)",
-     "type": "tourism/attraction",
+     "type": "historic/archaeological_site",
      "lat": 40.74915,
      "lon": 14.48445,
      "d": 0
@@ -145,7 +145,7 @@
   {
    "n": "Building of Eumachia",
    "q": "Edificio di Eumachia",
-   "lat": 40.749,
+   "lat": 40.74942,
    "lon": 14.4856,
    "cands": [
     {
@@ -153,22 +153,22 @@
      "type": "historic/ruins",
      "lat": 40.74942,
      "lon": 14.4856,
-     "d": 46
+     "d": 1
     }
    ]
   },
   {
    "n": "Temple of Vespasian",
    "q": "Tempio di Vespasiano",
-   "lat": 40.7493,
-   "lon": 14.4855,
+   "lat": 40.7496,
+   "lon": 14.4852,
    "cands": [
     {
      "name": "Tempio di Vespasiano",
-     "type": "tourism/attraction",
+     "type": "historic/ruins",
      "lat": 40.7496,
      "lon": 14.4852,
-     "d": 42
+     "d": 1
     }
    ]
   },
@@ -180,7 +180,7 @@
    "cands": [
     {
      "name": "Macellum (VII.9.7)",
-     "type": "historic/archaeological_site",
+     "type": "tourism/attraction",
      "lat": 40.75006,
      "lon": 14.48512,
      "d": 0
@@ -195,7 +195,7 @@
    "cands": [
     {
      "name": "Temple of Jupiter (VII.8.1)",
-     "type": "tourism/attraction",
+     "type": "historic/archaeological_site",
      "lat": 40.74999,
      "lon": 14.48448,
      "d": 0
@@ -220,30 +220,30 @@
   {
    "n": "Temple of Fortuna Augusta & Arch",
    "q": "Tempio della Fortuna Augusta",
-   "lat": 40.7505,
-   "lon": 14.4849,
+   "lat": 40.75071,
+   "lon": 14.48441,
    "cands": [
     {
      "name": "Tempio della Fortuna Augusta",
      "type": "historic/archaeological_site",
      "lat": 40.75071,
      "lon": 14.48441,
-     "d": 47
+     "d": 0
     }
    ]
   },
   {
    "n": "House of Pansa",
    "q": "Casa di Pansa",
-   "lat": 40.7508,
-   "lon": 14.4833,
+   "lat": 40.75083,
+   "lon": 14.48332,
    "cands": [
     {
      "name": "Casa di Pansa (VI.6.1)",
      "type": "historic/archaeological_site",
      "lat": 40.75083,
      "lon": 14.48332,
-     "d": 3
+     "d": 1
     }
    ]
   },
@@ -278,16 +278,16 @@
    ]
   },
   {
-   "n": "House of the Small Fountain",
-   "q": "Casa della Fontana Piccola",
-   "lat": 40.75133,
-   "lon": 14.48359,
+   "n": "House of the Dioscuri",
+   "q": "Casa dei Dioscuri",
+   "lat": 40.75177,
+   "lon": 14.4837,
    "cands": [
     {
-     "name": "House of the Small Fountain (VI.8.23)",
-     "type": "historic/ruins",
-     "lat": 40.75133,
-     "lon": 14.48359,
+     "name": "Casa dei Dioscuri (VI.9.6)",
+     "type": "tourism/attraction",
+     "lat": 40.75177,
+     "lon": 14.4837,
      "d": 0
     }
    ]
@@ -300,7 +300,7 @@
    "cands": [
     {
      "name": "House of the Vettii",
-     "type": "historic/archaeological_site",
+     "type": "building/house",
      "lat": 40.75209,
      "lon": 14.48465,
      "d": 1
@@ -308,32 +308,47 @@
    ]
   },
   {
+   "n": "House of the Golden Cupids",
+   "q": "Casa degli Amorini Dorati",
+   "lat": 40.75226,
+   "lon": 14.48498,
+   "cands": [
+    {
+     "name": "Casa degli Amorini Dorati (VI.16.7)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75226,
+     "lon": 14.48487,
+     "d": 9
+    }
+   ]
+  },
+  {
    "n": "House of Sallust",
    "q": "Casa di Sallustio",
-   "lat": 40.7515,
-   "lon": 14.4826,
+   "lat": 40.7512,
+   "lon": 14.48262,
    "cands": [
     {
      "name": "Casa di Sallustio (VI.2.4)",
      "type": "historic/archaeological_site",
      "lat": 40.7512,
      "lon": 14.48262,
-     "d": 34
+     "d": 1
     }
    ]
   },
   {
    "n": "House of the Surgeon",
    "q": "Casa del Chirurgo",
-   "lat": 40.7521,
-   "lon": 14.4823,
+   "lat": 40.75162,
+   "lon": 14.48186,
    "cands": [
     {
      "name": "Casa del Chirurgo (VI.1.10)",
      "type": "historic/archaeological_site",
      "lat": 40.75162,
      "lon": 14.48186,
-     "d": 65
+     "d": 1
     }
    ]
   },
@@ -360,6 +375,21 @@
    ]
   },
   {
+   "n": "Villa of Diomedes",
+   "q": "Villa di Diomede",
+   "lat": 40.75239,
+   "lon": 14.47865,
+   "cands": [
+    {
+     "name": "Villa di Diomede",
+     "type": "tourism/attraction",
+     "lat": 40.75239,
+     "lon": 14.47865,
+     "d": 0
+    }
+   ]
+  },
+  {
    "n": "Villa of the Mysteries",
    "q": "Villa dei Misteri",
    "lat": 40.75372,
@@ -367,7 +397,7 @@
    "cands": [
     {
      "name": "Villa of the Mysteries",
-     "type": "historic/archaeological_site",
+     "type": "tourism/attraction",
      "lat": 40.75372,
      "lon": 14.47748,
      "d": 0
@@ -375,17 +405,32 @@
    ]
   },
   {
-   "n": "Bakery of Modestus",
-   "q": "Panificio di Modesto",
-   "lat": 40.75045,
-   "lon": 14.48705,
+   "n": "Bakery of Popidius Priscus",
+   "q": "Panificio di Popidius Priscus",
+   "lat": 40.75088,
+   "lon": 14.48572,
    "cands": [
     {
-     "name": "House with a bakery (VI.6.17)",
+     "name": "Bakery of Popidius Priscus (VII.2.22)",
      "type": "historic/archaeological_site",
-     "lat": 40.75055,
-     "lon": 14.48337,
-     "d": 311
+     "lat": 40.75088,
+     "lon": 14.48572,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of the Wounded Bear",
+   "q": "Casa dell'Orso ferito",
+   "lat": 40.75063,
+   "lon": 14.48633,
+   "cands": [
+    {
+     "name": "Casa dell'Orso ferito (VII.2.45)",
+     "type": "building/yes",
+     "lat": 40.75063,
+     "lon": 14.48632,
+     "d": 1
     }
    ]
   },
@@ -412,17 +457,92 @@
    ]
   },
   {
+   "n": "House of Sirico",
+   "q": "Casa di Sirico",
+   "lat": 40.7503,
+   "lon": 14.48717,
+   "cands": [
+    {
+     "name": "House of Siricus (VII.1.47)",
+     "type": "historic/archaeological_site",
+     "lat": 40.7503,
+     "lon": 14.48717,
+     "d": 0
+    }
+   ]
+  },
+  {
    "n": "Central Baths",
    "q": "Terme Centrali",
-   "lat": 40.751,
-   "lon": 14.4884,
+   "lat": 40.75155,
+   "lon": 14.48678,
    "cands": [
     {
      "name": "Terme centrali di Pompei",
      "type": "historic/archaeological_site",
      "lat": 40.75156,
      "lon": 14.48678,
-     "d": 150
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "House of the Silver Wedding",
+   "q": "Casa delle Nozze d'Argento",
+   "lat": 40.7525,
+   "lon": 14.48655,
+   "cands": [
+    {
+     "name": "House of the Silver Wedding",
+     "type": "historic/archaeological_site",
+     "lat": 40.75252,
+     "lon": 14.48659,
+     "d": 4
+    }
+   ]
+  },
+  {
+   "n": "Thermopolium of Regio V",
+   "q": "Scavi archeologici Regio V",
+   "lat": 40.75279,
+   "lon": 14.4867,
+   "cands": [
+    {
+     "name": "Regio V excavations",
+     "type": "landuse/construction",
+     "lat": 40.75299,
+     "lon": 14.48472,
+     "d": 168
+    }
+   ]
+  },
+  {
+   "n": "House of Leda and the Swan",
+   "q": "Casa di Leda e il Cigno",
+   "lat": 40.75297,
+   "lon": 14.48471,
+   "cands": [
+    {
+     "name": "Casa di Leda e il Cigno (V.6.12)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75297,
+     "lon": 14.48471,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of Marcus Lucretius",
+   "q": "Casa di Marco Lucrezio",
+   "lat": 40.75103,
+   "lon": 14.48692,
+   "cands": [
+    {
+     "name": "Casa di Marco Lucrezio (IX.3.5)",
+     "type": "historic/ruins",
+     "lat": 40.75103,
+     "lon": 14.48692,
+     "d": 1
     }
    ]
   },
@@ -539,21 +659,6 @@
    ]
   },
   {
-   "n": "House of the Ceii",
-   "q": "Casa dei Ceii",
-   "lat": 40.75001,
-   "lon": 14.48951,
-   "cands": [
-    {
-     "name": "House of the Ceii (I.6.15)",
-     "type": "historic/ruins",
-     "lat": 40.75001,
-     "lon": 14.48951,
-     "d": 0
-    }
-   ]
-  },
-  {
    "n": "Fullonica of Stephanus",
    "q": "Fullonica di Stephanus",
    "lat": 40.75029,
@@ -569,17 +674,92 @@
    ]
   },
   {
+   "n": "House of the Lararium of Achilles",
+   "q": "Casa del Larario di Achille",
+   "lat": 40.75037,
+   "lon": 14.48931,
+   "cands": [
+    {
+     "name": "Casa del Larario di Achille (I.6.4)",
+     "type": "building/yes",
+     "lat": 40.75036,
+     "lon": 14.4893,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "House of Paquius Proculus",
+   "q": "Casa di Paquio Proculo",
+   "lat": 40.75035,
+   "lon": 14.48975,
+   "cands": [
+    {
+     "name": "House of Paquius Proculus (I.7.1)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75034,
+     "lon": 14.48979,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "n": "House of the Ephebe",
+   "q": "Casa dell'Efebo",
+   "lat": 40.75042,
+   "lon": 14.48999,
+   "cands": [
+    {
+     "name": "Casa dell'Efebo",
+     "type": "historic/ruins",
+     "lat": 40.75042,
+     "lon": 14.48999,
+     "d": 0
+    }
+   ]
+  },
+  {
    "n": "Thermopolium of Vetutius Placidus",
    "q": "Thermopolium di Vetutius Placidus",
-   "lat": 40.75045,
-   "lon": 14.49085,
+   "lat": 40.7506,
+   "lon": 14.4903,
    "cands": []
+  },
+  {
+   "n": "Insula of the Chaste Lovers",
+   "q": "Casa dei Casti Amanti",
+   "lat": 40.75094,
+   "lon": 14.48996,
+   "cands": [
+    {
+     "name": "Casa dei Casti Amanti (IX.12.6)",
+     "type": "historic/ruins",
+     "lat": 40.75094,
+     "lon": 14.48996,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "n": "House of Trebius Valens",
+   "q": "Casa di Trebio Valente",
+   "lat": 40.75148,
+   "lon": 14.49098,
+   "cands": [
+    {
+     "name": "House of Treibus Valens (III.2.1)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75149,
+     "lon": 14.49097,
+     "d": 1
+    }
+   ]
   },
   {
    "n": "House of Octavius Quartio",
    "q": "Casa di Octavius Quartio",
-   "lat": 40.75105,
-   "lon": 14.49175,
+   "lat": 40.7512,
+   "lon": 14.4921,
    "cands": []
   },
   {
@@ -593,21 +773,6 @@
      "type": "historic/archaeological_site",
      "lat": 40.75181,
      "lon": 14.49273,
-     "d": 0
-    }
-   ]
-  },
-  {
-   "n": "Estate of Julia Felix",
-   "q": "Praedia di Giulia Felice",
-   "lat": 40.75196,
-   "lon": 14.49327,
-   "cands": [
-    {
-     "name": "House of Julia Felix",
-     "type": "historic/archaeological_site",
-     "lat": 40.75196,
-     "lon": 14.49327,
      "d": 0
     }
    ]
@@ -642,7 +807,7 @@
     },
     {
      "name": "Amphitheatre of Pompeii (II.6.1)",
-     "type": "building/amphitheatre",
+     "type": "historic/archaeological_site",
      "lat": 40.75126,
      "lon": 14.49473,
      "d": 0
@@ -650,9 +815,9 @@
     {
      "name": "Piazzale dell'Anfiteatro",
      "type": "highway/pedestrian",
-     "lat": 40.75116,
-     "lon": 14.49443,
-     "d": 28
+     "lat": 40.75123,
+     "lon": 14.49442,
+     "d": 26
     },
     {
      "name": "Vicolo dell'Anfiteatro",
@@ -662,11 +827,11 @@
      "d": 118
     },
     {
-     "name": "Viale dell'Anfiteatro",
+     "name": "Piazza Anfiteatro",
      "type": "highway/pedestrian",
-     "lat": 40.74997,
-     "lon": 14.49516,
-     "d": 148
+     "lat": 40.74961,
+     "lon": 14.49521,
+     "d": 187
     }
    ]
   },
