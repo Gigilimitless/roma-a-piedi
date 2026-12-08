@@ -1,0 +1,569 @@
+{
+ "pompeii": [
+  {
+   "n": "Porta Marina entrance",
+   "q": "Pompei Scavi Porta Marina",
+   "lat": 40.7483,
+   "lon": 14.4809,
+   "cands": [
+    {
+     "name": "Archaeological Park of Pompeii - Ticket Office Porta Marina",
+     "type": "shop/ticket",
+     "lat": 40.74848,
+     "lon": 14.48193,
+     "d": 89
+    }
+   ]
+  },
+  {
+   "n": "Piazza Anfiteatro exit",
+   "q": "Piazza Anfiteatro, Pompei",
+   "lat": 40.7512,
+   "lon": 14.4986,
+   "cands": [
+    {
+     "name": "Piazza Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.74961,
+     "lon": 14.49521,
+     "d": 336
+    },
+    {
+     "name": "Piazza Anfiteatro",
+     "type": "highway/bus_stop",
+     "lat": 40.74913,
+     "lon": 14.49527,
+     "d": 363
+    }
+   ]
+  },
+  {
+   "n": "Porta Marina",
+   "q": "Porta Marina, Pompei",
+   "lat": 40.7484,
+   "lon": 14.4823,
+   "cands": [
+    {
+     "name": "Porta Marina",
+     "type": "historic/city_gate",
+     "lat": 40.74851,
+     "lon": 14.48309,
+     "d": 67
+    }
+   ]
+  },
+  {
+   "n": "Basilica",
+   "q": "Basilica di Pompei",
+   "lat": 40.7484,
+   "lon": 14.4839,
+   "cands": [
+    {
+     "name": "Basilica di Pompei (VIII.1.1)",
+     "type": "tourism/attraction",
+     "lat": 40.74873,
+     "lon": 14.48448,
+     "d": 61
+    }
+   ]
+  },
+  {
+   "n": "Sanctuary of Apollo",
+   "q": "Tempio di Apollo",
+   "lat": 40.749,
+   "lon": 14.4843,
+   "cands": [
+    {
+     "name": "Temple of Apollo (VII.7.32)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74915,
+     "lon": 14.48445,
+     "d": 21
+    }
+   ]
+  },
+  {
+   "n": "Forum",
+   "q": "Foro di Pompei",
+   "lat": 40.7488,
+   "lon": 14.4849,
+   "cands": [
+    {
+     "name": "Forum (VII.8)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74933,
+     "lon": 14.48485,
+     "d": 59
+    }
+   ]
+  },
+  {
+   "n": "Mensa Ponderaria",
+   "q": "Mensa Ponderaria",
+   "lat": 40.7491,
+   "lon": 14.4846,
+   "cands": [
+    {
+     "name": "Mensa Ponderaria (VII.7.31)",
+     "type": "building/yes",
+     "lat": 40.74945,
+     "lon": 14.48427,
+     "d": 48
+    }
+   ]
+  },
+  {
+   "n": "Temple of Jupiter",
+   "q": "Tempio di Giove",
+   "lat": 40.7496,
+   "lon": 14.4848,
+   "cands": [
+    {
+     "name": "Temple of Jupiter (VII.8.1)",
+     "type": "tourism/attraction",
+     "lat": 40.74999,
+     "lon": 14.48448,
+     "d": 51
+    }
+   ]
+  },
+  {
+   "n": "Macellum",
+   "q": "Macellum",
+   "lat": 40.7494,
+   "lon": 14.4856,
+   "cands": [
+    {
+     "name": "Macellum (VII.9.7)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75006,
+     "lon": 14.48512,
+     "d": 83
+    }
+   ]
+  },
+  {
+   "n": "Forum Baths",
+   "q": "Terme del Foro",
+   "lat": 40.7502,
+   "lon": 14.4845,
+   "cands": [
+    {
+     "name": "Forum Baths (VII.5.2)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75034,
+     "lon": 14.48413,
+     "d": 34
+    }
+   ]
+  },
+  {
+   "n": "House of the Tragic Poet",
+   "q": "Casa del Poeta Tragico",
+   "lat": 40.7505,
+   "lon": 14.4836,
+   "cands": [
+    {
+     "name": "Casa del Poeta Tragico (VI.8.5)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75073,
+     "lon": 14.48378,
+     "d": 30
+    }
+   ]
+  },
+  {
+   "n": "House of the Faun",
+   "q": "Casa del Fauno",
+   "lat": 40.7511,
+   "lon": 14.4848,
+   "cands": [
+    {
+     "name": "House of the Faun",
+     "type": "tourism/attraction",
+     "lat": 40.75139,
+     "lon": 14.48453,
+     "d": 40
+    }
+   ]
+  },
+  {
+   "n": "House of the Small Fountain",
+   "q": "Casa della Fontana Piccola",
+   "lat": 40.7516,
+   "lon": 14.4838,
+   "cands": [
+    {
+     "name": "House of the Small Fountain (VI.8.23)",
+     "type": "historic/ruins",
+     "lat": 40.75133,
+     "lon": 14.48359,
+     "d": 35
+    }
+   ]
+  },
+  {
+   "n": "House of the Vettii",
+   "q": "Casa dei Vettii",
+   "lat": 40.7521,
+   "lon": 14.4846,
+   "cands": [
+    {
+     "name": "House of the Vettii",
+     "type": "building/house",
+     "lat": 40.75209,
+     "lon": 14.48465,
+     "d": 5
+    }
+   ]
+  },
+  {
+   "n": "Porta Ercolano & Street of Tombs",
+   "q": "Porta Ercolano",
+   "lat": 40.7535,
+   "lon": 14.4813,
+   "cands": [
+    {
+     "name": "Necropoli di Porta Ercolano",
+     "type": "historic/ruins",
+     "lat": 40.75234,
+     "lon": 14.48006,
+     "d": 165
+    },
+    {
+     "name": "Porta di Ercolano",
+     "type": "historic/city_gate",
+     "lat": 40.75183,
+     "lon": 14.48111,
+     "d": 186
+    }
+   ]
+  },
+  {
+   "n": "Villa of the Mysteries",
+   "q": "Villa dei Misteri",
+   "lat": 40.7534,
+   "lon": 14.4776,
+   "cands": [
+    {
+     "name": "Villa of the Mysteries",
+     "type": "historic/archaeological_site",
+     "lat": 40.75372,
+     "lon": 14.47748,
+     "d": 37
+    }
+   ]
+  },
+  {
+   "n": "Bakery of Modestus",
+   "q": "Panificio di Modesto",
+   "lat": 40.7497,
+   "lon": 14.4872,
+   "cands": [
+    {
+     "name": "House with a bakery (VI.6.17)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75055,
+     "lon": 14.48337,
+     "d": 337
+    }
+   ]
+  },
+  {
+   "n": "Lupanar",
+   "q": "Lupanare",
+   "lat": 40.749,
+   "lon": 14.4869,
+   "cands": [
+    {
+     "name": "Lupanar (VII.12.18)",
+     "type": "historic/ruins",
+     "lat": 40.75031,
+     "lon": 14.48678,
+     "d": 145
+    },
+    {
+     "name": "Lupanare (VII.6.35)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74971,
+     "lon": 14.48369,
+     "d": 282
+    }
+   ]
+  },
+  {
+   "n": "Stabian Baths",
+   "q": "Terme Stabiane",
+   "lat": 40.7493,
+   "lon": 14.4877,
+   "cands": [
+    {
+     "name": "Terme Stabiane (VII.1.8)",
+     "type": "tourism/attraction",
+     "lat": 40.74999,
+     "lon": 14.4876,
+     "d": 77
+    }
+   ]
+  },
+  {
+   "n": "Holconius Crossroads",
+   "q": "Quadrivio di Olconio",
+   "lat": 40.7491,
+   "lon": 14.488,
+   "cands": []
+  },
+  {
+   "n": "Temple of Isis",
+   "q": "Tempio di Iside",
+   "lat": 40.7482,
+   "lon": 14.4882,
+   "cands": [
+    {
+     "name": "Temple of Isis",
+     "type": "historic/archaeological_site",
+     "lat": 40.74919,
+     "lon": 14.48826,
+     "d": 109
+    }
+   ]
+  },
+  {
+   "n": "Triangular Forum",
+   "q": "Foro Triangolare",
+   "lat": 40.7473,
+   "lon": 14.4877,
+   "cands": [
+    {
+     "name": "Triangular Forum (VIII.7.30)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74847,
+     "lon": 14.48794,
+     "d": 131
+    }
+   ]
+  },
+  {
+   "n": "Large Theatre",
+   "q": "Teatro Grande",
+   "lat": 40.7477,
+   "lon": 14.4886,
+   "cands": [
+    {
+     "name": "Large Theatre (VIII.7.20)",
+     "type": "amenity/theatre",
+     "lat": 40.74882,
+     "lon": 14.4882,
+     "d": 129
+    }
+   ]
+  },
+  {
+   "n": "Odeion (Small Theatre)",
+   "q": "Teatro Piccolo",
+   "lat": 40.7476,
+   "lon": 14.4894,
+   "cands": [
+    {
+     "name": "Small Theater (VIII.7.17)",
+     "type": "amenity/theatre",
+     "lat": 40.74883,
+     "lon": 14.48892,
+     "d": 142
+    }
+   ]
+  },
+  {
+   "n": "Quadriporticus (Gladiators’ Barracks)",
+   "q": "Quadriportico dei Teatri",
+   "lat": 40.7469,
+   "lon": 14.4886,
+   "cands": [
+    {
+     "name": "Quadriporticus of the theatres",
+     "type": "historic/archaeological_site",
+     "lat": 40.74835,
+     "lon": 14.48888,
+     "d": 162
+    }
+   ]
+  },
+  {
+   "n": "House of Menander",
+   "q": "Casa del Menandro",
+   "lat": 40.7483,
+   "lon": 14.4897,
+   "cands": [
+    {
+     "name": "House of the Menander (I.10.4)",
+     "type": "historic/archaeological_site",
+     "lat": 40.74981,
+     "lon": 14.48995,
+     "d": 168
+    }
+   ]
+  },
+  {
+   "n": "House of the Ceii",
+   "q": "Casa dei Ceii",
+   "lat": 40.7489,
+   "lon": 14.49,
+   "cands": [
+    {
+     "name": "House of the Ceii (I.6.15)",
+     "type": "historic/ruins",
+     "lat": 40.75001,
+     "lon": 14.48951,
+     "d": 130
+    }
+   ]
+  },
+  {
+   "n": "Fullonica of Stephanus",
+   "q": "Fullonica di Stephanus",
+   "lat": 40.7492,
+   "lon": 14.4893,
+   "cands": [
+    {
+     "name": "Fullonica of Stephanus (I.6.7)",
+     "type": "historic/ruins",
+     "lat": 40.75029,
+     "lon": 14.48912,
+     "d": 121
+    }
+   ]
+  },
+  {
+   "n": "Thermopolium of Vetutius Placidus",
+   "q": "Thermopolium di Vetutius Placidus",
+   "lat": 40.7494,
+   "lon": 14.491,
+   "cands": []
+  },
+  {
+   "n": "House of Octavius Quartio",
+   "q": "Casa di Octavius Quartio",
+   "lat": 40.7502,
+   "lon": 14.4934,
+   "cands": []
+  },
+  {
+   "n": "Estate of Julia Felix",
+   "q": "Praedia di Giulia Felice",
+   "lat": 40.7517,
+   "lon": 14.4955,
+   "cands": [
+    {
+     "name": "House of Julia Felix",
+     "type": "historic/archaeological_site",
+     "lat": 40.75196,
+     "lon": 14.49327,
+     "d": 190
+    }
+   ]
+  },
+  {
+   "n": "House of Venus in the Shell",
+   "q": "Casa della Venere in Conchiglia",
+   "lat": 40.7512,
+   "lon": 14.4936,
+   "cands": [
+    {
+     "name": "House of Venus in the shell",
+     "type": "historic/archaeological_site",
+     "lat": 40.75181,
+     "lon": 14.49273,
+     "d": 99
+    }
+   ]
+  },
+  {
+   "n": "Large Palaestra",
+   "q": "Palestra Grande",
+   "lat": 40.7508,
+   "lon": 14.495,
+   "cands": [
+    {
+     "name": "Large Palaestra (II.7.1)",
+     "type": "leisure/garden",
+     "lat": 40.75076,
+     "lon": 14.49388,
+     "d": 95
+    }
+   ]
+  },
+  {
+   "n": "Amphitheatre",
+   "q": "Anfiteatro di Pompei",
+   "lat": 40.751,
+   "lon": 14.4963,
+   "cands": [
+    {
+     "name": "Anfiteatro",
+     "type": "amenity/restaurant",
+     "lat": 40.7489,
+     "lon": 14.4948,
+     "d": 264
+    },
+    {
+     "name": "Amphitheatre of Pompeii (II.6.1)",
+     "type": "historic/archaeological_site",
+     "lat": 40.75126,
+     "lon": 14.49473,
+     "d": 136
+    },
+    {
+     "name": "Piazzale dell'Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.75123,
+     "lon": 14.49442,
+     "d": 161
+    },
+    {
+     "name": "Vicolo dell'Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.75213,
+     "lon": 14.49393,
+     "d": 236
+    },
+    {
+     "name": "Piazza Anfiteatro",
+     "type": "highway/pedestrian",
+     "lat": 40.74961,
+     "lon": 14.49521,
+     "d": 179
+    }
+   ]
+  },
+  {
+   "n": "Garden of the Fugitives",
+   "q": "Orto dei Fuggiaschi",
+   "lat": 40.7489,
+   "lon": 14.496,
+   "cands": [
+    {
+     "name": "Garden of the Fugitives (I.21.6)",
+     "type": "landuse/vineyard",
+     "lat": 40.7495,
+     "lon": 14.49263,
+     "d": 292
+    }
+   ]
+  },
+  {
+   "n": "Necropolis of Porta Nocera",
+   "q": "Necropoli di Porta Nocera",
+   "lat": 40.7484,
+   "lon": 14.4966,
+   "cands": [
+    {
+     "name": "Necropoli di Porta Nocera",
+     "type": "landuse/cemetery",
+     "lat": 40.74936,
+     "lon": 14.49428,
+     "d": 222
+    }
+   ]
+  }
+ ]
+}
