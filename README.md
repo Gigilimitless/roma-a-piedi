@@ -2,13 +2,13 @@
 
 **Live app:** https://gigilimitless.github.io/roma-a-piedi/ · direct links: [#rome](https://gigilimitless.github.io/roma-a-piedi/#rome) · [#naples](https://gigilimitless.github.io/roma-a-piedi/#naples) · [#pompeii](https://gigilimitless.github.io/roma-a-piedi/#pompeii)
 
-A small installable web app (PWA) with on-foot walking routes per city: one loop door to door, numbered stops on an OpenStreetMap map, a list view, "seen" ticks, and a spoken audio guide per stop. Guide mode follows your GPS and starts the story when you reach a stop.
+A small installable web app (PWA) with on-foot walking routes per city: one loop door to door, numbered stops colour-coded by priority (red must see → orange → yellow → green optional) on an OpenStreetMap map, a list view, "seen" ticks, and a spoken audio guide per stop. Guide mode follows your GPS and starts the story when you reach a stop.
 
 | City | Route | Stops | Audio |
 |---|---|---|---|
-| Roma | Loop from Hotel Tempio di Pallade, ≈20 km | 25 | short descriptions, ≈4 min |
-| Napoli | Loop from Corso Umberto I, ≈12 km | 20 | short descriptions, ≈3.5 min |
-| Pompei | Porta Marina → Amphitheatre exit, ≈4 km | 22 | full guide scripts, ≈18 min |
+| Roma | Loop from Hotel Tempio di Pallade, ≈22 km | 36 | short descriptions, ≈4 min |
+| Napoli | Loop from Corso Umberto I, ≈13 km | 26 | short descriptions, ≈3.5 min |
+| Pompei | Porta Marina → Amphitheatre exit, ≈5.5 km | 34 | full guide scripts, ≈28 min |
 
 ## Solution architecture
 
@@ -85,6 +85,7 @@ flowchart LR
 - **Audio player:** plays `audio/<city>/NN-stop.mp3` when `audio/index.json` lists it, with lock-screen controls via the Media Session API. Falls back to the phone's speech synthesis (sentence by sentence) when no MP3 exists.
 - **Guide mode:** `navigator.geolocation.watchPosition` plus a screen wake lock. When you are within 30–60 m (depending on GPS accuracy) of a stop you have not seen, its audio starts; a finished story marks the stop as seen.
 - **Offline:** `sw.js` caches the app shell (network first, so updates arrive) and keeps MP3s from the in-app "Download audio for offline" button in a separate `apiedi-audio` cache, answering Safari's byte-range requests with 206 responses. Map tiles are not cached (OpenStreetMap tile policy).
+- **Positions:** checked against OpenStreetMap with `scripts/osm-check.mjs` (GitHub Action "OSM position check", report in `tools/osm-report.json`).
 - **Installable:** `manifest.webmanifest` + icons; opens full screen on Android, standalone on iOS.
 
 ## Audio generation
