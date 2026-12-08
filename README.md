@@ -8,7 +8,7 @@ A small installable web app (PWA) with on-foot walking routes per city: one loop
 |---|---|---|---|
 | Roma | Loop from Hotel Tempio di Pallade, ≈22 km | 36 | short descriptions, ≈4 min |
 | Napoli | Loop from Corso Umberto I, ≈13 km | 26 | short descriptions, ≈3.5 min |
-| Pompei | Porta Marina → Amphitheatre exit, ≈5.5 km | 34 | full guide scripts, ≈28 min |
+| Pompei | Porta Marina → Amphitheatre exit incl. Villa of the Mysteries, ≈8 km | 54 | full guide scripts, ≈45 min |
 
 ## Solution architecture
 
