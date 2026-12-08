@@ -139,7 +139,7 @@
   },
   "Antiquarium": {
    "f": "audio/pompeii/02-antiquarium.mp3",
-   "h": "35a8d17ac0f2",
+   "h": "2553453e6263",
    "s": 36
   },
   "Temple of Venus": {
@@ -199,8 +199,8 @@
   },
   "House of Pansa": {
    "f": "audio/pompeii/14-house-of-pansa.mp3",
-   "h": "531ab53cf2df",
-   "s": 35
+   "h": "61bec2dc2c42",
+   "s": 38
   },
   "House of the Tragic Poet": {
    "f": "audio/pompeii/15-house-of-the-tragic-poet.mp3",
@@ -209,141 +209,196 @@
   },
   "House of the Faun": {
    "f": "audio/pompeii/16-house-of-the-faun.mp3",
-   "h": "baaf7c482740",
-   "s": 57
+   "h": "5dcc8838519d",
+   "s": 56
   },
-  "House of the Small Fountain": {
-   "f": "audio/pompeii/17-house-of-the-small-fountain.mp3",
-   "h": "97739be3cded",
-   "s": 42
+  "House of the Dioscuri": {
+   "f": "audio/pompeii/17-house-of-the-dioscuri.mp3",
+   "h": "e3c0f540e7f4",
+   "s": 40
   },
   "House of the Vettii": {
    "f": "audio/pompeii/18-house-of-the-vettii.mp3",
-   "h": "c1f79164f2c3",
-   "s": 61
+   "h": "1f2ff5534ac4",
+   "s": 56
+  },
+  "House of the Golden Cupids": {
+   "f": "audio/pompeii/19-house-of-the-golden-cupids.mp3",
+   "h": "cbf54c3e990d",
+   "s": 39
   },
   "House of Sallust": {
-   "f": "audio/pompeii/19-house-of-sallust.mp3",
+   "f": "audio/pompeii/20-house-of-sallust.mp3",
    "h": "7f3700bb4409",
    "s": 38
   },
   "House of the Surgeon": {
-   "f": "audio/pompeii/20-house-of-the-surgeon.mp3",
+   "f": "audio/pompeii/21-house-of-the-surgeon.mp3",
    "h": "8a94af945e69",
    "s": 35
   },
   "Porta Ercolano & Street of Tombs": {
-   "f": "audio/pompeii/21-porta-ercolano-street-of-tombs.mp3",
+   "f": "audio/pompeii/22-porta-ercolano-street-of-tombs.mp3",
    "h": "66626186c5b8",
    "s": 42
   },
-  "Villa of the Mysteries": {
-   "f": "audio/pompeii/22-villa-of-the-mysteries.mp3",
-   "h": "2930c9bae926",
-   "s": 49
+  "Villa of Diomedes": {
+   "f": "audio/pompeii/23-villa-of-diomedes.mp3",
+   "h": "c9f3b56c4ce9",
+   "s": 43
   },
-  "Bakery of Modestus": {
-   "f": "audio/pompeii/23-bakery-of-modestus.mp3",
-   "h": "7a432d8580a3",
-   "s": 45
+  "Villa of the Mysteries": {
+   "f": "audio/pompeii/24-villa-of-the-mysteries.mp3",
+   "h": "791a5d6169f2",
+   "s": 50
+  },
+  "Bakery of Popidius Priscus": {
+   "f": "audio/pompeii/25-bakery-of-popidius-priscus.mp3",
+   "h": "261d2dfd2c48",
+   "s": 40
+  },
+  "House of the Wounded Bear": {
+   "f": "audio/pompeii/26-house-of-the-wounded-bear.mp3",
+   "h": "b47ffd252611",
+   "s": 35
   },
   "Lupanar": {
-   "f": "audio/pompeii/24-lupanar.mp3",
-   "h": "ba47cedcecef",
-   "s": 55
+   "f": "audio/pompeii/27-lupanar.mp3",
+   "h": "afa630bb0a38",
+   "s": 54
+  },
+  "House of Sirico": {
+   "f": "audio/pompeii/28-house-of-sirico.mp3",
+   "h": "4cbc4c8aba2a",
+   "s": 36
   },
   "Central Baths": {
-   "f": "audio/pompeii/25-central-baths.mp3",
-   "h": "8e30a3a68de1",
-   "s": 39
+   "f": "audio/pompeii/29-central-baths.mp3",
+   "h": "6696da32c804",
+   "s": 40
+  },
+  "House of the Silver Wedding": {
+   "f": "audio/pompeii/30-house-of-the-silver-wedding.mp3",
+   "h": "7977ab198f74",
+   "s": 37
+  },
+  "Thermopolium of Regio V": {
+   "f": "audio/pompeii/31-thermopolium-of-regio-v.mp3",
+   "h": "15ad87e220e1",
+   "s": 47
+  },
+  "House of Leda and the Swan": {
+   "f": "audio/pompeii/32-house-of-leda-and-the-swan.mp3",
+   "h": "46158b72576c",
+   "s": 42
+  },
+  "House of Marcus Lucretius": {
+   "f": "audio/pompeii/33-house-of-marcus-lucretius.mp3",
+   "h": "f17c0b05ef1f",
+   "s": 43
   },
   "Stabian Baths": {
-   "f": "audio/pompeii/26-stabian-baths.mp3",
+   "f": "audio/pompeii/34-stabian-baths.mp3",
    "h": "82c583d7055a",
    "s": 49
   },
   "Holconius Crossroads": {
-   "f": "audio/pompeii/27-holconius-crossroads.mp3",
-   "h": "8e4dca0168c8",
-   "s": 46
+   "f": "audio/pompeii/35-holconius-crossroads.mp3",
+   "h": "dfed5a023c0d",
+   "s": 52
   },
   "Temple of Isis": {
-   "f": "audio/pompeii/28-temple-of-isis.mp3",
+   "f": "audio/pompeii/36-temple-of-isis.mp3",
    "h": "73554c3243a1",
    "s": 53
   },
   "Triangular Forum": {
-   "f": "audio/pompeii/29-triangular-forum.mp3",
+   "f": "audio/pompeii/37-triangular-forum.mp3",
    "h": "854213f7c3d8",
    "s": 37
   },
   "Large Theatre": {
-   "f": "audio/pompeii/30-large-theatre.mp3",
+   "f": "audio/pompeii/38-large-theatre.mp3",
    "h": "31b60200f26a",
    "s": 50
   },
   "Odeion (Small Theatre)": {
-   "f": "audio/pompeii/31-odeion-small-theatre.mp3",
+   "f": "audio/pompeii/39-odeion-small-theatre.mp3",
    "h": "04d5ac6cafe9",
    "s": 37
   },
   "Quadriporticus (Gladiators’ Barracks)": {
-   "f": "audio/pompeii/32-quadriporticus-gladiators-barracks.mp3",
-   "h": "0d260fb51439",
+   "f": "audio/pompeii/40-quadriporticus-gladiators-barracks.mp3",
+   "h": "651d1443c7b2",
    "s": 51
   },
   "House of Menander": {
-   "f": "audio/pompeii/33-house-of-menander.mp3",
-   "h": "81b9bfddeaeb",
-   "s": 47
-  },
-  "House of the Ceii": {
-   "f": "audio/pompeii/34-house-of-the-ceii.mp3",
-   "h": "8bc0e3f0f225",
-   "s": 44
+   "f": "audio/pompeii/41-house-of-menander.mp3",
+   "h": "78ef7fab92b6",
+   "s": 49
   },
   "Fullonica of Stephanus": {
-   "f": "audio/pompeii/35-fullonica-of-stephanus.mp3",
-   "h": "d4fcf76f5307",
-   "s": 46
+   "f": "audio/pompeii/42-fullonica-of-stephanus.mp3",
+   "h": "58193a469d9f",
+   "s": 47
+  },
+  "House of the Lararium of Achilles": {
+   "f": "audio/pompeii/43-house-of-the-lararium-of-achilles.mp3",
+   "h": "20c9aff14169",
+   "s": 37
+  },
+  "House of Paquius Proculus": {
+   "f": "audio/pompeii/44-house-of-paquius-proculus.mp3",
+   "h": "6bd1bf3a4f3b",
+   "s": 37
+  },
+  "House of the Ephebe": {
+   "f": "audio/pompeii/45-house-of-the-ephebe.mp3",
+   "h": "4fdcc4b5a29e",
+   "s": 38
   },
   "Thermopolium of Vetutius Placidus": {
-   "f": "audio/pompeii/36-thermopolium-of-vetutius-placidus.mp3",
-   "h": "e77039710023",
-   "s": 50
+   "f": "audio/pompeii/46-thermopolium-of-vetutius-placidus.mp3",
+   "h": "4733b923a4ec",
+   "s": 51
+  },
+  "Insula of the Chaste Lovers": {
+   "f": "audio/pompeii/47-insula-of-the-chaste-lovers.mp3",
+   "h": "51fd513874f0",
+   "s": 39
+  },
+  "House of Trebius Valens": {
+   "f": "audio/pompeii/48-house-of-trebius-valens.mp3",
+   "h": "2f41e740dbff",
+   "s": 38
   },
   "House of Octavius Quartio": {
-   "f": "audio/pompeii/37-house-of-octavius-quartio.mp3",
-   "h": "5d8e48ad1d0c",
-   "s": 44
+   "f": "audio/pompeii/49-house-of-octavius-quartio.mp3",
+   "h": "f90b2cbe043b",
+   "s": 43
   },
   "House of Venus in the Shell": {
-   "f": "audio/pompeii/38-house-of-venus-in-the-shell.mp3",
-   "h": "7738ea097ee2",
+   "f": "audio/pompeii/50-house-of-venus-in-the-shell.mp3",
+   "h": "0c93df9453a2",
    "s": 41
   },
-  "Estate of Julia Felix": {
-   "f": "audio/pompeii/39-estate-of-julia-felix.mp3",
-   "h": "cd9a0092554b",
-   "s": 46
-  },
   "Large Palaestra": {
-   "f": "audio/pompeii/40-large-palaestra.mp3",
+   "f": "audio/pompeii/51-large-palaestra.mp3",
    "h": "2ef229e19209",
    "s": 41
   },
   "Amphitheatre": {
-   "f": "audio/pompeii/41-amphitheatre.mp3",
+   "f": "audio/pompeii/52-amphitheatre.mp3",
    "h": "f266164d4ab7",
    "s": 48
   },
   "Garden of the Fugitives": {
-   "f": "audio/pompeii/42-garden-of-the-fugitives.mp3",
+   "f": "audio/pompeii/53-garden-of-the-fugitives.mp3",
    "h": "03819d3ddba6",
    "s": 49
   },
   "Necropolis of Porta Nocera": {
-   "f": "audio/pompeii/43-necropolis-of-porta-nocera.mp3",
+   "f": "audio/pompeii/54-necropolis-of-porta-nocera.mp3",
    "h": "e42cc521e480",
    "s": 45
   }
