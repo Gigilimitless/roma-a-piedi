@@ -19,12 +19,15 @@ const q = `[out:json][timeout:90];
 );
 out center tags;`;
 
-const endpoints = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+const endpoints = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 let data;
-for (const ep of endpoints) {
+for (let round = 0; round < 4 && !data; round++) for (const ep of endpoints) {
+  if (data) break;
+  if (round) await new Promise(r => setTimeout(r, 8000 * round));
   try {
     const r = await fetch(ep, { method: "POST", body: new URLSearchParams({ data: q }), headers: { "User-Agent": "a-piedi-osm-list/1.0 (https://github.com/Gigilimitless/roma-a-piedi)" } });
-    if (r.ok) { data = await r.json(); break; }
+    const txt = await r.text();
+    if (r.ok && txt.trim().startsWith("{")) { data = JSON.parse(txt); break; }
     console.warn(ep, r.status);
   } catch (e) { console.warn(ep, e.message); }
 }
