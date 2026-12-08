@@ -1,0 +1,33 @@
+name: OSM position check
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: Comma-separated city ids (empty = all)
+        default: pompeii
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Look up every stop in OpenStreetMap (Nominatim)
+        env:
+          CITY: ${{ inputs.city }}
+        run: node scripts/osm-check.mjs
+      - name: Commit report
+        run: |
+          git config user.name "a-piedi-bot"
+          git config user.email "a-piedi-bot@users.noreply.github.com"
+          git add tools/osm-report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "OSM position report [skip ci]"
+          git pull --rebase
+          git push

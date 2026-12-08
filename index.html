@@ -14,13 +14,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
-:root{--bg:#f7f2ea;--surface:#fff;--ink:#231c17;--muted:#6f655b;--line:#e4dccf;--accent:#9c3b24;--accent-ink:#fff;--ok:#2e8b4e;
+:root{--bg:#f7f2ea;--surface:#fff;--ink:#231c17;--muted:#6f655b;--line:#e4dccf;--accent:#9c3b24;--accent-ink:#fff;--ok:#2e8b4e;--p1:#c62828;--p2:#e0691a;--p3:#e6b417;--p4:#2e8b4e;--p1i:#fff;--p2i:#fff;--p3i:#2b2100;--p4i:#fff;--seen:#8a8178;
 --zA:#9c3b24;--zB:#1f6f8b;--zC:#4a5560;--zD:#3f7d3a;--zE:#a07a10;
 --display:"Cormorant Garamond",Georgia,serif;--body:"Work Sans",system-ui,-apple-system,sans-serif;
 color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--p1:#ef5350;--p2:#f08a3e;--p3:#f2c94c;--p4:#5cc27a;--p1i:#1a0505;--p2i:#1f0f02;--p3i:#2b2100;--p4i:#06200d;--seen:#6b635b;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
  :root:not([data-theme="light"]) .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}}
-:root[data-theme="dark"]{--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
+:root[data-theme="dark"]{--bg:#171310;--surface:#221d19;--ink:#f1e9df;--muted:#aa9f93;--line:#38312b;--accent:#e58a63;--accent-ink:#1a110b;--ok:#5cc27a;--p1:#ef5350;--p2:#f08a3e;--p3:#f2c94c;--p4:#5cc27a;--p1i:#1a0505;--p2i:#1f0f02;--p3i:#2b2100;--p4i:#06200d;--seen:#6b635b;--zA:#e58a63;--zB:#5bb3d1;--zC:#a9b4bf;--zD:#7fbf76;--zE:#d9b64a;color-scheme:dark}
 :root[data-theme="dark"] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
@@ -61,7 +61,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
 .links a,.links button{font:600 .8rem var(--body);padding:.45rem .75rem;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--bg);cursor:pointer}
 .links a.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.links button.isseen{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.links button.isseen{background:var(--seen);border-color:var(--seen);color:#fff}
 .sp{flex:1}
 #listView{margin-top:14px}
 .zone{margin-top:22px}
@@ -71,8 +71,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .intro{color:var(--muted);font-size:.85rem;margin:.4rem 0 .2rem}
 ol{list-style:none;margin:0;padding:0}
 .poi{display:grid;grid-template-columns:30px 1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
-.num{width:28px;height:28px;border-radius:50%;background:var(--zc);color:#fff;display:grid;place-items:center;font:600 .78rem var(--body)}
-.poi.seen .num{background:var(--ok)}
+.num{width:28px;height:28px;border-radius:50%;background:var(--pc);color:var(--pci);display:grid;place-items:center;font:600 .78rem var(--body)}
+.poi.seen .num{background:var(--seen);color:#fff}
+.prl{position:absolute;left:10px;bottom:22px;z-index:500;display:flex;gap:8px;flex-wrap:wrap;font:500 11px var(--body);color:var(--ink);background:color-mix(in srgb,var(--surface) 90%,transparent);padding:4px 8px;border-radius:8px;pointer-events:none}
+.prl span{display:inline-flex;align-items:center;gap:4px}.prl i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.ptag{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:999px;font-weight:600;letter-spacing:.04em}
 .poi.seen .name{color:var(--muted);text-decoration:line-through}
 .name{font-weight:600;margin:0}
 .star{color:var(--accent);font-size:.8rem;margin-left:4px}
@@ -123,7 +126,7 @@ body.hasplayer .wrap{padding-bottom:96px}
 <div class="chips" id="chips" role="group" aria-label="Filter"></div>
 </div>
 <section id="mapView">
-<div class="mapbox"><div id="map" role="region" aria-label="Map with numbered stops"></div></div>
+<div class="mapbox"><div id="map" role="region" aria-label="Map with numbered stops"></div><div class="prl" aria-hidden="true"><span><i style="background:var(--p1)"></i>Must see</span><span><i style="background:var(--p2)"></i>Recommended</span><span><i style="background:var(--p3)"></i>Nice</span><span><i style="background:var(--p4)"></i>Optional</span></div></div>
 <div class="card" id="card"></div>
 </section>
 <section id="listView" hidden></section>
@@ -149,7 +152,9 @@ const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"
 let C,Z,P,HOME,filter="all",sel=0,seen={},touched=false;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const save=()=>store.set("apiedi-seen-"+C.id,JSON.stringify(seen));
-const vis=p=>filter==="all"||(filter==="must"?p.must:p.z===filter);
+const PRN=["","Must see","Recommended","Nice to see","Optional"];
+const pc=n=>`var(--p${n||3})`,pci=n=>`var(--p${n||3}i)`;
+const vis=p=>filter==="all"||(filter==="must"?p.pr===1:filter==="top"?p.pr<=2:p.z===filter);
 const q=p=>encodeURIComponent(p.n+", "+C.name);
 const gRoute=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}&travelmode=walking`;
 const gHome=()=>`https://www.google.com/maps/dir/?api=1&destination=${HOME.lat},${HOME.lon}&travelmode=walking`;
@@ -189,7 +194,7 @@ function loadCity(id){
 }
 const isSeen=p=>!!seen[p.n];
 function icon(p){const on=p.i===sel,sn=isSeen(p),r=on?30:24;
- return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--ok)":zc(p.z)}">${sn?"✓":p.no}${p.must&&!sn?"<i>★</i>":""}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
+ return L.divIcon({className:"",iconSize:[r,r],iconAnchor:[r/2,r/2],html:`<div class="mk${on?" on":""}" style="width:${r}px;height:${r}px;background:${sn?"var(--seen)":pc(p.pr)};color:${sn?"#fff":pci(p.pr)}">${sn?"✓":p.no}${on?`<b>${esc(p.n)}</b>`:""}</div>`})}
 function draw(){
  const hm=[HOME.lat,HOME.lon],onlyZone=filter.length===1;
  Z.forEach((z,zi)=>{const l=P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon]);if(!l.length){lines[z.id].setLatLngs([]);return}
@@ -209,14 +214,14 @@ window.addEventListener("hashchange",()=>{const id=location.hash.slice(1);if(id&
 
 // chips
 function renderChips(){
- const defs=[{id:"all",l:"All "+P.length},{id:"must",l:"★ Essentials"},...Z.map(z=>({id:z.id,l:z.n,c:zc(z.id)}))];
+ const defs=[{id:"all",l:"All "+P.length},{id:"must",l:"Must-sees",c:pc(1)},{id:"top",l:"Must + recommended",c:pc(2)},...Z.map(z=>({id:z.id,l:z.n,c:zc(z.id)}))];
  $("chips").innerHTML=defs.map(d=>`<button class="chip" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.c?`<span class="dot" style="background:${d.c}"></span>`:""}${esc(d.l)}</button>`).join("")}
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;renderChips();renderList();const v=P.filter(vis);if(v.length&&!vis(P[sel]))sel=v[0].i;renderCard();draw();fitTo(v)});
 
 // card
 function renderCard(){
  const p=P[sel],z=Z.find(z=>z.id===p.z),zl=P.filter(q=>q.z===p.z),first=zl[0]===p,last=zl[zl.length-1]===p;
- $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
+ $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no} · <span class="ptag" style="background:${pc(p.pr)};color:${pci(p.pr)}">${PRN[p.pr||3]}</span></div>
  <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p>${last&&z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}
  <div class="links"><button id="listenB" class="listen">${cur&&cur.p.n===p.n?"■ Stop audio":"▶ Listen"}${p.au||audioFor(p)?"":" (short)"}</button><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
  $("seenB").onclick=()=>toggle(p);$("listenB").onclick=()=>{if(cur&&cur.p.n===p.n)stopAudio();else speak(p)};$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
@@ -230,7 +235,7 @@ function renderList(){
  Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p));if(!l.length)return;
   const done=l.filter(isSeen).length;
   o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${esc(z.k)} · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>${z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}<ol>`;
-  l.forEach(p=>{const sn=isSeen(p);o+=`<li class="poi${sn?" seen":""}"><span class="num">${sn?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p><div class="acts"><button data-listen="${p.i}">▶ Listen</button><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${sn?"checked":""}>Seen</label></li>`});
+  l.forEach(p=>{const sn=isSeen(p);o+=`<li class="poi${sn?" seen":""}" style="--pc:${pc(p.pr)};--pci:${pci(p.pr)}"><span class="num" title="${PRN[p.pr||3]}">${sn?"✓":p.no}</span><div><p class="name">${esc(p.n)}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p><div class="acts"><button data-listen="${p.i}">▶ Listen</button><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${sn?"checked":""}>Seen</label></li>`});
   o+=`</ol></section>`});
  Lv.innerHTML=o}
 Lv.addEventListener("click",e=>{const a=e.target.closest("[data-listen]");if(a){speak(P[+a.dataset.listen]);return}const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});

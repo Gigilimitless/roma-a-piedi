@@ -40,16 +40,28 @@ async function synth(text) {
   throw new Error("Azure TTS failed after retries");
 }
 
+// Phase 1: park every existing file under a temp name keyed by its hash, so renumbered stops
+// can never overwrite each other's audio.
+for (const [id, c] of Object.entries(CITIES)) {
+  const dir = path.join(root, "audio", id), tmp = path.join(dir, ".tmp");
+  fs.mkdirSync(tmp, { recursive: true });
+  for (const e of Object.values(old[id] || {})) {
+    const src = path.join(root, e.f);
+    if (fs.existsSync(src)) fs.renameSync(src, path.join(tmp, e.h + ".mp3"));
+  }
+}
+// Phase 2: place unchanged files under their new names, generate the rest.
 for (const [id, c] of Object.entries(CITIES)) {
   out[id] = {};
-  const dir = path.join(root, "audio", id); fs.mkdirSync(dir, { recursive: true });
+  const dir = path.join(root, "audio", id), tmp = path.join(dir, ".tmp");
+  const prevByHash = Object.fromEntries(Object.values(old[id] || {}).map(e => [e.h, e]));
   for (const [i, p] of c.stops.entries()) {
     const text = textFor(p), h = crypto.createHash("sha1").update(VOICE + "|" + text).digest("hex").slice(0, 12);
     const rel = `audio/${id}/${String(i + 1).padStart(2, "0")}-${slug(p.n)}.mp3`;
-    const prev = old[id] && old[id][p.n];
-    if (prev && prev.h === h && fs.existsSync(path.join(root, prev.f))) {
-      if (prev.f !== rel) fs.renameSync(path.join(root, prev.f), path.join(root, rel));
-      out[id][p.n] = { f: rel, h, s: prev.s }; kept++; continue;
+    const parked = path.join(tmp, h + ".mp3");
+    if (fs.existsSync(parked)) {
+      fs.renameSync(parked, path.join(root, rel));
+      out[id][p.n] = { f: rel, h, s: (prevByHash[h] || {}).s }; kept++; continue;
     }
     const buf = await synth(text);
     fs.writeFileSync(path.join(root, rel), buf);
@@ -57,9 +69,10 @@ for (const [id, c] of Object.entries(CITIES)) {
     made++; chars += text.length;
     console.log(`✓ ${rel} (${text.length} chars)`);
   }
-  // remove audio files no longer referenced
+  // Phase 3: drop parked files nobody uses any more, and stray files.
+  fs.rmSync(tmp, { recursive: true, force: true });
   const keep = new Set(Object.values(out[id]).map(x => path.basename(x.f)));
-  for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.unlinkSync(path.join(dir, f));
+  for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(path.join(dir, f), { recursive: true, force: true });
 }
 out._voice = VOICE;
 fs.writeFileSync(idxFile, JSON.stringify(out, null, 1) + "\n");

@@ -1,7 +1,7 @@
 // A Piedi service worker: makes the app installable and keeps the plan usable offline.
 // App files: network first (so updates show up), cache as fallback.
 // Map tiles are not cached here (OpenStreetMap's tile policy discourages offline caching).
-const CACHE = "apiedi-v5";
+const CACHE = "apiedi-v6";
 const AUDIO_CACHE = "apiedi-audio"; // filled by the in-app "Download audio" button
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
