@@ -20,85 +20,115 @@
    "h": "a524aed6a9ab",
    "s": 13
   },
+  "San Lorenzo Maggiore": {
+   "f": "audio/naples/05-san-lorenzo-maggiore.mp3",
+   "h": "dfe81c629a30",
+   "s": 10
+  },
+  "Purgatorio ad Arco": {
+   "f": "audio/naples/06-purgatorio-ad-arco.mp3",
+   "h": "87ade1e0ed41",
+   "s": 12
+  },
   "Via dei Tribunali": {
-   "f": "audio/naples/05-via-dei-tribunali.mp3",
+   "f": "audio/naples/07-via-dei-tribunali.mp3",
    "h": "2e718995b604",
    "s": 10
   },
   "Via San Gregorio Armeno": {
-   "f": "audio/naples/06-via-san-gregorio-armeno.mp3",
+   "f": "audio/naples/08-via-san-gregorio-armeno.mp3",
    "h": "be9954ed417a",
    "s": 10
   },
+  "Corpo di Napoli (Nile statue)": {
+   "f": "audio/naples/09-corpo-di-napoli-nile-statue.mp3",
+   "h": "a458e97d52dd",
+   "s": 14
+  },
   "Piazza San Domenico Maggiore": {
-   "f": "audio/naples/07-piazza-san-domenico-maggiore.mp3",
+   "f": "audio/naples/10-piazza-san-domenico-maggiore.mp3",
    "h": "44f2b836b085",
    "s": 12
   },
   "Santa Chiara": {
-   "f": "audio/naples/08-santa-chiara.mp3",
+   "f": "audio/naples/11-santa-chiara.mp3",
    "h": "1bcd5f401c75",
    "s": 11
   },
   "Gesù Nuovo": {
-   "f": "audio/naples/09-gesu-nuovo.mp3",
+   "f": "audio/naples/12-gesu-nuovo.mp3",
    "h": "a436ecb583ea",
    "s": 10
   },
   "Piazza Dante & Port’Alba": {
-   "f": "audio/naples/10-piazza-dante-port-alba.mp3",
+   "f": "audio/naples/13-piazza-dante-port-alba.mp3",
    "h": "d5d19aa5bdcb",
    "s": 11
   },
+  "Galleria Principe di Napoli": {
+   "f": "audio/naples/14-galleria-principe-di-napoli.mp3",
+   "h": "d3c47a8b25a9",
+   "s": 13
+  },
   "Pignasecca market": {
-   "f": "audio/naples/11-pignasecca-market.mp3",
+   "f": "audio/naples/15-pignasecca-market.mp3",
    "h": "50487f23bbcf",
    "s": 8
   },
   "Pedamentina di San Martino": {
-   "f": "audio/naples/12-pedamentina-di-san-martino.mp3",
+   "f": "audio/naples/16-pedamentina-di-san-martino.mp3",
    "h": "5e50aea42e73",
    "s": 12
   },
   "Largo San Martino belvedere": {
-   "f": "audio/naples/13-largo-san-martino-belvedere.mp3",
+   "f": "audio/naples/17-largo-san-martino-belvedere.mp3",
    "h": "44ab0cab93fd",
    "s": 10
   },
   "Largo Maradona": {
-   "f": "audio/naples/14-largo-maradona.mp3",
+   "f": "audio/naples/18-largo-maradona.mp3",
    "h": "abcbb7e13177",
    "s": 12
   },
   "Galleria Umberto I": {
-   "f": "audio/naples/15-galleria-umberto-i.mp3",
+   "f": "audio/naples/19-galleria-umberto-i.mp3",
    "h": "17f10c0d2194",
    "s": 10
   },
   "Teatro di San Carlo": {
-   "f": "audio/naples/16-teatro-di-san-carlo.mp3",
+   "f": "audio/naples/20-teatro-di-san-carlo.mp3",
    "h": "73a7062b42ec",
    "s": 10
   },
   "Piazza del Plebiscito": {
-   "f": "audio/naples/17-piazza-del-plebiscito.mp3",
+   "f": "audio/naples/21-piazza-del-plebiscito.mp3",
    "h": "5a49e9f5318c",
    "s": 14
   },
   "Castel dell’Ovo & Borgo Marinari": {
-   "f": "audio/naples/18-castel-dell-ovo-borgo-marinari.mp3",
+   "f": "audio/naples/22-castel-dell-ovo-borgo-marinari.mp3",
    "h": "ee05335f6e95",
    "s": 13
   },
+  "Fontana dell’Immacolatella": {
+   "f": "audio/naples/23-fontana-dell-immacolatella.mp3",
+   "h": "db68326aca5e",
+   "s": 10
+  },
   "Castel Nuovo (Maschio Angioino)": {
-   "f": "audio/naples/19-castel-nuovo-maschio-angioino.mp3",
+   "f": "audio/naples/24-castel-nuovo-maschio-angioino.mp3",
    "h": "432c38b3d2c0",
    "s": 10
   },
   "Corso Umberto I": {
-   "f": "audio/naples/20-corso-umberto-i.mp3",
+   "f": "audio/naples/25-corso-umberto-i.mp3",
    "h": "42635924bb31",
    "s": 10
+  },
+  "Mercato di Porta Nolana": {
+   "f": "audio/naples/26-mercato-di-porta-nolana.mp3",
+   "h": "b1882d89c1bc",
+   "s": 12
   }
  },
  "pompeii": {
@@ -122,95 +152,155 @@
    "h": "baa98849b14c",
    "s": 54
   },
+  "Mensa Ponderaria": {
+   "f": "audio/pompeii/05-mensa-ponderaria.mp3",
+   "h": "7456cd367014",
+   "s": 41
+  },
   "Temple of Jupiter": {
-   "f": "audio/pompeii/05-temple-of-jupiter.mp3",
+   "f": "audio/pompeii/06-temple-of-jupiter.mp3",
    "h": "0fc51d85af29",
    "s": 47
   },
   "Macellum": {
-   "f": "audio/pompeii/06-macellum.mp3",
+   "f": "audio/pompeii/07-macellum.mp3",
    "h": "3b4e9924542f",
    "s": 46
   },
   "Forum Baths": {
-   "f": "audio/pompeii/07-forum-baths.mp3",
+   "f": "audio/pompeii/08-forum-baths.mp3",
    "h": "847545067dbf",
    "s": 48
   },
   "House of the Tragic Poet": {
-   "f": "audio/pompeii/08-house-of-the-tragic-poet.mp3",
+   "f": "audio/pompeii/09-house-of-the-tragic-poet.mp3",
    "h": "f257bc0c1ff0",
    "s": 48
   },
   "House of the Faun": {
-   "f": "audio/pompeii/09-house-of-the-faun.mp3",
-   "h": "e99903bdf777",
-   "s": 54
-  },
-  "House of the Vettii": {
-   "f": "audio/pompeii/10-house-of-the-vettii.mp3",
-   "h": "0f4b2d4e632e",
+   "f": "audio/pompeii/10-house-of-the-faun.mp3",
+   "h": "baaf7c482740",
    "s": 57
   },
-  "Lupanar": {
-   "f": "audio/pompeii/11-lupanar.mp3",
-   "h": "952ee35cc07d",
-   "s": 55
+  "House of the Small Fountain": {
+   "f": "audio/pompeii/11-house-of-the-small-fountain.mp3",
+   "h": "97739be3cded",
+   "s": 42
   },
-  "Stabian Baths": {
-   "f": "audio/pompeii/12-stabian-baths.mp3",
-   "h": "40808fa29a0b",
+  "House of the Vettii": {
+   "f": "audio/pompeii/12-house-of-the-vettii.mp3",
+   "h": "21f2c4871a35",
+   "s": 59
+  },
+  "Porta Ercolano & Street of Tombs": {
+   "f": "audio/pompeii/13-porta-ercolano-street-of-tombs.mp3",
+   "h": "66626186c5b8",
+   "s": 42
+  },
+  "Villa of the Mysteries": {
+   "f": "audio/pompeii/14-villa-of-the-mysteries.mp3",
+   "h": "2930c9bae926",
    "s": 49
   },
+  "Bakery of Modestus": {
+   "f": "audio/pompeii/15-bakery-of-modestus.mp3",
+   "h": "7a432d8580a3",
+   "s": 45
+  },
+  "Lupanar": {
+   "f": "audio/pompeii/16-lupanar.mp3",
+   "h": "48137f2f8fe7",
+   "s": 54
+  },
+  "Stabian Baths": {
+   "f": "audio/pompeii/17-stabian-baths.mp3",
+   "h": "82c583d7055a",
+   "s": 49
+  },
+  "Holconius Crossroads": {
+   "f": "audio/pompeii/18-holconius-crossroads.mp3",
+   "h": "8e4dca0168c8",
+   "s": 46
+  },
+  "Temple of Isis": {
+   "f": "audio/pompeii/19-temple-of-isis.mp3",
+   "h": "73554c3243a1",
+   "s": 53
+  },
+  "Triangular Forum": {
+   "f": "audio/pompeii/20-triangular-forum.mp3",
+   "h": "854213f7c3d8",
+   "s": 37
+  },
   "Large Theatre": {
-   "f": "audio/pompeii/13-large-theatre.mp3",
-   "h": "36b6b4601e33",
+   "f": "audio/pompeii/21-large-theatre.mp3",
+   "h": "31b60200f26a",
    "s": 50
   },
+  "Odeion (Small Theatre)": {
+   "f": "audio/pompeii/22-odeion-small-theatre.mp3",
+   "h": "04d5ac6cafe9",
+   "s": 37
+  },
   "Quadriporticus (Gladiators’ Barracks)": {
-   "f": "audio/pompeii/14-quadriporticus-gladiators-barracks.mp3",
+   "f": "audio/pompeii/23-quadriporticus-gladiators-barracks.mp3",
    "h": "0d260fb51439",
    "s": 51
   },
   "House of Menander": {
-   "f": "audio/pompeii/15-house-of-menander.mp3",
+   "f": "audio/pompeii/24-house-of-menander.mp3",
    "h": "81b9bfddeaeb",
    "s": 47
   },
   "House of the Ceii": {
-   "f": "audio/pompeii/16-house-of-the-ceii.mp3",
+   "f": "audio/pompeii/25-house-of-the-ceii.mp3",
    "h": "8bc0e3f0f225",
    "s": 44
   },
   "Fullonica of Stephanus": {
-   "f": "audio/pompeii/17-fullonica-of-stephanus.mp3",
+   "f": "audio/pompeii/26-fullonica-of-stephanus.mp3",
    "h": "d4fcf76f5307",
    "s": 46
   },
   "Thermopolium of Vetutius Placidus": {
-   "f": "audio/pompeii/18-thermopolium-of-vetutius-placidus.mp3",
+   "f": "audio/pompeii/27-thermopolium-of-vetutius-placidus.mp3",
    "h": "e77039710023",
    "s": 50
   },
   "House of Octavius Quartio": {
-   "f": "audio/pompeii/19-house-of-octavius-quartio.mp3",
-   "h": "6a9b995ef33f",
-   "s": 45
+   "f": "audio/pompeii/28-house-of-octavius-quartio.mp3",
+   "h": "5d8e48ad1d0c",
+   "s": 44
+  },
+  "House of Venus in the Shell": {
+   "f": "audio/pompeii/29-house-of-venus-in-the-shell.mp3",
+   "h": "7738ea097ee2",
+   "s": 41
+  },
+  "Estate of Julia Felix": {
+   "f": "audio/pompeii/30-estate-of-julia-felix.mp3",
+   "h": "cd9a0092554b",
+   "s": 46
   },
   "Large Palaestra": {
-   "f": "audio/pompeii/20-large-palaestra.mp3",
+   "f": "audio/pompeii/31-large-palaestra.mp3",
    "h": "2ef229e19209",
    "s": 41
   },
   "Amphitheatre": {
-   "f": "audio/pompeii/21-amphitheatre.mp3",
+   "f": "audio/pompeii/32-amphitheatre.mp3",
    "h": "f266164d4ab7",
    "s": 48
   },
   "Garden of the Fugitives": {
-   "f": "audio/pompeii/22-garden-of-the-fugitives.mp3",
-   "h": "6758615716b9",
+   "f": "audio/pompeii/33-garden-of-the-fugitives.mp3",
+   "h": "03819d3ddba6",
    "s": 49
+  },
+  "Necropolis of Porta Nocera": {
+   "f": "audio/pompeii/34-necropolis-of-porta-nocera.mp3",
+   "h": "e42cc521e480",
+   "s": 45
   }
  },
  "rome": {
@@ -224,118 +314,173 @@
    "h": "b805c7f5d998",
    "s": 11
   },
+  "Porta Magica": {
+   "f": "audio/rome/03-porta-magica.mp3",
+   "h": "c54ad08edfa4",
+   "s": 13
+  },
   "Santa Maria Maggiore": {
-   "f": "audio/rome/03-santa-maria-maggiore.mp3",
+   "f": "audio/rome/04-santa-maria-maggiore.mp3",
    "h": "d115faa5ce49",
    "s": 13
   },
   "Santa Prassede": {
-   "f": "audio/rome/04-santa-prassede.mp3",
+   "f": "audio/rome/05-santa-prassede.mp3",
    "h": "eba66e548900",
    "s": 8
   },
+  "Basilica di San Clemente": {
+   "f": "audio/rome/06-basilica-di-san-clemente.mp3",
+   "h": "ecc958374430",
+   "s": 15
+  },
   "Colosseo": {
-   "f": "audio/rome/05-colosseo.mp3",
+   "f": "audio/rome/07-colosseo.mp3",
    "h": "53d92badc2d3",
    "s": 8
   },
   "Arco di Costantino": {
-   "f": "audio/rome/06-arco-di-costantino.mp3",
+   "f": "audio/rome/08-arco-di-costantino.mp3",
    "h": "3c3822ac8f9d",
    "s": 8
   },
   "Roman Forum viewpoint": {
-   "f": "audio/rome/07-roman-forum-viewpoint.mp3",
+   "f": "audio/rome/09-roman-forum-viewpoint.mp3",
    "h": "a1f76c53324e",
    "s": 9
   },
+  "Colonna Traiana": {
+   "f": "audio/rome/10-colonna-traiana.mp3",
+   "h": "c8bd5443b842",
+   "s": 13
+  },
   "Piazza Venezia & Vittoriano": {
-   "f": "audio/rome/08-piazza-venezia-vittoriano.mp3",
+   "f": "audio/rome/11-piazza-venezia-vittoriano.mp3",
    "h": "020692a77395",
    "s": 10
   },
   "Piazza del Campidoglio": {
-   "f": "audio/rome/09-piazza-del-campidoglio.mp3",
+   "f": "audio/rome/12-piazza-del-campidoglio.mp3",
    "h": "b326a7b36178",
    "s": 9
   },
   "Bocca della Verità": {
-   "f": "audio/rome/10-bocca-della-verita.mp3",
+   "f": "audio/rome/13-bocca-della-verita.mp3",
    "h": "025bc0787760",
    "s": 8
   },
+  "Teatro di Marcello": {
+   "f": "audio/rome/14-teatro-di-marcello.mp3",
+   "h": "18ff450cc238",
+   "s": 12
+  },
   "Isola Tiberina": {
-   "f": "audio/rome/11-isola-tiberina.mp3",
+   "f": "audio/rome/15-isola-tiberina.mp3",
    "h": "c761fb60f938",
    "s": 9
   },
+  "Portico d’Ottavia & the Ghetto": {
+   "f": "audio/rome/16-portico-d-ottavia-the-ghetto.mp3",
+   "h": "5e05042f3db4",
+   "s": 14
+  },
+  "Fontana delle Tartarughe": {
+   "f": "audio/rome/17-fontana-delle-tartarughe.mp3",
+   "h": "f6b10cb185c0",
+   "s": 12
+  },
   "Largo di Torre Argentina": {
-   "f": "audio/rome/12-largo-di-torre-argentina.mp3",
+   "f": "audio/rome/18-largo-di-torre-argentina.mp3",
    "h": "d29698dd9bb1",
    "s": 8
   },
   "Campo de’ Fiori": {
-   "f": "audio/rome/13-campo-de-fiori.mp3",
+   "f": "audio/rome/19-campo-de-fiori.mp3",
    "h": "17602a29a1e9",
    "s": 9
   },
   "Piazza Navona": {
-   "f": "audio/rome/14-piazza-navona.mp3",
+   "f": "audio/rome/20-piazza-navona.mp3",
    "h": "5a3ecd244e87",
    "s": 8
   },
+  "San Luigi dei Francesi": {
+   "f": "audio/rome/21-san-luigi-dei-francesi.mp3",
+   "h": "654ce740ef5b",
+   "s": 12
+  },
   "Pantheon": {
-   "f": "audio/rome/15-pantheon.mp3",
+   "f": "audio/rome/22-pantheon.mp3",
    "h": "2c355e8db8b2",
    "s": 10
   },
+  "Santa Maria sopra Minerva": {
+   "f": "audio/rome/23-santa-maria-sopra-minerva.mp3",
+   "h": "50015ee3dac9",
+   "s": 14
+  },
   "Sant’Ignazio": {
-   "f": "audio/rome/16-sant-ignazio.mp3",
+   "f": "audio/rome/24-sant-ignazio.mp3",
    "h": "d407d6340751",
    "s": 10
   },
+  "Piazza di Pietra": {
+   "f": "audio/rome/25-piazza-di-pietra.mp3",
+   "h": "ca7f1ade8482",
+   "s": 10
+  },
   "Fontana di Trevi": {
-   "f": "audio/rome/17-fontana-di-trevi.mp3",
+   "f": "audio/rome/26-fontana-di-trevi.mp3",
    "h": "9a9bb004a46c",
    "s": 13
   },
   "Piazza di Spagna & Spanish Steps": {
-   "f": "audio/rome/18-piazza-di-spagna-spanish-steps.mp3",
+   "f": "audio/rome/27-piazza-di-spagna-spanish-steps.mp3",
    "h": "c8680434f52a",
    "s": 11
   },
   "Via Margutta": {
-   "f": "audio/rome/19-via-margutta.mp3",
+   "f": "audio/rome/28-via-margutta.mp3",
    "h": "d286e3f52f9f",
    "s": 8
   },
   "Piazza del Popolo": {
-   "f": "audio/rome/20-piazza-del-popolo.mp3",
+   "f": "audio/rome/29-piazza-del-popolo.mp3",
    "h": "ab0ce355ea29",
    "s": 10
   },
   "Mausoleo di Augusto": {
-   "f": "audio/rome/21-mausoleo-di-augusto.mp3",
+   "f": "audio/rome/30-mausoleo-di-augusto.mp3",
    "h": "dde7c7cbafd4",
    "s": 11
   },
   "Castel & Ponte Sant’Angelo": {
-   "f": "audio/rome/22-castel-ponte-sant-angelo.mp3",
+   "f": "audio/rome/31-castel-ponte-sant-angelo.mp3",
    "h": "e9e93936d55b",
    "s": 11
   },
   "Gianicolo terrace": {
-   "f": "audio/rome/23-gianicolo-terrace.mp3",
+   "f": "audio/rome/32-gianicolo-terrace.mp3",
    "h": "44e152dd92c5",
    "s": 16
   },
+  "Fontana dell’Acqua Paola": {
+   "f": "audio/rome/33-fontana-dell-acqua-paola.mp3",
+   "h": "73058633ea1d",
+   "s": 13
+  },
+  "Tempietto del Bramante": {
+   "f": "audio/rome/34-tempietto-del-bramante.mp3",
+   "h": "490feaaff3ff",
+   "s": 14
+  },
   "Santa Maria in Trastevere": {
-   "f": "audio/rome/24-santa-maria-in-trastevere.mp3",
+   "f": "audio/rome/35-santa-maria-in-trastevere.mp3",
    "h": "0f7eec7073dc",
    "s": 11
   },
   "Piazza Trilussa": {
-   "f": "audio/rome/25-piazza-trilussa.mp3",
+   "f": "audio/rome/36-piazza-trilussa.mp3",
    "h": "ecb51e3055c3",
    "s": 9
   }
