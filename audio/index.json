@@ -1,1 +1,344 @@
-{}
+{
+ "naples": {
+  "Porta Capuana": {
+   "f": "audio/naples/01-porta-capuana.mp3",
+   "h": "931008726c3c",
+   "s": 10
+  },
+  "San Gennaro mural by Jorit": {
+   "f": "audio/naples/02-san-gennaro-mural-by-jorit.mp3",
+   "h": "4eabe497be20",
+   "s": 12
+  },
+  "Duomo di Napoli": {
+   "f": "audio/naples/03-duomo-di-napoli.mp3",
+   "h": "576cb91b8bbd",
+   "s": 10
+  },
+  "Banksy’s Madonna con la pistola": {
+   "f": "audio/naples/04-banksy-s-madonna-con-la-pistola.mp3",
+   "h": "a524aed6a9ab",
+   "s": 13
+  },
+  "Via dei Tribunali": {
+   "f": "audio/naples/05-via-dei-tribunali.mp3",
+   "h": "2e718995b604",
+   "s": 10
+  },
+  "Via San Gregorio Armeno": {
+   "f": "audio/naples/06-via-san-gregorio-armeno.mp3",
+   "h": "be9954ed417a",
+   "s": 10
+  },
+  "Piazza San Domenico Maggiore": {
+   "f": "audio/naples/07-piazza-san-domenico-maggiore.mp3",
+   "h": "44f2b836b085",
+   "s": 12
+  },
+  "Santa Chiara": {
+   "f": "audio/naples/08-santa-chiara.mp3",
+   "h": "1bcd5f401c75",
+   "s": 11
+  },
+  "Gesù Nuovo": {
+   "f": "audio/naples/09-gesu-nuovo.mp3",
+   "h": "a436ecb583ea",
+   "s": 10
+  },
+  "Piazza Dante & Port’Alba": {
+   "f": "audio/naples/10-piazza-dante-port-alba.mp3",
+   "h": "d5d19aa5bdcb",
+   "s": 11
+  },
+  "Pignasecca market": {
+   "f": "audio/naples/11-pignasecca-market.mp3",
+   "h": "50487f23bbcf",
+   "s": 8
+  },
+  "Pedamentina di San Martino": {
+   "f": "audio/naples/12-pedamentina-di-san-martino.mp3",
+   "h": "5e50aea42e73",
+   "s": 12
+  },
+  "Largo San Martino belvedere": {
+   "f": "audio/naples/13-largo-san-martino-belvedere.mp3",
+   "h": "44ab0cab93fd",
+   "s": 10
+  },
+  "Largo Maradona": {
+   "f": "audio/naples/14-largo-maradona.mp3",
+   "h": "abcbb7e13177",
+   "s": 12
+  },
+  "Galleria Umberto I": {
+   "f": "audio/naples/15-galleria-umberto-i.mp3",
+   "h": "17f10c0d2194",
+   "s": 10
+  },
+  "Teatro di San Carlo": {
+   "f": "audio/naples/16-teatro-di-san-carlo.mp3",
+   "h": "73a7062b42ec",
+   "s": 10
+  },
+  "Piazza del Plebiscito": {
+   "f": "audio/naples/17-piazza-del-plebiscito.mp3",
+   "h": "5a49e9f5318c",
+   "s": 14
+  },
+  "Castel dell’Ovo & Borgo Marinari": {
+   "f": "audio/naples/18-castel-dell-ovo-borgo-marinari.mp3",
+   "h": "ee05335f6e95",
+   "s": 13
+  },
+  "Castel Nuovo (Maschio Angioino)": {
+   "f": "audio/naples/19-castel-nuovo-maschio-angioino.mp3",
+   "h": "432c38b3d2c0",
+   "s": 10
+  },
+  "Corso Umberto I": {
+   "f": "audio/naples/20-corso-umberto-i.mp3",
+   "h": "42635924bb31",
+   "s": 10
+  }
+ },
+ "pompeii": {
+  "Porta Marina": {
+   "f": "audio/pompeii/01-porta-marina.mp3",
+   "h": "7ec4d1e60e48",
+   "s": 55
+  },
+  "Basilica": {
+   "f": "audio/pompeii/02-basilica.mp3",
+   "h": "a06d9d9f5591",
+   "s": 53
+  },
+  "Sanctuary of Apollo": {
+   "f": "audio/pompeii/03-sanctuary-of-apollo.mp3",
+   "h": "0b6ad7eea1e8",
+   "s": 47
+  },
+  "Forum": {
+   "f": "audio/pompeii/04-forum.mp3",
+   "h": "baa98849b14c",
+   "s": 54
+  },
+  "Temple of Jupiter": {
+   "f": "audio/pompeii/05-temple-of-jupiter.mp3",
+   "h": "0fc51d85af29",
+   "s": 47
+  },
+  "Macellum": {
+   "f": "audio/pompeii/06-macellum.mp3",
+   "h": "3b4e9924542f",
+   "s": 46
+  },
+  "Forum Baths": {
+   "f": "audio/pompeii/07-forum-baths.mp3",
+   "h": "847545067dbf",
+   "s": 48
+  },
+  "House of the Tragic Poet": {
+   "f": "audio/pompeii/08-house-of-the-tragic-poet.mp3",
+   "h": "f257bc0c1ff0",
+   "s": 48
+  },
+  "House of the Faun": {
+   "f": "audio/pompeii/09-house-of-the-faun.mp3",
+   "h": "e99903bdf777",
+   "s": 54
+  },
+  "House of the Vettii": {
+   "f": "audio/pompeii/10-house-of-the-vettii.mp3",
+   "h": "0f4b2d4e632e",
+   "s": 57
+  },
+  "Lupanar": {
+   "f": "audio/pompeii/11-lupanar.mp3",
+   "h": "952ee35cc07d",
+   "s": 55
+  },
+  "Stabian Baths": {
+   "f": "audio/pompeii/12-stabian-baths.mp3",
+   "h": "40808fa29a0b",
+   "s": 49
+  },
+  "Large Theatre": {
+   "f": "audio/pompeii/13-large-theatre.mp3",
+   "h": "36b6b4601e33",
+   "s": 50
+  },
+  "Quadriporticus (Gladiators’ Barracks)": {
+   "f": "audio/pompeii/14-quadriporticus-gladiators-barracks.mp3",
+   "h": "0d260fb51439",
+   "s": 51
+  },
+  "House of Menander": {
+   "f": "audio/pompeii/15-house-of-menander.mp3",
+   "h": "81b9bfddeaeb",
+   "s": 47
+  },
+  "House of the Ceii": {
+   "f": "audio/pompeii/16-house-of-the-ceii.mp3",
+   "h": "8bc0e3f0f225",
+   "s": 44
+  },
+  "Fullonica of Stephanus": {
+   "f": "audio/pompeii/17-fullonica-of-stephanus.mp3",
+   "h": "d4fcf76f5307",
+   "s": 46
+  },
+  "Thermopolium of Vetutius Placidus": {
+   "f": "audio/pompeii/18-thermopolium-of-vetutius-placidus.mp3",
+   "h": "e77039710023",
+   "s": 50
+  },
+  "House of Octavius Quartio": {
+   "f": "audio/pompeii/19-house-of-octavius-quartio.mp3",
+   "h": "6a9b995ef33f",
+   "s": 45
+  },
+  "Large Palaestra": {
+   "f": "audio/pompeii/20-large-palaestra.mp3",
+   "h": "2ef229e19209",
+   "s": 41
+  },
+  "Amphitheatre": {
+   "f": "audio/pompeii/21-amphitheatre.mp3",
+   "h": "f266164d4ab7",
+   "s": 48
+  },
+  "Garden of the Fugitives": {
+   "f": "audio/pompeii/22-garden-of-the-fugitives.mp3",
+   "h": "6758615716b9",
+   "s": 49
+  }
+ },
+ "rome": {
+  "Tempio di Minerva Medica": {
+   "f": "audio/rome/01-tempio-di-minerva-medica.mp3",
+   "h": "98d795d4ddf4",
+   "s": 11
+  },
+  "Porta Maggiore": {
+   "f": "audio/rome/02-porta-maggiore.mp3",
+   "h": "b805c7f5d998",
+   "s": 11
+  },
+  "Santa Maria Maggiore": {
+   "f": "audio/rome/03-santa-maria-maggiore.mp3",
+   "h": "d115faa5ce49",
+   "s": 13
+  },
+  "Santa Prassede": {
+   "f": "audio/rome/04-santa-prassede.mp3",
+   "h": "eba66e548900",
+   "s": 8
+  },
+  "Colosseo": {
+   "f": "audio/rome/05-colosseo.mp3",
+   "h": "53d92badc2d3",
+   "s": 8
+  },
+  "Arco di Costantino": {
+   "f": "audio/rome/06-arco-di-costantino.mp3",
+   "h": "3c3822ac8f9d",
+   "s": 8
+  },
+  "Roman Forum viewpoint": {
+   "f": "audio/rome/07-roman-forum-viewpoint.mp3",
+   "h": "a1f76c53324e",
+   "s": 9
+  },
+  "Piazza Venezia & Vittoriano": {
+   "f": "audio/rome/08-piazza-venezia-vittoriano.mp3",
+   "h": "020692a77395",
+   "s": 10
+  },
+  "Piazza del Campidoglio": {
+   "f": "audio/rome/09-piazza-del-campidoglio.mp3",
+   "h": "b326a7b36178",
+   "s": 9
+  },
+  "Bocca della Verità": {
+   "f": "audio/rome/10-bocca-della-verita.mp3",
+   "h": "025bc0787760",
+   "s": 8
+  },
+  "Isola Tiberina": {
+   "f": "audio/rome/11-isola-tiberina.mp3",
+   "h": "c761fb60f938",
+   "s": 9
+  },
+  "Largo di Torre Argentina": {
+   "f": "audio/rome/12-largo-di-torre-argentina.mp3",
+   "h": "d29698dd9bb1",
+   "s": 8
+  },
+  "Campo de’ Fiori": {
+   "f": "audio/rome/13-campo-de-fiori.mp3",
+   "h": "17602a29a1e9",
+   "s": 9
+  },
+  "Piazza Navona": {
+   "f": "audio/rome/14-piazza-navona.mp3",
+   "h": "5a3ecd244e87",
+   "s": 8
+  },
+  "Pantheon": {
+   "f": "audio/rome/15-pantheon.mp3",
+   "h": "2c355e8db8b2",
+   "s": 10
+  },
+  "Sant’Ignazio": {
+   "f": "audio/rome/16-sant-ignazio.mp3",
+   "h": "d407d6340751",
+   "s": 10
+  },
+  "Fontana di Trevi": {
+   "f": "audio/rome/17-fontana-di-trevi.mp3",
+   "h": "9a9bb004a46c",
+   "s": 13
+  },
+  "Piazza di Spagna & Spanish Steps": {
+   "f": "audio/rome/18-piazza-di-spagna-spanish-steps.mp3",
+   "h": "c8680434f52a",
+   "s": 11
+  },
+  "Via Margutta": {
+   "f": "audio/rome/19-via-margutta.mp3",
+   "h": "d286e3f52f9f",
+   "s": 8
+  },
+  "Piazza del Popolo": {
+   "f": "audio/rome/20-piazza-del-popolo.mp3",
+   "h": "ab0ce355ea29",
+   "s": 10
+  },
+  "Mausoleo di Augusto": {
+   "f": "audio/rome/21-mausoleo-di-augusto.mp3",
+   "h": "dde7c7cbafd4",
+   "s": 11
+  },
+  "Castel & Ponte Sant’Angelo": {
+   "f": "audio/rome/22-castel-ponte-sant-angelo.mp3",
+   "h": "e9e93936d55b",
+   "s": 11
+  },
+  "Gianicolo terrace": {
+   "f": "audio/rome/23-gianicolo-terrace.mp3",
+   "h": "44e152dd92c5",
+   "s": 16
+  },
+  "Santa Maria in Trastevere": {
+   "f": "audio/rome/24-santa-maria-in-trastevere.mp3",
+   "h": "0f7eec7073dc",
+   "s": 11
+  },
+  "Piazza Trilussa": {
+   "f": "audio/rome/25-piazza-trilussa.mp3",
+   "h": "ecb51e3055c3",
+   "s": 9
+  }
+ },
+ "_voice": "en-US-AvaMultilingualNeural"
+}
