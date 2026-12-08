@@ -1,0 +1,45 @@
+name: Generate audio guides
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cities/**", "scripts/tts.mjs"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: tts
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate MP3s with Azure AI Speech
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          AZURE_TTS_VOICE: ${{ vars.AZURE_TTS_VOICE }}
+        run: node scripts/tts.mjs
+      - name: Commit audio
+        run: |
+          git config user.name "a-piedi-bot"
+          git config user.email "a-piedi-bot@users.noreply.github.com"
+          git add audio
+          if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
+          git commit -m "Update audio guides"
+          git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+        id: commit
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will pick it up on the next push"

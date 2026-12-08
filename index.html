@@ -215,7 +215,7 @@ function renderCard(){
  const p=P[sel],z=Z.find(z=>z.id===p.z),zl=P.filter(q=>q.z===p.z),first=zl[0]===p,last=zl[zl.length-1]===p;
  $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
  <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p>${last&&z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}
- <div class="links"><button id="listenB" class="listen">${cur&&cur.p.n===p.n?"■ Stop audio":"▶ Listen"}${p.au?"":" (short)"}</button><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
+ <div class="links"><button id="listenB" class="listen">${cur&&cur.p.n===p.n?"■ Stop audio":"▶ Listen"}${p.au||audioFor(p)?"":" (short)"}</button><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
  $("seenB").onclick=()=>toggle(p);$("listenB").onclick=()=>{if(cur&&cur.p.n===p.n)stopAudio();else speak(p)};$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
 function step(d){touched=true;let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
 function toggle(p){if(seen[p.n])delete seen[p.n];else seen[p.n]=1;save();renderCard();renderList();draw()}
@@ -246,31 +246,44 @@ function pickVoice(){if(!voices.length)return null;return voices.find(v=>v.name=
 function renderVoiceOpts(){const sel=$("voiceSel");if(!sel)return;const best=pickVoice();sel.innerHTML=voices.length?[...voices].sort((a,b)=>vScore(b)-vScore(a)).map(v=>`<option value="${esc(v.name)}"${best&&v.name===best.name?" selected":""}>${esc(v.name)} (${esc(v.lang)})</option>`).join(""):'<option value="">Default voice</option>';$("rateSel").value=String(prefRate())}
 if(synth){loadVoices();synth.onvoiceschanged=loadVoices}
 $("voiceSel").onchange=e=>store.set("apiedi-voice",e.target.value);
-$("rateSel").onchange=e=>store.set("apiedi-rate",e.target.value);
+$("rateSel").onchange=e=>{store.set("apiedi-rate",e.target.value);AU.playbackRate=+e.target.value};
 $("testV").onclick=()=>sayRaw("This is your audio guide. Enjoy the walk.");
 const scriptFor=p=>p.au||`${p.n}. ${p.d}`;
+// Pre-recorded neural audio (audio/index.json, made by the GitHub workflow). Falls back to the phone voice.
+let AUD={};(typeof fetch==="function"?fetch("audio/index.json",{cache:"no-cache"}):Promise.reject()).then(r=>r.ok?r.json():{}).then(j=>{AUD=j||{};if(P)renderCard()}).catch(()=>{});
+const audioFor=p=>C&&AUD[C.id]&&AUD[C.id][p.n];
+const AU=new Audio();AU.preload="none";
+const SILENT="data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU4LjI5LjEwMAAAAAAAAAAAAAAA//tQxAADB8AhSmxhIIEVCSiJrDCQBTcu3UrAIwUdkRgQbFAZC1CQEwTJ9mjRvBA4UOLD8nKVOWfh+UlK3z/177OXrfOdKl7pyn3Xf//WreyTRUoAWgBgkOAGbZHBgG1OF6zM82DWbZaUmMBptgQhGjsyYqc9ae9XFz280948NMBWInljyzsNRFLPWdnZGWrddDsjK1unuSrVN9jJsK8KuQtQCtMBjCEtImISdNKJOopIpBFpNSMbIHCSRpRR5iakjTiyzLhchUUBwCgyKiweBv/7UsQbg8isVNoMPMjAAAA0gAAABEVFGmgqK////9bP/6XCykxBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq";
+let auUnlocked=false;function unlockAudio(){if(auUnlocked||cur)return;try{AU.src=SILENT;const pr=AU.play();if(pr)pr.then(()=>{AU.pause();auUnlocked=true}).catch(()=>{})}catch(e){}}
+AU.onended=()=>{if(cur&&cur.file)finishAudio()};
+AU.ontimeupdate=()=>{if(cur&&cur.file&&!cur.paused)renderPlayer()};
+AU.onerror=()=>{if(cur&&cur.file&&AU.src.indexOf("data:")!==0){const p=cur.p;cur=null;speakTTS(p)}};
+function finishAudio(){const done=cur;cur=null;if(done&&done.city===C.id&&!seen[done.p.n]){seen[done.p.n]=1;save();renderList();draw()}renderPlayer();renderCard()}
+function mediaSession(p){try{if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:p.no+". "+p.n,artist:C.title,album:"A Piedi audio guide",artwork:[{src:"icons/icon-512.png",sizes:"512x512",type:"image/png"}]});navigator.mediaSession.setActionHandler("pause",()=>pauseAudio());navigator.mediaSession.setActionHandler("play",()=>pauseAudio());navigator.mediaSession.setActionHandler("stop",()=>stopAudio());navigator.mediaSession.setActionHandler("nexttrack",()=>{const n=P.find(q=>q.i>cur?.p.i&&vis(q));if(n){sel=n.i;draw();speak(n)}})}}catch(e){}}
 const chunksOf=t=>(t.match(/[^.!?]+[.!?]+[”’"]?\s*|[^.!?]+$/g)||[t]).map(x=>x.trim()).filter(Boolean);
 function mkUtt(text){const u=new SpeechSynthesisUtterance(text),v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-GB";u.rate=prefRate();return u}
 function sayRaw(t){if(!synth)return noSpeech();stopAudio();synth.speak(mkUtt(t))}
 function noSpeech(){$("ptext").innerHTML="<b>Audio not available</b>This browser has no speech engine.";$("player").hidden=false;document.body.classList.add("hasplayer")}
-function speak(p){if(!synth)return noSpeech();stopAudio();cur={p,ch:chunksOf(scriptFor(p)),i:0,paused:false,city:C.id};sayNext();renderCard()}
+function speak(p){const a=audioFor(p);if(a){stopAudio();cur={p,file:a.f,paused:false,city:C.id,ch:[],i:0};AU.src=a.f;AU.playbackRate=prefRate();mediaSession(p);const pr=AU.play();if(pr)pr.then(()=>{auUnlocked=true}).catch(()=>{const q=cur&&cur.p;cur=null;if(q)speakTTS(q)});renderPlayer();renderCard();return}speakTTS(p)}
+function speakTTS(p){if(!synth)return noSpeech();stopAudio();cur={p,ch:chunksOf(scriptFor(p)),i:0,paused:false,city:C.id};sayNext();renderCard()}
 function sayNext(){if(!cur)return;if(cur.i>=cur.ch.length){const done=cur;cur=null;if(done.city===C.id&&!seen[done.p.n]){seen[done.p.n]=1;save();renderList();draw()}renderPlayer();renderCard();return}
  const tok=cur,u=mkUtt(cur.ch[cur.i]);u.onend=()=>{if(cur!==tok||tok.paused)return;tok.i++;sayNext()};u.onerror=e=>{if(cur!==tok||tok.paused||e.error==="interrupted"||e.error==="canceled")return;tok.i++;sayNext()};synth.speak(u);renderPlayer()}
-function pauseAudio(){if(!cur)return;if(cur.paused){cur.paused=false;sayNext()}else{cur.paused=true;synth.cancel();renderPlayer()}}
-function stopAudio(){const had=!!cur;cur=null;if(synth)synth.cancel();renderPlayer();if(had&&P)renderCard()}
+function pauseAudio(){if(!cur)return;if(cur.file){if(cur.paused){cur.paused=false;AU.play().catch(()=>{})}else{cur.paused=true;AU.pause()}renderPlayer();return}if(cur.paused){cur.paused=false;sayNext()}else{cur.paused=true;synth.cancel();renderPlayer()}}
+function stopAudio(){const had=!!cur;cur=null;try{AU.pause()}catch(e){}if(synth)synth.cancel();renderPlayer();if(had&&P)renderCard()}
 $("pPause").onclick=pauseAudio;$("pStop").onclick=()=>{if(cur)stopAudio();else setGuide(false)};
 function renderPlayer(){const show=!!cur||guide.on;$("player").hidden=!show;document.body.classList.toggle("hasplayer",show);if(!show)return;
  $("pPause").hidden=!cur;$("pStop").textContent=cur?"Stop":"Guide off";
- if(cur){$("ptext").innerHTML=`<b>${esc(cur.p.no+". "+cur.p.n)}</b>${cur.paused?"Paused":"Playing"} · ${Math.min(cur.i+1,cur.ch.length)}/${cur.ch.length}`;$("pPause").textContent=cur.paused?"Resume":"Pause"}
+ if(cur){const prog=cur.file?(AU.duration?`${fmt(AU.currentTime)} / ${fmt(AU.duration)}`:"Loading…"):`${Math.min(cur.i+1,cur.ch.length)}/${cur.ch.length}`;$("ptext").innerHTML=`<b>${esc(cur.p.no+". "+cur.p.n)}</b>${cur.paused?"Paused":"Playing"} · ${prog}${cur.file?"":" · phone voice"}`;$("pPause").textContent=cur.paused?"Resume":"Pause"}
  else{const n=guide.near;$("ptext").innerHTML=`<b>Guide on</b>${guide.pos?(n?`Nearest: ${esc(n.p.n)} · ${Math.round(n.d)} m${guide.acc>60?" · weak GPS":""}`:""):"Waiting for your location…"}`}}
 // ---------- guide mode (GPS) ----------
 const guide={on:false,watch:null,pos:null,acc:0,me:null,lock:null,near:null,done:new Set(),centered:false};
+const fmt=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,"0")}`;
 const metres=(a,b)=>{const kx=Math.cos(a.lat*Math.PI/180)*111320;return Math.hypot((a.lon-b.lon)*kx,(a.lat-b.lat)*110540)};
 async function wake(){try{if(guide.on&&"wakeLock" in navigator&&document.visibilityState==="visible")guide.lock=await navigator.wakeLock.request("screen")}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(guide.on&&document.visibilityState==="visible")wake()});
 function setGuide(on){if(on&&!navigator.geolocation){alertBar("This browser cannot share your location.");return}
  guide.on=on;const b=$("guideBtn");if(b){b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)}
- if(on){guide.centered=false;guide.watch=navigator.geolocation.watchPosition(onPos,onGeoErr,{enableHighAccuracy:true,maximumAge:5000,timeout:30000});wake();if(synth)sayRaw("Guide on. Your story starts as you reach each stop.")}
+ if(on){unlockAudio();guide.centered=false;guide.watch=navigator.geolocation.watchPosition(onPos,onGeoErr,{enableHighAccuracy:true,maximumAge:5000,timeout:30000});wake();if(synth&&!(AUD[C.id]&&Object.keys(AUD[C.id]).length))sayRaw("Guide on. Your story starts as you reach each stop.")}
  else{if(guide.watch!=null)navigator.geolocation.clearWatch(guide.watch);guide.watch=null;try{guide.lock&&guide.lock.release()}catch(e){}guide.lock=null;if(guide.me){layer.removeLayer(guide.me);guide.me=null}guide.pos=null;stopAudio()}
  renderPlayer()}
 function alertBar(t){$("player").hidden=false;document.body.classList.add("hasplayer");$("pPause").hidden=true;$("ptext").innerHTML=`<b>Guide</b>${esc(t)}`}
