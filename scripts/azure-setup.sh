@@ -18,6 +18,11 @@ az account show -o none 2>/dev/null || az login -o none
 gh auth status >/dev/null 2>&1 || gh auth login
 
 echo "Azure subscription: $(az account show --query name -o tsv)"
+if [ "$(az provider show -n Microsoft.CognitiveServices --query registrationState -o tsv 2>/dev/null)" != "Registered" ]; then
+  echo "Registering Microsoft.CognitiveServices on this subscription (one-time, can take 1-3 minutes)..."
+  az provider register -n Microsoft.CognitiveServices --wait -o none
+fi
+
 echo "Creating resource group ${RG} in ${LOC}..."
 az group create -n "${RG}" -l "${LOC}" -o none
 
