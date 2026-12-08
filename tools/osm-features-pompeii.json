@@ -1,0 +1,6617 @@
+[
+ {
+  "type": "node",
+  "id": 12541114918,
+  "lat": 40.75353,
+  "lon": 14.47734,
+  "name": "Affreschi della sala dei misteri",
+  "tourism": "artwork"
+ },
+ {
+  "type": "node",
+  "id": 2484224086,
+  "lat": 40.75139,
+  "lon": 14.48447,
+  "name": "Alexander mosaic (Battle of Issus) (reproduction)",
+  "name:it": "Battaglia di Isso (Mosaico di Alessandro) (riproduzione)",
+  "tourism": "artwork",
+  "wikidata": "Q55346656"
+ },
+ {
+  "type": "node",
+  "id": 10015729318,
+  "lat": 40.74892,
+  "lon": 14.49488,
+  "name": "Anfiteatro",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 10015731617,
+  "lat": 40.7489,
+  "lon": 14.4948,
+  "name": "Anfiteatro",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "relation",
+  "id": 57304,
+  "lat": 40.75127,
+  "lon": 14.49518,
+  "name": "Anfiteatro romano di Pompei (II.6.1)",
+  "name:en": "Amphitheatre of Pompeii (II.6.1)",
+  "historic": "archaeological_site",
+  "building": "amphitheatre",
+  "archaeological_site": "amphitheatre",
+  "wikidata": "Q2015116",
+  "wikipedia": "it:Anfiteatro romano di Pompei"
+ },
+ {
+  "type": "node",
+  "id": 8362572570,
+  "lat": 40.7483,
+  "lon": 14.48333,
+  "name": "Antiquarium di Pompei",
+  "tourism": "museum",
+  "wikidata": "Q3618777",
+  "description": "Dal 25/1/21 l’Antiquarium è stato inaugurato con un nuovo allestimento ed è diventato uno spazio museale dedicato all’esposizione permanente di reperti che illustrano la storia di Pompei."
+ },
+ {
+  "type": "way",
+  "id": 1089813306,
+  "lat": 40.74979,
+  "lon": 14.48445,
+  "name": "Arch of Augustus",
+  "historic": "archaeological_site",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 192721895,
+  "lat": 40.75075,
+  "lon": 14.48419,
+  "name": "Arco di Caligola",
+  "name:en": "Arch of Caligula",
+  "name:it": "Arco di Caligola",
+  "historic": "ruins",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 192699311,
+  "lat": 40.75013,
+  "lon": 14.48456,
+  "name": "Arco Onorario",
+  "historic": "ruins",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 396568434,
+  "lat": 40.75416,
+  "lon": 14.49725,
+  "name": "Area di Sosta della Famiglia Ametrano",
+  "tourism": "caravan_site"
+ },
+ {
+  "type": "way",
+  "id": 28906266,
+  "lat": 40.75035,
+  "lon": 14.49616,
+  "name": "Area picnic Anfiteatro",
+  "tourism": "picnic_site"
+ },
+ {
+  "type": "way",
+  "id": 28901104,
+  "lat": 40.75432,
+  "lon": 14.49002,
+  "name": "Area picnic di Porta Nola",
+  "tourism": "picnic_site",
+  "access": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1156314162,
+  "lat": 40.75068,
+  "lon": 14.4845,
+  "name": "Area privata di Marcus Tullius (VII.4.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686846"
+ },
+ {
+  "type": "way",
+  "id": 400982339,
+  "lat": 40.74701,
+  "lon": 14.47673,
+  "name": "Assistenza Nissan",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 400982345,
+  "lat": 40.74638,
+  "lon": 14.47696,
+  "name": "Auto Group",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 399095432,
+  "lat": 40.74873,
+  "lon": 14.47739,
+  "name": "Auto Si",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 113687255,
+  "lat": 40.74631,
+  "lon": 14.49544,
+  "name": "B&b Villa Ettore",
+  "tourism": "guest_house",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 4086317589,
+  "lat": 40.74732,
+  "lon": 14.47714,
+  "name": "B&B Villa Rocla",
+  "tourism": "guest_house"
+ },
+ {
+  "type": "node",
+  "id": 5893613359,
+  "lat": 40.75183,
+  "lon": 14.49213,
+  "name": "BabyPoint",
+  "amenity": "toilets",
+  "access": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1084581068,
+  "lat": 40.75124,
+  "lon": 14.48243,
+  "name": "Bakery of the House of A. Cossius Libanus (VI.2.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686082"
+ },
+ {
+  "type": "node",
+  "id": 318028788,
+  "lat": 40.75025,
+  "lon": 14.48325,
+  "name": "Bar di Fortunata (VI.3.20)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686141"
+ },
+ {
+  "type": "node",
+  "id": 928092428,
+  "lat": 40.74849,
+  "lon": 14.48142,
+  "name": "Bar Sgambati",
+  "amenity": "cafe"
+ },
+ {
+  "type": "way",
+  "id": 240573966,
+  "lat": 40.74874,
+  "lon": 14.48448,
+  "name": "Basilica di Pompei (VIII.1.1)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q3635629",
+  "wikipedia": "it:Basilica (Pompei)"
+ },
+ {
+  "type": "way",
+  "id": 113690027,
+  "lat": 40.75439,
+  "lon": 14.49406,
+  "name": "Bosco de'Medici",
+  "amenity": "restaurant",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 965986308,
+  "lat": 40.74946,
+  "lon": 14.48875,
+  "name": "Bottega (I.3.12)",
+  "name:en": "Workshop (I.3.12)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070355"
+ },
+ {
+  "type": "way",
+  "id": 1026202789,
+  "lat": 40.74924,
+  "lon": 14.48906,
+  "name": "Bottega (I.3.6)",
+  "name:en": "Workshop (I.3.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070349"
+ },
+ {
+  "type": "way",
+  "id": 1026202346,
+  "lat": 40.74929,
+  "lon": 14.48893,
+  "name": "Bottega (I.3.7)",
+  "name:en": "Workshop (I.3.7)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070350"
+ },
+ {
+  "type": "way",
+  "id": 1026198510,
+  "lat": 40.74941,
+  "lon": 14.48897,
+  "name": "Bottega (I.3.9)",
+  "name:en": "Workshop (I.3.9)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070352"
+ },
+ {
+  "type": "way",
+  "id": 501821344,
+  "lat": 40.75034,
+  "lon": 14.4906,
+  "name": "Bottega (I.8.12)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070456",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "Regio I, 8, 12"
+ },
+ {
+  "type": "way",
+  "id": 1026517759,
+  "lat": 40.75078,
+  "lon": 14.48724,
+  "name": "Bottega (IX.2.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688394"
+ },
+ {
+  "type": "way",
+  "id": 1026518136,
+  "lat": 40.75074,
+  "lon": 14.48728,
+  "name": "Bottega (IX.2.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688395"
+ },
+ {
+  "type": "way",
+  "id": 1026486866,
+  "lat": 40.75055,
+  "lon": 14.48754,
+  "name": "Bottega (IX.2.9)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688404"
+ },
+ {
+  "type": "way",
+  "id": 1026562165,
+  "lat": 40.75128,
+  "lon": 14.488,
+  "name": "Bottega (IX.6.F)",
+  "name:en": "Shop (IX.6.F)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688514"
+ },
+ {
+  "type": "way",
+  "id": 674292883,
+  "lat": 40.75175,
+  "lon": 14.48625,
+  "name": "Bottega (V.1.2)",
+  "ref": "V.1.2",
+  "historic": "ruins",
+  "wikidata": "Q27685886"
+ },
+ {
+  "type": "way",
+  "id": 674292886,
+  "lat": 40.75191,
+  "lon": 14.48593,
+  "name": "Bottega (V.1.27)",
+  "ref": "V.1.27",
+  "historic": "ruins",
+  "wikidata": "Q27685912"
+ },
+ {
+  "type": "way",
+  "id": 674292878,
+  "lat": 40.75178,
+  "lon": 14.48633,
+  "name": "Bottega (V.1.4)",
+  "ref": "V.1.4",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685888"
+ },
+ {
+  "type": "way",
+  "id": 674292876,
+  "lat": 40.7518,
+  "lon": 14.48637,
+  "name": "Bottega (V.1.5)",
+  "ref": "V.1.5",
+  "historic": "ruins",
+  "wikidata": "Q27685889"
+ },
+ {
+  "type": "way",
+  "id": 674292877,
+  "lat": 40.75181,
+  "lon": 14.48644,
+  "name": "Bottega (V.1.6)",
+  "ref": "V.1.6",
+  "historic": "ruins",
+  "wikidata": "Q27685891"
+ },
+ {
+  "type": "way",
+  "id": 674292875,
+  "lat": 40.75186,
+  "lon": 14.48654,
+  "name": "Bottega (V.1.8)",
+  "ref": "V.1.8",
+  "historic": "ruins",
+  "wikidata": "Q27685893"
+ },
+ {
+  "type": "node",
+  "id": 9955140845,
+  "lat": 40.75151,
+  "lon": 14.48579,
+  "name": "Bottega (VI.14.11)",
+  "name:en": "Shop (VI.14.11)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27686394"
+ },
+ {
+  "type": "way",
+  "id": 1038068184,
+  "lat": 40.75156,
+  "lon": 14.4859,
+  "name": "Bottega (VI.14.14)",
+  "name:en": "Shop (VI.14.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686397"
+ },
+ {
+  "type": "way",
+  "id": 1038067969,
+  "lat": 40.75159,
+  "lon": 14.48594,
+  "name": "Bottega (VI.14.15)",
+  "name:en": "Shop (VI.14.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686398"
+ },
+ {
+  "type": "way",
+  "id": 1038059661,
+  "lat": 40.75138,
+  "lon": 14.48545,
+  "name": "Bottega (VI.14.3)",
+  "name:en": "Shop (VI.14.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686384"
+ },
+ {
+  "type": "way",
+  "id": 1086764396,
+  "lat": 40.75059,
+  "lon": 14.48382,
+  "name": "Bottega (VI.8.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686260"
+ },
+ {
+  "type": "way",
+  "id": 1086694491,
+  "lat": 40.75063,
+  "lon": 14.4839,
+  "name": "Bottega (VI.8.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686262"
+ },
+ {
+  "type": "way",
+  "id": 1156407250,
+  "lat": 40.75034,
+  "lon": 14.48457,
+  "name": "Bottega (VII.4.13)",
+  "name:en": "Shop (VII.4.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686882"
+ },
+ {
+  "type": "way",
+  "id": 1300378419,
+  "lat": 40.75026,
+  "lon": 14.48471,
+  "name": "Bottega (VII.4.17)",
+  "name:en": "Shop (VII.4.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686895"
+ },
+ {
+  "type": "node",
+  "id": 9952406675,
+  "lat": 40.75087,
+  "lon": 14.48548,
+  "name": "Bottega (VII.4.39)",
+  "name:en": "Shop (VII.4.39)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686960"
+ },
+ {
+  "type": "way",
+  "id": 1156397041,
+  "lat": 40.75029,
+  "lon": 14.48435,
+  "name": "Bottega (VII.5.21)",
+  "name:en": "Shop (VII.5.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687094"
+ },
+ {
+  "type": "way",
+  "id": 1156397098,
+  "lat": 40.75033,
+  "lon": 14.48433,
+  "name": "Bottega (VII.5.22)",
+  "name:en": "Shop (VII.5.22)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687096"
+ },
+ {
+  "type": "way",
+  "id": 1156398171,
+  "lat": 40.75038,
+  "lon": 14.48432,
+  "name": "Bottega (VII.5.23)",
+  "name:en": "Shop (VII.5.23)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687100"
+ },
+ {
+  "type": "way",
+  "id": 1156398680,
+  "lat": 40.75043,
+  "lon": 14.48428,
+  "name": "Bottega (VII.5.25)",
+  "name:en": "Shop (VII.5.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687106"
+ },
+ {
+  "type": "way",
+  "id": 1537478089,
+  "lat": 40.74993,
+  "lon": 14.48419,
+  "name": "Bottega (VII.7.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687324"
+ },
+ {
+  "type": "node",
+  "id": 9952850010,
+  "lat": 40.74854,
+  "lon": 14.48676,
+  "name": "Bottega (VIII.2.31.)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688086"
+ },
+ {
+  "type": "way",
+  "id": 1026432572,
+  "lat": 40.74979,
+  "lon": 14.48811,
+  "name": "Bottega (VIII.4.17)",
+  "name:en": "Shop (VIII.4.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688176"
+ },
+ {
+  "type": "way",
+  "id": 1026432881,
+  "lat": 40.74979,
+  "lon": 14.48817,
+  "name": "Bottega (VIII.4.18)",
+  "name:en": "Shop (VIII.4.18)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688179"
+ },
+ {
+  "type": "way",
+  "id": 1026432882,
+  "lat": 40.74975,
+  "lon": 14.48819,
+  "name": "Bottega (VIII.4.19)",
+  "name:en": "Shop (VIII.4.19)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688181"
+ },
+ {
+  "type": "way",
+  "id": 1026432907,
+  "lat": 40.74972,
+  "lon": 14.48821,
+  "name": "Bottega (VIII.4.20)",
+  "name:en": "Shop (VIII.4.20)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688184"
+ },
+ {
+  "type": "way",
+  "id": 1026433027,
+  "lat": 40.74969,
+  "lon": 14.48826,
+  "name": "Bottega (VIII.4.21)",
+  "name:en": "Shop (VIII.4.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688185"
+ },
+ {
+  "type": "way",
+  "id": 1084922452,
+  "lat": 40.74967,
+  "lon": 14.48829,
+  "name": "Bottega (VIII.4.22)",
+  "name:en": "Shop and Rooms (VIII.4.22)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688187"
+ },
+ {
+  "type": "way",
+  "id": 1026247254,
+  "lat": 40.74959,
+  "lon": 14.48839,
+  "name": "Bottega (VIII.4.25)",
+  "name:en": "Shop (VIII.4.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688193"
+ },
+ {
+  "type": "way",
+  "id": 1084922453,
+  "lat": 40.74957,
+  "lon": 14.48844,
+  "name": "Bottega (VIII.4.26)",
+  "name:en": "Shop (VIII.4.26)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688197"
+ },
+ {
+  "type": "way",
+  "id": 1026246754,
+  "lat": 40.74949,
+  "lon": 14.4885,
+  "name": "Bottega (VIII.4.28)",
+  "name:en": "Shop (VIII.4.28)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688199"
+ },
+ {
+  "type": "way",
+  "id": 1026252555,
+  "lat": 40.74927,
+  "lon": 14.48622,
+  "name": "Bottega (VIII.5.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688232"
+ },
+ {
+  "type": "way",
+  "id": 1026252556,
+  "lat": 40.74929,
+  "lon": 14.48628,
+  "name": "Bottega (VIII.5.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688233"
+ },
+ {
+  "type": "way",
+  "id": 1026252570,
+  "lat": 40.7493,
+  "lon": 14.48636,
+  "name": "Bottega (VIII.5.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688236"
+ },
+ {
+  "type": "way",
+  "id": 1026425676,
+  "lat": 40.74879,
+  "lon": 14.4865,
+  "name": "Bottega (VIII.6.8)",
+  "name:en": "Shop (VIII.6.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688295"
+ },
+ {
+  "type": "node",
+  "id": 9461694465,
+  "lat": 40.74865,
+  "lon": 14.48941,
+  "name": "Bottega (VIII.7.11)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688311"
+ },
+ {
+  "type": "way",
+  "id": 1026232223,
+  "lat": 40.7487,
+  "lon": 14.4893,
+  "name": "Bottega (VIII.7.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688315"
+ },
+ {
+  "type": "way",
+  "id": 674281878,
+  "lat": 40.75215,
+  "lon": 14.48566,
+  "name": "Bottega degli Aliarii (V.1.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685902"
+ },
+ {
+  "type": "way",
+  "id": 1087036460,
+  "lat": 40.75083,
+  "lon": 14.48401,
+  "name": "Bottega del Barbiere / Street Shrine? (VI.8.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686272"
+ },
+ {
+  "type": "way",
+  "id": 1026252878,
+  "lat": 40.74917,
+  "lon": 14.48601,
+  "name": "Bottega di Anteros (VIII.3.9)",
+  "name:en": "Workshop of Anteros (VIII.3.9)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688115"
+ },
+ {
+  "type": "way",
+  "id": 1156406620,
+  "lat": 40.75029,
+  "lon": 14.48462,
+  "name": "Bottega di Aurelius (VII.4.14)",
+  "name:en": "Shop of Aurelius (VII.4.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686886"
+ },
+ {
+  "type": "way",
+  "id": 1026219023,
+  "lat": 40.7489,
+  "lon": 14.48943,
+  "name": "Bottega di C. Hostilius Conops (I.2.7)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070315"
+ },
+ {
+  "type": "node",
+  "id": 318622972,
+  "lat": 40.75031,
+  "lon": 14.48777,
+  "name": "Bottega di L. Livi Firmi (IX.1.5)",
+  "ref": "IX.1.5",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q27688351"
+ },
+ {
+  "type": "way",
+  "id": 1026231962,
+  "lat": 40.74856,
+  "lon": 14.48951,
+  "name": "Bottega di M. Surus Garasenus (VIII.7.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688307"
+ },
+ {
+  "type": "way",
+  "id": 1026201222,
+  "lat": 40.74948,
+  "lon": 14.48885,
+  "name": "Bottega di Sextilius Verus (I.3.14)",
+  "name:en": "Workshop of Sextilius Verus (I.3.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070357"
+ },
+ {
+  "type": "node",
+  "id": 4163363905,
+  "lat": 40.75047,
+  "lon": 14.48942,
+  "name": "Bottega di Tyrsus (I.6.1)",
+  "name:en": "Taberna of Tyrsus (I.6.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070408"
+ },
+ {
+  "type": "node",
+  "id": 4163363906,
+  "lat": 40.75048,
+  "lon": 14.48933,
+  "name": "Bottega di Vero Gromatico (I.6.3)",
+  "name:en": "Workshop of Verus (I.6.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070410"
+ },
+ {
+  "type": "way",
+  "id": 1085100064,
+  "lat": 40.74874,
+  "lon": 14.48363,
+  "name": "Bottega VII.16.6.",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687965"
+ },
+ {
+  "type": "way",
+  "id": 1307192615,
+  "lat": 40.74617,
+  "lon": 14.48523,
+  "name": "Camping Pompei",
+  "tourism": "camp_site"
+ },
+ {
+  "type": "way",
+  "id": 1491481622,
+  "lat": 40.74547,
+  "lon": 14.48379,
+  "name": "Cantiere Pompei Hub - RFI",
+  "landuse": "construction"
+ },
+ {
+  "type": "way",
+  "id": 1491481623,
+  "lat": 40.7463,
+  "lon": 14.49136,
+  "name": "Cantiere Pompei Hub - RFI",
+  "landuse": "construction"
+ },
+ {
+  "type": "way",
+  "id": 1491481624,
+  "lat": 40.74535,
+  "lon": 14.49123,
+  "name": "Cantiere Pompei Hub - RFI",
+  "landuse": "construction"
+ },
+ {
+  "type": "way",
+  "id": 1026215301,
+  "lat": 40.74911,
+  "lon": 14.49001,
+  "name": "Casa con bottega (I.2.22)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070333"
+ },
+ {
+  "type": "way",
+  "id": 1155618516,
+  "lat": 40.75146,
+  "lon": 14.49321,
+  "name": "Casa con bottega (II.3.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685720"
+ },
+ {
+  "type": "way",
+  "id": 1026486630,
+  "lat": 40.75053,
+  "lon": 14.48773,
+  "name": "Casa con bottega (IX.2.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688409"
+ },
+ {
+  "type": "way",
+  "id": 1026518466,
+  "lat": 40.75074,
+  "lon": 14.48739,
+  "name": "Casa con bottega (IX.2.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688398"
+ },
+ {
+  "type": "way",
+  "id": 1026518494,
+  "lat": 40.75071,
+  "lon": 14.48743,
+  "name": "Casa con bottega (IX.2.5)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688399"
+ },
+ {
+  "type": "way",
+  "id": 674292881,
+  "lat": 40.75175,
+  "lon": 14.48614,
+  "name": "Casa con bottega (V.1.31)",
+  "ref": "V.1.31",
+  "historic": "ruins",
+  "wikidata": "Q27685917"
+ },
+ {
+  "type": "way",
+  "id": 1300377651,
+  "lat": 40.75033,
+  "lon": 14.48499,
+  "name": "Casa con bottega (VII.4.22)",
+  "name:en": "Shop with dwelling (VII.4.22)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686910"
+ },
+ {
+  "type": "way",
+  "id": 1026218561,
+  "lat": 40.74884,
+  "lon": 14.48964,
+  "name": "Casa con Colonna Etrusca (I.2.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070310"
+ },
+ {
+  "type": "way",
+  "id": 1085014235,
+  "lat": 40.75055,
+  "lon": 14.48336,
+  "name": "Casa con panificio (VI.6.17)",
+  "name:en": "House with a bakery (VI.6.17)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27686217"
+ },
+ {
+  "type": "node",
+  "id": 9952242212,
+  "lat": 40.75028,
+  "lon": 14.48908,
+  "name": "Casa con taberna (I.6.9)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070416"
+ },
+ {
+  "type": "way",
+  "id": 1058610886,
+  "lat": 40.75197,
+  "lon": 14.48202,
+  "name": "Casa d'Iside (VI.2.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686103"
+ },
+ {
+  "type": "relation",
+  "id": 14481354,
+  "lat": 40.74949,
+  "lon": 14.48994,
+  "name": "Casa degli Amanti (I.10.11)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070490"
+ },
+ {
+  "type": "relation",
+  "id": 4069494,
+  "lat": 40.75226,
+  "lon": 14.48498,
+  "name": "Casa degli Amorini Dorati (VI.16.7)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "building": "house",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686483"
+ },
+ {
+  "type": "way",
+  "id": 502374318,
+  "lat": 40.75008,
+  "lon": 14.4913,
+  "name": "Casa degli Archi (I.17.4)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070584"
+ },
+ {
+  "type": "way",
+  "id": 350880684,
+  "lat": 40.74884,
+  "lon": 14.48946,
+  "name": "Casa degli Attori",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070314"
+ },
+ {
+  "type": "way",
+  "id": 1026219213,
+  "lat": 40.74894,
+  "lon": 14.48957,
+  "name": "Casa degli Attori (I.2.6)",
+  "name:en": "House of the Actors (I.2.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070314"
+ },
+ {
+  "type": "way",
+  "id": 674281879,
+  "lat": 40.75228,
+  "lon": 14.48585,
+  "name": "Casa degli epigrammi greci (V.1.18)",
+  "name:en": "House of Greek epigrams (V.1.18)",
+  "ref": "V.1.18",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27685903"
+ },
+ {
+  "type": "way",
+  "id": 1156419647,
+  "lat": 40.75077,
+  "lon": 14.4853,
+  "name": "Casa dei Capitelli colorati (VII.4.31)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686936"
+ },
+ {
+  "type": "way",
+  "id": 1026221919,
+  "lat": 40.74878,
+  "lon": 14.48994,
+  "name": "Casa dei Capitelli Etruschi (I.5.1)",
+  "name:en": "House of the Etruscan capitals (I.5.1)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070405"
+ },
+ {
+  "type": "way",
+  "id": 1300383299,
+  "lat": 40.75078,
+  "lon": 14.485,
+  "name": "Casa dei Capitelli Figurati (VII.4.57)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687008"
+ },
+ {
+  "type": "node",
+  "id": 5010108076,
+  "lat": 40.75094,
+  "lon": 14.48996,
+  "name": "Casa dei Casti Amanti (IX.12.6)",
+  "historic": "ruins",
+  "wikidata": "Q27688613"
+ },
+ {
+  "type": "node",
+  "id": 2033057303,
+  "lat": 40.75001,
+  "lon": 14.48951,
+  "name": "Casa dei Ceii (I.6.15)",
+  "name:en": "House of the Ceii (I.6.15)",
+  "historic": "ruins",
+  "wikidata": "Q1046550"
+ },
+ {
+  "type": "node",
+  "id": 318616356,
+  "lat": 40.7514,
+  "lon": 14.4839,
+  "name": "Casa dei cinque scheletri",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q27686301"
+ },
+ {
+  "type": "node",
+  "id": 3392230192,
+  "lat": 40.75091,
+  "lon": 14.49068,
+  "name": "Casa dei Cubicoli Floreali (I.9.5)",
+  "historic": "archaeological_site",
+  "wikidata": "Q1046553",
+  "wikipedia": "it:Casa dei Cubicoli Floreali"
+ },
+ {
+  "type": "node",
+  "id": 318616353,
+  "lat": 40.75177,
+  "lon": 14.4837,
+  "name": "Casa dei Dioscuri (VI.9.6)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q3661200",
+  "wikipedia": "it:Casa dei Dioscuri"
+ },
+ {
+  "type": "way",
+  "id": 1537643867,
+  "lat": 40.75254,
+  "lon": 14.48589,
+  "name": "Casa dei Girali (V.7.1)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686024"
+ },
+ {
+  "type": "node",
+  "id": 2032848651,
+  "lat": 40.75284,
+  "lon": 14.48846,
+  "name": "Casa dei Gladiatori (V.5.3)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q1590766",
+  "wikipedia": "it:Casa dei Gladiatori"
+ },
+ {
+  "type": "way",
+  "id": 356147137,
+  "lat": 40.74836,
+  "lon": 14.4852,
+  "name": "Casa dei mosaici geometrici (VIII.2.16)",
+  "name:en": "House of the Geometric Mosaics (VIII.2.16)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q27688060"
+ },
+ {
+  "type": "node",
+  "id": 5010108077,
+  "lat": 40.75199,
+  "lon": 14.48738,
+  "name": "Casa dei Pigmei (IX.5.9)",
+  "ref": "IX.5.9",
+  "historic": "ruins",
+  "wikidata": "Q27688485"
+ },
+ {
+  "type": "node",
+  "id": 10932161755,
+  "lat": 40.75124,
+  "lon": 14.48979,
+  "name": "Casa dei Pittori a Lavoro (IX.12.9)",
+  "name:en": "House of the Painters at Work (IX.12.9)",
+  "historic": "archaeological_site",
+  "archaeological_site": "house",
+  "wikidata": "Q27688616"
+ },
+ {
+  "type": "way",
+  "id": 502237874,
+  "lat": 40.75013,
+  "lon": 14.48909,
+  "name": "Casa dei Quadretti Teatrali (I.6.11)",
+  "name:en": "House of P. Casca Longus (I.6.11)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070418"
+ },
+ {
+  "type": "way",
+  "id": 501812057,
+  "lat": 40.75036,
+  "lon": 14.49043,
+  "name": "Casa dei Quattro Stili (I.8.17)",
+  "name:en": "House of the Four Styles (I.8.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070461",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "relation",
+  "id": 3247807,
+  "lat": 40.75209,
+  "lon": 14.48457,
+  "name": "Casa dei Vettii (VI.15.1)",
+  "name:en": "House of the Vettii",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "building": "house",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q1590855",
+  "wikipedia": "it:Casa dei Vettii",
+  "access": "no"
+ },
+ {
+  "type": "node",
+  "id": 6697167877,
+  "lat": 40.75015,
+  "lon": 14.48311,
+  "name": "Casa del Bracciale d'Oro (VI.17.42)",
+  "name:en": "House of the Golden Bracelet",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686571"
+ },
+ {
+  "type": "node",
+  "id": 11685817221,
+  "lat": 40.75214,
+  "lon": 14.48349,
+  "name": "Casa del Centauro (VI.9.3)",
+  "name:en": "House of the Centaur",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686286"
+ },
+ {
+  "type": "way",
+  "id": 738263469,
+  "lat": 40.75208,
+  "lon": 14.48798,
+  "name": "Casa del Centenario (IX.8.6)",
+  "name:en": "House of the Centenary (IX.8.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q12060566"
+ },
+ {
+  "type": "node",
+  "id": 318613075,
+  "lat": 40.75162,
+  "lon": 14.48186,
+  "name": "Casa del Chirurgo (VI.1.10)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q3661216",
+  "wikipedia": "it:Casa del Chirurgo"
+ },
+ {
+  "type": "node",
+  "id": 2482979569,
+  "lat": 40.74912,
+  "lon": 14.48595,
+  "name": "Casa del Cinghiale I (VIII.3.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688114"
+ },
+ {
+  "type": "node",
+  "id": 6495351185,
+  "lat": 40.74834,
+  "lon": 14.48618,
+  "name": "Casa del Cinghiale II (VIII.2.26)",
+  "name:en": "Boar House (VIII.2.26)",
+  "ref": "VIII.2.26",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688077"
+ },
+ {
+  "type": "way",
+  "id": 357959505,
+  "lat": 40.74989,
+  "lon": 14.48885,
+  "name": "Casa del Citarista (I.4.25)",
+  "name:en": "House of the Citharist (I.4.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070401"
+ },
+ {
+  "type": "node",
+  "id": 3630341085,
+  "lat": 40.75013,
+  "lon": 14.48967,
+  "name": "Casa del Criptoportico (I.6.2)",
+  "name:en": "House of the Cryptoporticus (I.6.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070409"
+ },
+ {
+  "type": "way",
+  "id": 502237866,
+  "lat": 40.74974,
+  "lon": 14.48967,
+  "name": "Casa del Fabbro (I.10.7)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070486"
+ },
+ {
+  "type": "way",
+  "id": 240715554,
+  "lat": 40.75137,
+  "lon": 14.48454,
+  "name": "Casa del Fauno",
+  "name:en": "House of the Faun",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q1547308",
+  "wikipedia": "it:Casa del Fauno"
+ },
+ {
+  "type": "node",
+  "id": 318028165,
+  "lat": 40.75096,
+  "lon": 14.48281,
+  "name": "Casa del forno (VI.3.3)",
+  "name:en": "House of the Baker (VI.3.3)",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q27686122"
+ },
+ {
+  "type": "node",
+  "id": 9944353720,
+  "lat": 40.75041,
+  "lon": 14.48614,
+  "name": "Casa del Forno (VII.12.11)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27687679"
+ },
+ {
+  "type": "node",
+  "id": 9944367388,
+  "lat": 40.75122,
+  "lon": 14.49113,
+  "name": "Casa del Forno di Sotericus (I.12.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27070516"
+ },
+ {
+  "type": "node",
+  "id": 8936146601,
+  "lat": 40.74895,
+  "lon": 14.48635,
+  "name": "Casa del Gallo I",
+  "historic": "archaeological_site",
+  "archaeological_site": "domus",
+  "wikidata": "Q27688231"
+ },
+ {
+  "type": "node",
+  "id": 2482979570,
+  "lat": 40.7492,
+  "lon": 14.4862,
+  "name": "Casa del Gallo I (VIII.5.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688231"
+ },
+ {
+  "type": "way",
+  "id": 502139106,
+  "lat": 40.75084,
+  "lon": 14.49174,
+  "name": "Casa del Garum degli Umbricii (I.12.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070522"
+ },
+ {
+  "type": "way",
+  "id": 28929975,
+  "lat": 40.75023,
+  "lon": 14.49307,
+  "name": "Casa del Giardino di Ercole (II.8.6)",
+  "name:en": "House of the Garden of Hercules (II.8.6)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27685760"
+ },
+ {
+  "type": "way",
+  "id": 1300383377,
+  "lat": 40.75092,
+  "lon": 14.48511,
+  "name": "Casa del Granduca di Toscana (VII.4.56)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687007"
+ },
+ {
+  "type": "way",
+  "id": 1038025168,
+  "lat": 40.75133,
+  "lon": 14.48493,
+  "name": "Casa del Gruppo dei Vasi di Vetro (VI.13.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686358"
+ },
+ {
+  "type": "way",
+  "id": 502223007,
+  "lat": 40.75201,
+  "lon": 14.48412,
+  "name": "Casa del Labirinto (VI.11.9)",
+  "name:en": "House of the Labyrinth (VI.11.9)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q1590894",
+  "wikipedia": "it:Casa del Labirinto",
+  "description": "Reg VI, Ins 11, 9-10"
+ },
+ {
+  "type": "way",
+  "id": 1086190675,
+  "lat": 40.75101,
+  "lon": 14.49134,
+  "name": "Casa del Labrum Dipinto (I.12.16)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070532"
+ },
+ {
+  "type": "way",
+  "id": 607990877,
+  "lat": 40.75037,
+  "lon": 14.48931,
+  "name": "Casa del Larario di Achille (I.6.4)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "building": "yes",
+  "archaeological_site": "domus",
+  "wikidata": "Q27070411"
+ },
+ {
+  "type": "node",
+  "id": 8930862178,
+  "lat": 40.74911,
+  "lon": 14.48362,
+  "name": "Casa Del Marinaio (VII.15.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "domus",
+  "wikidata": "Q27687907"
+ },
+ {
+  "type": "way",
+  "id": 1026414273,
+  "lat": 40.74935,
+  "lon": 14.48694,
+  "name": "casa del Medico (VIII.5.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688259"
+ },
+ {
+  "type": "relation",
+  "id": 14481353,
+  "lat": 40.74979,
+  "lon": 14.48999,
+  "name": "Casa del Menandro (I.10.4)",
+  "name:en": "House of the Menander (I.10.4)",
+  "ref": "I.10.4",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q1590905"
+ },
+ {
+  "type": "way",
+  "id": 356696342,
+  "lat": 40.75188,
+  "lon": 14.4919,
+  "name": "Casa del Moralista (III.4.3)",
+  "name:en": "House of the Moralist (III.4.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q1046568"
+ },
+ {
+  "type": "node",
+  "id": 318610829,
+  "lat": 40.7508,
+  "lon": 14.48456,
+  "name": "Casa del Naviglio o di Zefiro e Flora",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "building": "house",
+  "wikidata": "Q27686313"
+ },
+ {
+  "type": "node",
+  "id": 8409936260,
+  "lat": 40.75088,
+  "lon": 14.48427,
+  "name": "Casa del Naviglio o di Zefiro e Flora",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686313"
+ },
+ {
+  "type": "way",
+  "id": 1026262671,
+  "lat": 40.7483,
+  "lon": 14.48645,
+  "name": "Casa del Ninfeo (VIII.2.28)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688080"
+ },
+ {
+  "type": "node",
+  "id": 8990723322,
+  "lat": 40.74994,
+  "lon": 14.48386,
+  "name": "Casa del Peristilio (VII.6.28)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687212"
+ },
+ {
+  "type": "relation",
+  "id": 4192268,
+  "lat": 40.75075,
+  "lon": 14.48378,
+  "name": "Casa del Poeta Tragico (VI.8.5)",
+  "historic": "archaeological_site",
+  "building": "house",
+  "wikidata": "Q4177608",
+  "wikipedia": "en:House of the Tragic Poet"
+ },
+ {
+  "type": "node",
+  "id": 4163318789,
+  "lat": 40.74997,
+  "lon": 14.48853,
+  "name": "Casa del Pressorio di Terracotta (I.4.22)",
+  "historic": "ruins",
+  "wikidata": "Q27070398"
+ },
+ {
+  "type": "node",
+  "id": 2032812263,
+  "lat": 40.75263,
+  "lon": 14.48435,
+  "name": "Casa del Principe di Napoli (VI.15.8)",
+  "name:en": "House of the Prince of Naples (VI.15.18)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686456"
+ },
+ {
+  "type": "way",
+  "id": 674292884,
+  "lat": 40.75195,
+  "lon": 14.48628,
+  "name": "Casa del Toro (V.1.7)",
+  "ref": "V.1.7",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27685892"
+ },
+ {
+  "type": "way",
+  "id": 350579725,
+  "lat": 40.7508,
+  "lon": 14.49268,
+  "name": "Casa del Triclinio all'aperto",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685765"
+ },
+ {
+  "type": "node",
+  "id": 8194417498,
+  "lat": 40.75181,
+  "lon": 14.49251,
+  "name": "Casa dell' Augustale (II.2.4)",
+  "name:en": "House of Messius Ampliatus (II.2.4)",
+  "historic": "archaeological_site",
+  "archaeological_site": "domus",
+  "wikidata": "Q103821441"
+ },
+ {
+  "type": "way",
+  "id": 1194160601,
+  "lat": 40.75121,
+  "lon": 14.48418,
+  "name": "Casa dell'Ancora",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q27686307"
+ },
+ {
+  "type": "way",
+  "id": 305238268,
+  "lat": 40.75268,
+  "lon": 14.48477,
+  "name": "Casa dell'Ara Massima (VI.16.15)",
+  "name:en": "House of the Ara Maxima (VI.16.15)",
+  "ref": "VI.16.15",
+  "historic": "archaeological_site",
+  "building": "house",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q1046582",
+  "wikipedia": "it:Casa dell'Ara Massima"
+ },
+ {
+  "type": "relation",
+  "id": 14420967,
+  "lat": 40.75204,
+  "lon": 14.48306,
+  "name": "Casa dell’Argenteria (VI.7.20)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686247"
+ },
+ {
+  "type": "way",
+  "id": 1026221123,
+  "lat": 40.74898,
+  "lon": 14.48978,
+  "name": "Casa dell'Atrio Tetrastilo (I.2.28)",
+  "name:en": "House of the Tetrastyle Atrium (I.2.28)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070339"
+ },
+ {
+  "type": "node",
+  "id": 4163373248,
+  "lat": 40.75042,
+  "lon": 14.48999,
+  "name": "Casa dell'Efebo",
+  "name:en": "Casa dell'Efebo",
+  "historic": "ruins",
+  "wikidata": "Q27070435",
+  "wikipedia": "it:Casa dell'Efebo"
+ },
+ {
+  "type": "way",
+  "id": 607986425,
+  "lat": 40.75063,
+  "lon": 14.48633,
+  "name": "Casa dell'Orso ferito (VII.2.45)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27686711"
+ },
+ {
+  "type": "node",
+  "id": 319406677,
+  "lat": 40.75111,
+  "lon": 14.48539,
+  "name": "Casa della caccia antica (VII.4.48)",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q27686986"
+ },
+ {
+  "type": "way",
+  "id": 1026413752,
+  "lat": 40.74937,
+  "lon": 14.48716,
+  "name": "Casa della Calce (VIII.5.28)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688265"
+ },
+ {
+  "type": "node",
+  "id": 5585708321,
+  "lat": 40.751,
+  "lon": 14.48334,
+  "name": "Casa della Fontana Grande (VI.8.22)",
+  "historic": "archaeological_site",
+  "building": "house",
+  "wikidata": "Q27686280"
+ },
+ {
+  "type": "relation",
+  "id": 4192269,
+  "lat": 40.75129,
+  "lon": 14.48357,
+  "name": "Casa della Fontana Piccola (VI.8.23)",
+  "name:en": "House of the Small Fountain (VI.8.23)",
+  "historic": "ruins",
+  "building": "house",
+  "wikidata": "Q27686281"
+ },
+ {
+  "type": "relation",
+  "id": 8758441,
+  "lat": 40.75051,
+  "lon": 14.49181,
+  "name": "Casa della Nave Europa (I.15.3)",
+  "name:en": "House of the Europa Ship (I.15.3)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27070567",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "I,15,3"
+ },
+ {
+  "type": "way",
+  "id": 1300382928,
+  "lat": 40.75074,
+  "lon": 14.48482,
+  "name": "Casa della Parete Nera (VII.4.59)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687016"
+ },
+ {
+  "type": "node",
+  "id": 5010108080,
+  "lat": 40.74852,
+  "lon": 14.48624,
+  "name": "Casa della Regina Carolina (VIII 3.14)",
+  "historic": "archaeological_site",
+  "archaeological_site": "domus",
+  "wikidata": "Q104522265"
+ },
+ {
+  "type": "node",
+  "id": 6314732967,
+  "lat": 40.75249,
+  "lon": 14.48758,
+  "name": "Casa della Soffitta (V.3.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685958"
+ },
+ {
+  "type": "way",
+  "id": 501867668,
+  "lat": 40.7507,
+  "lon": 14.49019,
+  "name": "Casa della Statuetta Indiana (I.8.5)",
+  "name:en": "House of the Indian Statuette (I.8.5)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070449",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "Regio I, 8, 5"
+ },
+ {
+  "type": "way",
+  "id": 502141815,
+  "lat": 40.75113,
+  "lon": 14.49102,
+  "name": "Casa della Venere in Bikini (I.11.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070503",
+  "wikipedia": "it:Casa della Venere in Bikini"
+ },
+ {
+  "type": "way",
+  "id": 59559263,
+  "lat": 40.75181,
+  "lon": 14.49278,
+  "name": "Casa della Venere in Conchiglia (II.3.3)",
+  "name:en": "House of Venus in the shell",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27685715"
+ },
+ {
+  "type": "way",
+  "id": 965977380,
+  "lat": 40.74834,
+  "lon": 14.48701,
+  "name": "Casa delle Colombe a Mosaico (VIII.2.34)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688090"
+ },
+ {
+  "type": "way",
+  "id": 632159744,
+  "lat": 40.7523,
+  "lon": 14.48042,
+  "name": "Casa delle Colonne a Mosaico",
+  "historic": "archaeological_site",
+  "wikidata": "Q97326211"
+ },
+ {
+  "type": "way",
+  "id": 500797395,
+  "lat": 40.75037,
+  "lon": 14.49154,
+  "name": "Casa delle colonne cilindriche (I.16.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "villa",
+  "wikidata": "Q27070575"
+ },
+ {
+  "type": "way",
+  "id": 240715569,
+  "lat": 40.75063,
+  "lon": 14.4847,
+  "name": "Casa delle Forme di Terracotta (VII.4.62)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687026"
+ },
+ {
+  "type": "way",
+  "id": 674281886,
+  "lat": 40.7525,
+  "lon": 14.48655,
+  "name": "Casa delle Nozze d'Argento (V.2.I)",
+  "name:en": "House of the Silver Wedding",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q5915633",
+  "wikipedia": "en:House of the Silver Wedding"
+ },
+ {
+  "type": "way",
+  "id": 1026517760,
+  "lat": 40.75082,
+  "lon": 14.4873,
+  "name": "Casa delle Nozze di Nettuno e Anfitrite (IX.2.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688423"
+ },
+ {
+  "type": "node",
+  "id": 5010108078,
+  "lat": 40.74904,
+  "lon": 14.48714,
+  "name": "Casa delle Pareti Rosse (VIII.5.37)",
+  "name:en": "House of the Red Walls (VIII.5.37)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688279"
+ },
+ {
+  "type": "node",
+  "id": 9456574169,
+  "lat": 40.75069,
+  "lon": 14.48568,
+  "name": "Casa delle Quadrighe (VII.2.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686670"
+ },
+ {
+  "type": "node",
+  "id": 8936393876,
+  "lat": 40.74926,
+  "lon": 14.48867,
+  "name": "Casa dello Scultore (VIII.7.24)",
+  "name:en": "House of the Sculptor (VIII.7.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688329"
+ },
+ {
+  "type": "node",
+  "id": 8930819034,
+  "lat": 40.74951,
+  "lon": 14.48371,
+  "name": "Casa di A. Octavius Primus (VII.15.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687937"
+ },
+ {
+  "type": "way",
+  "id": 1026533032,
+  "lat": 40.7507,
+  "lon": 14.4884,
+  "name": "Casa di A. Virnius Modestus (IX.7.16)",
+  "name:en": "House of A. Virnius Modestus (IX.7.16)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688544"
+ },
+ {
+  "type": "node",
+  "id": 4398661689,
+  "lat": 40.75167,
+  "lon": 14.4833,
+  "name": "Casa di Adone Ferito (VI.7.18)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686245"
+ },
+ {
+  "type": "way",
+  "id": 725634526,
+  "lat": 40.74962,
+  "lon": 14.48928,
+  "name": "Casa di Aniceto (I.3.23)",
+  "name:en": "House of Aniceto (I.3.23)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070366",
+  "description": "The famous fresco depicting the A.D. 59 riot at Pompeii's amphitheater was commissioned for the west wall of the pseudo-peristyle garden. Further information: https://pompeiiinpictures.com/pompeiiinpictures/R1/1%2003%2023.htm"
+ },
+ {
+  "type": "way",
+  "id": 356839048,
+  "lat": 40.7524,
+  "lon": 14.48285,
+  "name": "Casa di Apollo (VI.7.23)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686252"
+ },
+ {
+  "type": "way",
+  "id": 240715571,
+  "lat": 40.75042,
+  "lon": 14.48477,
+  "name": "Casa di Bacco (VII.4.10)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686873"
+ },
+ {
+  "type": "way",
+  "id": 415297076,
+  "lat": 40.75041,
+  "lon": 14.49028,
+  "name": "Casa di Balbus",
+  "name:en": "House of Balbus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070462"
+ },
+ {
+  "type": "node",
+  "id": 10934055389,
+  "lat": 40.75104,
+  "lon": 14.48739,
+  "name": "Casa di C. Catius Scithus (IX.3.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688440"
+ },
+ {
+  "type": "way",
+  "id": 1026197594,
+  "lat": 40.74957,
+  "lon": 14.48945,
+  "name": "Casa di Capella (I.3.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070367"
+ },
+ {
+  "type": "way",
+  "id": 501872726,
+  "lat": 40.75044,
+  "lon": 14.49076,
+  "name": "Casa di Cerere (I.9.13)",
+  "name:en": "House of Ceres (I.9.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070477",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "node",
+  "id": 6495329187,
+  "lat": 40.74858,
+  "lon": 14.4847,
+  "name": "Casa di Championnet II (VIII.2.3)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688032"
+ },
+ {
+  "type": "way",
+  "id": 1038026322,
+  "lat": 40.75155,
+  "lon": 14.48498,
+  "name": "Casa di Claudius Eulogus (VI.13.10)",
+  "name:en": "House of Claudius Eulogus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686366"
+ },
+ {
+  "type": "node",
+  "id": 11685806945,
+  "lat": 40.75164,
+  "lon": 14.48378,
+  "name": "Casa di Cn. Caetronius Eutychus (VI.9.7)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686291"
+ },
+ {
+  "type": "relation",
+  "id": 14440081,
+  "lat": 40.74957,
+  "lon": 14.48817,
+  "name": "Casa di Cornelio Rufo (VIII.4.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688173"
+ },
+ {
+  "type": "way",
+  "id": 965960500,
+  "lat": 40.74838,
+  "lon": 14.48584,
+  "name": "Casa di Diana (VIII.3.18)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688130"
+ },
+ {
+  "type": "node",
+  "id": 8990679850,
+  "lat": 40.75015,
+  "lon": 14.48339,
+  "name": "Casa di Diana III (VII.6.3)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687127"
+ },
+ {
+  "type": "way",
+  "id": 1026204854,
+  "lat": 40.74924,
+  "lon": 14.48929,
+  "name": "Casa di Epidius Fortunatus (I.3.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070346"
+ },
+ {
+  "type": "way",
+  "id": 501820976,
+  "lat": 40.75022,
+  "lon": 14.49056,
+  "name": "Casa di Epidius Primus (I.8.14)",
+  "name:en": "House of Epidius Primus (I.8.14)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070458",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "Regio I, 8, 14"
+ },
+ {
+  "type": "way",
+  "id": 735025745,
+  "lat": 40.75144,
+  "lon": 14.48334,
+  "name": "Casa di Ercole (VI.7.6)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686230"
+ },
+ {
+  "type": "node",
+  "id": 8936123949,
+  "lat": 40.74907,
+  "lon": 14.48574,
+  "name": "Casa di Ercole ed Auge (VIII.3.4)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688107"
+ },
+ {
+  "type": "way",
+  "id": 1086248712,
+  "lat": 40.75078,
+  "lon": 14.48573,
+  "name": "Casa di Eros Punito (VII.2.23)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686668"
+ },
+ {
+  "type": "way",
+  "id": 415296956,
+  "lat": 40.75052,
+  "lon": 14.48964,
+  "name": "Casa di Fabio Amandio (I.7.3)",
+  "name:en": "House of the Fabius Amandus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070426"
+ },
+ {
+  "type": "relation",
+  "id": 3247808,
+  "lat": 40.74997,
+  "lon": 14.48315,
+  "name": "Casa di Fabio Rufo (VII.16.22)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27688015"
+ },
+ {
+  "type": "node",
+  "id": 10934030539,
+  "lat": 40.751,
+  "lon": 14.48729,
+  "name": "Casa di Fabius Celer (IX.3.13)",
+  "name:en": "House of Fabius Celer (IX.3.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688439"
+ },
+ {
+  "type": "way",
+  "id": 674281872,
+  "lat": 40.75214,
+  "lon": 14.48594,
+  "name": "Casa di Faustus (V.1.23)",
+  "ref": "V.1.23",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27685908"
+ },
+ {
+  "type": "relation",
+  "id": 9370252,
+  "lat": 40.75117,
+  "lon": 14.49022,
+  "name": "Casa di Giulio Polibio (IX.1.3)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688620"
+ },
+ {
+  "type": "way",
+  "id": 1026428877,
+  "lat": 40.74841,
+  "lon": 14.48748,
+  "name": "Casa di Giuseppe II (VIII.2.39)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688100"
+ },
+ {
+  "type": "node",
+  "id": 9956480026,
+  "lat": 40.75328,
+  "lon": 14.48966,
+  "name": "Casa di Hermes (IV.3.C)",
+  "ref": "IV.3.C",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27685864"
+ },
+ {
+  "type": "node",
+  "id": 9461954360,
+  "lat": 40.74812,
+  "lon": 14.48582,
+  "name": "Casa di L. Aelius Magnus (VIII.2.21)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688068"
+ },
+ {
+  "type": "way",
+  "id": 965977971,
+  "lat": 40.74837,
+  "lon": 14.48721,
+  "name": "Casa di L. Caecilius Phoebus (VIII.2.36)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688094"
+ },
+ {
+  "type": "way",
+  "id": 1026220195,
+  "lat": 40.74902,
+  "lon": 14.48944,
+  "name": "Casa di L. e M. Volusii Fausti (I.2.10)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070318"
+ },
+ {
+  "type": "node",
+  "id": 11689107464,
+  "lat": 40.75212,
+  "lon": 14.4854,
+  "name": "Casa di Laocoonte (VI.14.30)",
+  "historic": "archaeological_site",
+  "wikidata": "Q1046589",
+  "wikipedia": "it:Casa di Laocoonte"
+ },
+ {
+  "type": "way",
+  "id": 1256940886,
+  "lat": 40.75297,
+  "lon": 14.48471,
+  "name": "Casa di Leda e il Cigno (V.6.12)",
+  "ref": "V.6.12",
+  "historic": "archaeological_site",
+  "archaeological_site": "domus",
+  "wikidata": "Q124723161"
+ },
+ {
+  "type": "way",
+  "id": 674281873,
+  "lat": 40.75207,
+  "lon": 14.48608,
+  "name": "Casa di Lucio Cecilio Giocondo (V.1.26)",
+  "ref": "V.1.26",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q3661299",
+  "wikipedia": "it:Casa di Lucio Cecilio Giocondo"
+ },
+ {
+  "type": "way",
+  "id": 1429061984,
+  "lat": 40.75052,
+  "lon": 14.48671,
+  "name": "Casa di M. Caesi Blandi (VII.1.40)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686620"
+ },
+ {
+  "type": "node",
+  "id": 5010108075,
+  "lat": 40.75019,
+  "lon": 14.48831,
+  "name": "Casa di M. Epidio Rufo (IX.1.20)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688376"
+ },
+ {
+  "type": "way",
+  "id": 356150421,
+  "lat": 40.75258,
+  "lon": 14.48915,
+  "name": "Casa di M. Obellius Firmus (IX.14.4)",
+  "name:en": "House of M. Obellius Firmus",
+  "ref": "IX.14.4",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688629"
+ },
+ {
+  "type": "way",
+  "id": 1038025169,
+  "lat": 40.75138,
+  "lon": 14.4851,
+  "name": "Casa di M. Terentius Eudoxus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686362"
+ },
+ {
+  "type": "way",
+  "id": 674292885,
+  "lat": 40.75186,
+  "lon": 14.48603,
+  "name": "Casa di M. Tofelanus Valens (V.1.28)",
+  "ref": "V.1.28",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685914"
+ },
+ {
+  "type": "node",
+  "id": 2239281735,
+  "lat": 40.75103,
+  "lon": 14.48692,
+  "name": "Casa di Marco Lucrezio (IX.3.5)",
+  "historic": "ruins",
+  "wikidata": "Q16537613",
+  "wikipedia": "it:Casa di Marco Lucrezio"
+ },
+ {
+  "type": "node",
+  "id": 2032848649,
+  "lat": 40.75292,
+  "lon": 14.48801,
+  "name": "Casa di Marco Lucrezio Frontone (V.4.A)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q24934597"
+ },
+ {
+  "type": "way",
+  "id": 1086774652,
+  "lat": 40.75091,
+  "lon": 14.49146,
+  "name": "Casa di Medusa (I.12.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070531"
+ },
+ {
+  "type": "way",
+  "id": 347264959,
+  "lat": 40.75238,
+  "lon": 14.48343,
+  "name": "Casa di Meleagro (VI.9.2)",
+  "name:en": "House of Meleager (VI.9.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686284"
+ },
+ {
+  "type": "node",
+  "id": 9458319525,
+  "lat": 40.75055,
+  "lon": 14.48569,
+  "name": "Casa di Mercurio (VII.2.35)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686689"
+ },
+ {
+  "type": "way",
+  "id": 502237863,
+  "lat": 40.74973,
+  "lon": 14.48952,
+  "name": "Casa di Minucius (I.10.8)",
+  "name:en": "House of Minucii Fuscus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070487"
+ },
+ {
+  "type": "way",
+  "id": 502396712,
+  "lat": 40.75244,
+  "lon": 14.486,
+  "name": "Casa di Musa (V.2.F)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685951"
+ },
+ {
+  "type": "way",
+  "id": 502191739,
+  "lat": 40.75076,
+  "lon": 14.48597,
+  "name": "Casa di N. Popidius Priscus (VII.2.20)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686663"
+ },
+ {
+  "type": "way",
+  "id": 1085560787,
+  "lat": 40.75032,
+  "lon": 14.48672,
+  "name": "Casa di Narcisso (VII.12.17)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687699"
+ },
+ {
+  "type": "node",
+  "id": 2483592885,
+  "lat": 40.74954,
+  "lon": 14.48752,
+  "name": "Casa di Olconio Rufo (VIII.4.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688153"
+ },
+ {
+  "type": "node",
+  "id": 9456705850,
+  "lat": 40.75113,
+  "lon": 14.48651,
+  "name": "Casa di Optatio (VII.2.14)",
+  "name:en": "House of Optatio (VII.2.14)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686657"
+ },
+ {
+  "type": "way",
+  "id": 350610477,
+  "lat": 40.75177,
+  "lon": 14.49244,
+  "name": "Casa di Ottavio Quartione (II.2.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q1590867",
+  "wikipedia": "en:House of Loreius Tiburtinus"
+ },
+ {
+  "type": "node",
+  "id": 8936126004,
+  "lat": 40.74885,
+  "lon": 14.48559,
+  "name": "Casa di Pane (VIII.3.31)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688146"
+ },
+ {
+  "type": "way",
+  "id": 502223162,
+  "lat": 40.75083,
+  "lon": 14.48331,
+  "name": "Casa di Pansa (VI.6.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686196"
+ },
+ {
+  "type": "way",
+  "id": 363040492,
+  "lat": 40.75035,
+  "lon": 14.48975,
+  "name": "Casa di Paquio Proculo (I.7.1)",
+  "name:en": "House of Paquius Proculus (I.7.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070424"
+ },
+ {
+  "type": "node",
+  "id": 8990692575,
+  "lat": 40.74986,
+  "lon": 14.48367,
+  "name": "Casa di Petutius Quintio (VII.6.30)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687217"
+ },
+ {
+  "type": "way",
+  "id": 59561358,
+  "lat": 40.7519,
+  "lon": 14.49164,
+  "name": "Casa di Pinarius Cerialis e Cassia (III.4.B)",
+  "name:en": "House of Pinarius Cerialis e Cassia (III.4.B)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27685787"
+ },
+ {
+  "type": "node",
+  "id": 8936157475,
+  "lat": 40.74883,
+  "lon": 14.48587,
+  "name": "Casa di Plotilla (VIII.3.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688138"
+ },
+ {
+  "type": "way",
+  "id": 1038026569,
+  "lat": 40.75162,
+  "lon": 14.48487,
+  "name": "Casa di Pompeius Axiochus (VI.13.19)",
+  "name:en": "House of Pompeius Axiochus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686376"
+ },
+ {
+  "type": "way",
+  "id": 607990325,
+  "lat": 40.75056,
+  "lon": 14.48583,
+  "name": "Casa di Popidi Prisci (VII.2.38)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686693"
+ },
+ {
+  "type": "way",
+  "id": 1026528180,
+  "lat": 40.75077,
+  "lon": 14.48792,
+  "name": "Casa di Q. Brittius Balbus (IX.2.17)",
+  "name:en": "House of Q. Brittius (or Briuttius) Balbus? (IX.2.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688413"
+ },
+ {
+  "type": "node",
+  "id": 4163313533,
+  "lat": 40.74982,
+  "lon": 14.4892,
+  "name": "Casa di Q. Octavius Romulus (I.4.28)",
+  "name:en": "House of Q. Octavius Romulus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070404"
+ },
+ {
+  "type": "node",
+  "id": 319120802,
+  "lat": 40.74883,
+  "lon": 14.48385,
+  "name": "Casa di Romolo e Remo (VII.7.10)",
+  "name:en": "House of Romulus and Remus (VII.7.10)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687274"
+ },
+ {
+  "type": "way",
+  "id": 472383467,
+  "lat": 40.7512,
+  "lon": 14.48261,
+  "name": "Casa di Sallustio (VI.2.4)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q3495598",
+  "wikipedia": "it:Casa di Sallustio"
+ },
+ {
+  "type": "way",
+  "id": 1026262784,
+  "lat": 40.74836,
+  "lon": 14.48659,
+  "name": "Casa di Severus (VIII.2.30)",
+  "ref": "VIII.2.30",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688084"
+ },
+ {
+  "type": "node",
+  "id": 8936129397,
+  "lat": 40.74846,
+  "lon": 14.48572,
+  "name": "Casa di Sex. Decimius Rufus (VIII.3.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688134"
+ },
+ {
+  "type": "node",
+  "id": 2483592902,
+  "lat": 40.7503,
+  "lon": 14.48717,
+  "name": "Casa di Sirico (VII.1.47)",
+  "name:en": "House of Siricus (VII.1.47)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686627"
+ },
+ {
+  "type": "node",
+  "id": 9952115034,
+  "lat": 40.74955,
+  "lon": 14.49214,
+  "name": "Casa di Stabianus (I.22.2)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27055773"
+ },
+ {
+  "type": "way",
+  "id": 502237870,
+  "lat": 40.74993,
+  "lon": 14.48933,
+  "name": "Casa di Stallius Eros (I.6.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070420"
+ },
+ {
+  "type": "way",
+  "id": 503388338,
+  "lat": 40.75069,
+  "lon": 14.49005,
+  "name": "Casa di Stephanus (I.8.2)",
+  "name:en": "House of Pomarius Felix (I.8.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070446",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei#Insula 8"
+ },
+ {
+  "type": "node",
+  "id": 2483592906,
+  "lat": 40.74962,
+  "lon": 14.48779,
+  "name": "Casa di T. Mescini Gelonis (VIII.4.9)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27688161"
+ },
+ {
+  "type": "node",
+  "id": 9456720208,
+  "lat": 40.75082,
+  "lon": 14.48686,
+  "name": "Casa di T. Terentius Proculus (VII.2.3)",
+  "name:en": "House of T. Terentius Proculus",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686646"
+ },
+ {
+  "type": "node",
+  "id": 9456730829,
+  "lat": 40.75094,
+  "lon": 14.48675,
+  "name": "Casa di Tito Terentius Neo (VII.2.6)",
+  "name:en": "House of T. Terentius Neo (VII.2.6)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27686649"
+ },
+ {
+  "type": "way",
+  "id": 1026527991,
+  "lat": 40.75069,
+  "lon": 14.488,
+  "name": "Casa di Titus Dentatius Panthera (IX.2.16)",
+  "name:en": "House of Titus Dentatius Panthera (IX.2.16)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688412"
+ },
+ {
+  "type": "way",
+  "id": 356695587,
+  "lat": 40.75148,
+  "lon": 14.49098,
+  "name": "Casa di Trebio Valente (III.2.1)",
+  "name:en": "House of Treibus Valens (III.2.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685773"
+ },
+ {
+  "type": "node",
+  "id": 10004687521,
+  "lat": 40.74888,
+  "lon": 14.48403,
+  "name": "Casa di Trittolemo (VII.7.5)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687258"
+ },
+ {
+  "type": "way",
+  "id": 1083590650,
+  "lat": 40.74922,
+  "lon": 14.48657,
+  "name": "Casa di un Vasaio (VIII.5.9)",
+  "name:en": "House of a pottery wholesaler (VIII.5.8/9/11-14)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688240"
+ },
+ {
+  "type": "way",
+  "id": 350638842,
+  "lat": 40.74846,
+  "lon": 14.48995,
+  "name": "Casa e caupona di Epagatus",
+  "historic": "archaeological_site",
+  "wikidata": "Q26961007"
+ },
+ {
+  "type": "way",
+  "id": 113690149,
+  "lat": 40.75397,
+  "lon": 14.49752,
+  "name": "Casa Maria",
+  "building": "apartments"
+ },
+ {
+  "type": "way",
+  "id": 675854054,
+  "lat": 40.75388,
+  "lon": 14.49756,
+  "name": "Casa Myriam (Airbnb)",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 14280974297,
+  "lat": 40.7517,
+  "lon": 14.48792,
+  "name": "Casa of the Lararium of Venus",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688508"
+ },
+ {
+  "type": "way",
+  "id": 502139104,
+  "lat": 40.7507,
+  "lon": 14.4916,
+  "name": "Casa senza nome (I.12.10-11)",
+  "name:en": "House (I.12.10-11)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070526"
+ },
+ {
+  "type": "way",
+  "id": 502139105,
+  "lat": 40.75074,
+  "lon": 14.49171,
+  "name": "Casa senza nome (I.12.9)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070523"
+ },
+ {
+  "type": "way",
+  "id": 1026214138,
+  "lat": 40.74911,
+  "lon": 14.48943,
+  "name": "Casa senza nome (I.2.15)",
+  "name:en": "Unnamed house (I.2.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070323"
+ },
+ {
+  "type": "way",
+  "id": 1026214627,
+  "lat": 40.74911,
+  "lon": 14.48959,
+  "name": "Casa senza nome (I.2.16)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070324"
+ },
+ {
+  "type": "way",
+  "id": 1026217428,
+  "lat": 40.7492,
+  "lon": 14.48978,
+  "name": "Casa senza nome (I.2.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070327"
+ },
+ {
+  "type": "way",
+  "id": 1026197965,
+  "lat": 40.74954,
+  "lon": 14.48913,
+  "name": "Casa senza nome (I.3.20)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070363"
+ },
+ {
+  "type": "way",
+  "id": 1026211445,
+  "lat": 40.74931,
+  "lon": 14.48962,
+  "name": "Casa senza nome (I.3.30)",
+  "name:en": "Unnamed domus (I.3.30)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070375"
+ },
+ {
+  "type": "way",
+  "id": 1026198876,
+  "lat": 40.74939,
+  "lon": 14.48912,
+  "name": "Casa senza nome (I.3.8)",
+  "name:en": "House without a name (I.3.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070351"
+ },
+ {
+  "type": "node",
+  "id": 4163373249,
+  "lat": 40.75016,
+  "lon": 14.4901,
+  "name": "Casa senza nome (I.7.19)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070443"
+ },
+ {
+  "type": "way",
+  "id": 1149520253,
+  "lat": 40.7526,
+  "lon": 14.48851,
+  "name": "Casa senza nome (IX.10.1)",
+  "name:en": "House (IX.10.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688595"
+ },
+ {
+  "type": "way",
+  "id": 1149520018,
+  "lat": 40.75266,
+  "lon": 14.48871,
+  "name": "Casa senza nome (IX.10.2)",
+  "name:en": "House (IX.10.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688596"
+ },
+ {
+  "type": "way",
+  "id": 674281882,
+  "lat": 40.75224,
+  "lon": 14.48566,
+  "name": "Casa senza nome (V.1.15)",
+  "ref": "V.1.15",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685900"
+ },
+ {
+  "type": "way",
+  "id": 1038056101,
+  "lat": 40.75176,
+  "lon": 14.48479,
+  "name": "Casa senza nome (VI.13.13)",
+  "name:en": "House (VI.13.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686370"
+ },
+ {
+  "type": "node",
+  "id": 8930822410,
+  "lat": 40.74919,
+  "lon": 14.48371,
+  "name": "Casa senza nome (VII.15.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687909"
+ },
+ {
+  "type": "way",
+  "id": 502191750,
+  "lat": 40.75129,
+  "lon": 14.48582,
+  "name": "casa senza nome (VII.3.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686739"
+ },
+ {
+  "type": "node",
+  "id": 8990713889,
+  "lat": 40.75021,
+  "lon": 14.48352,
+  "name": "Casa senza nome (VII.6.7)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27687139"
+ },
+ {
+  "type": "node",
+  "id": 9461966080,
+  "lat": 40.7486,
+  "lon": 14.48536,
+  "name": "Casa senza nome (VIII.2.13)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688054"
+ },
+ {
+  "type": "node",
+  "id": 8936172870,
+  "lat": 40.74866,
+  "lon": 14.48569,
+  "name": "Casa senza nome (VIII.3.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688142"
+ },
+ {
+  "type": "way",
+  "id": 1026426226,
+  "lat": 40.74867,
+  "lon": 14.48645,
+  "name": "Casa senza nome (VIII.6.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688286"
+ },
+ {
+  "type": "way",
+  "id": 1026428034,
+  "lat": 40.74867,
+  "lon": 14.48687,
+  "name": "Casa senza nome (VIII.6.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688289"
+ },
+ {
+  "type": "way",
+  "id": 1026428036,
+  "lat": 40.7487,
+  "lon": 14.48719,
+  "name": "Casa senza nome (VIII.6.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688290"
+ },
+ {
+  "type": "node",
+  "id": 9463363603,
+  "lat": 40.7488,
+  "lon": 14.48732,
+  "name": "Casa senza nome (VIII.6.5)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688291"
+ },
+ {
+  "type": "way",
+  "id": 1026231564,
+  "lat": 40.74841,
+  "lon": 14.48948,
+  "name": "Casa senza nome (VIII.7.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688305"
+ },
+ {
+  "type": "way",
+  "id": 1026437708,
+  "lat": 40.7496,
+  "lon": 14.48875,
+  "name": "Casa senza nome I.4.2",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070378"
+ },
+ {
+  "type": "way",
+  "id": 502245844,
+  "lat": 40.75067,
+  "lon": 14.48904,
+  "name": "Casina dell'Aquila",
+  "building": "yes",
+  "wikidata": "Q124813708"
+ },
+ {
+  "type": "way",
+  "id": 240720603,
+  "lat": 40.75322,
+  "lon": 14.48416,
+  "name": "Castellum Aquae",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q3662995",
+  "wikipedia": "it:Castellum Aquae"
+ },
+ {
+  "type": "node",
+  "id": 4460013791,
+  "lat": 40.74595,
+  "lon": 14.48313,
+  "name": "Caupona",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1026410490,
+  "lat": 40.74934,
+  "lon": 14.48678,
+  "name": "Caupona",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688254"
+ },
+ {
+  "type": "way",
+  "id": 1038069893,
+  "lat": 40.75133,
+  "lon": 14.48536,
+  "name": "Caupona (VI.14.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686380"
+ },
+ {
+  "type": "way",
+  "id": 1026218211,
+  "lat": 40.74876,
+  "lon": 14.48963,
+  "name": "Caupona con thermopolium (I.2.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070307"
+ },
+ {
+  "type": "way",
+  "id": 1300378418,
+  "lat": 40.75025,
+  "lon": 14.48465,
+  "name": "Caupona della Società dei Saccari (VII.4.16)",
+  "name:en": "Caupona of the Society of Saccari (VII.4.16)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686891"
+ },
+ {
+  "type": "way",
+  "id": 501872800,
+  "lat": 40.7504,
+  "lon": 14.49109,
+  "name": "Caupona di Amarantus (I.9.11)",
+  "name:en": "House and caupona of Amarantus",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070475",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "node",
+  "id": 9957084068,
+  "lat": 40.75176,
+  "lon": 14.49223,
+  "name": "Caupona di Astylus e Pardalus (II.2.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685707"
+ },
+ {
+  "type": "way",
+  "id": 674292882,
+  "lat": 40.75171,
+  "lon": 14.48618,
+  "name": "Caupona di Fortunatus (V.1.1)",
+  "ref": "V.1.1",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685885"
+ },
+ {
+  "type": "way",
+  "id": 59561375,
+  "lat": 40.75158,
+  "lon": 14.49185,
+  "name": "Caupona di Hermes (II.1.1)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "caupona;thermopolium",
+  "wikidata": "Q27685211"
+ },
+ {
+  "type": "way",
+  "id": 501856034,
+  "lat": 40.75076,
+  "lon": 14.49028,
+  "name": "Caupona di Lucius Betutius Placidus (I.8.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070452",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "Reg I, Ins 8, 8-9"
+ },
+ {
+  "type": "node",
+  "id": 9952448056,
+  "lat": 40.75045,
+  "lon": 14.4856,
+  "name": "Caupona di Philippus (VII.2.33)",
+  "name:en": "Caupona of Philippus (VII.2.33)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27686684"
+ },
+ {
+  "type": "way",
+  "id": 1038057259,
+  "lat": 40.75201,
+  "lon": 14.48498,
+  "name": "Caupona di Salvius (VI.14.36)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686433"
+ },
+ {
+  "type": "way",
+  "id": 1026534023,
+  "lat": 40.75112,
+  "lon": 14.48798,
+  "name": "Caupona di Ti. Claudius Epaphroditus (IX.7.23)",
+  "name:en": "Caupona of Ti. Claudius Epaphroditus (IX.7.23)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688551"
+ },
+ {
+  "type": "way",
+  "id": 1026217742,
+  "lat": 40.74925,
+  "lon": 14.48985,
+  "name": "Caupona e Lupanare di Demetrius (I.2.18)",
+  "name:en": "Caupona and lupanare of Demetrius and Helpis Afra (I.2.18)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070328"
+ },
+ {
+  "type": "way",
+  "id": 501821089,
+  "lat": 40.75016,
+  "lon": 14.49043,
+  "name": "Caupona e officina di Fufidius Successus (I.8.15)",
+  "historic": "archaeological_site",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27070459",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei",
+  "description": "Regio I, 8, 15-16"
+ },
+ {
+  "type": "way",
+  "id": 415296959,
+  "lat": 40.75007,
+  "lon": 14.4903,
+  "name": "Caupona of Masculus",
+  "name:it": "Caupona di Masculus",
+  "historic": "ruins",
+  "wikidata": "Q27070438"
+ },
+ {
+  "type": "way",
+  "id": 905596044,
+  "lat": 40.75148,
+  "lon": 14.4838,
+  "name": "Caupona VI.10.1",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686300"
+ },
+ {
+  "type": "node",
+  "id": 11841105187,
+  "lat": 40.74902,
+  "lon": 14.48503,
+  "name": "Centauro",
+  "name:en": "Centaur",
+  "name:it": "Centauro",
+  "tourism": "artwork",
+  "wikidata": "Q126374479"
+ },
+ {
+  "type": "way",
+  "id": 535353762,
+  "lat": 40.74768,
+  "lon": 14.47152,
+  "name": "Centro Commerciale Maximall Pompeii",
+  "landuse": "commercial"
+ },
+ {
+  "type": "node",
+  "id": 9720927114,
+  "lat": 40.74724,
+  "lon": 14.48445,
+  "name": "Chalet Donna Lucia",
+  "amenity": "cafe"
+ },
+ {
+  "type": "node",
+  "id": 12741845965,
+  "lat": 40.75062,
+  "lon": 14.4891,
+  "name": "Chora Cafè & Wine Bar",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1351638556,
+  "lat": 40.74918,
+  "lon": 14.49368,
+  "name": "Cippus of Suedius Clemens",
+  "historic": "ruins",
+  "wikidata": "Q56258357"
+ },
+ {
+  "type": "node",
+  "id": 9720927116,
+  "lat": 40.74733,
+  "lon": 14.48486,
+  "name": "Coffee Shop Vittoria",
+  "amenity": "cafe"
+ },
+ {
+  "type": "node",
+  "id": 2482979571,
+  "lat": 40.74906,
+  "lon": 14.48548,
+  "name": "Comitium (VIII.3.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688101"
+ },
+ {
+  "type": "node",
+  "id": 12026898999,
+  "lat": 40.75144,
+  "lon": 14.4922,
+  "name": "Complesso dei Riti Magici (II.1.12)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685705",
+  "wikipedia": "de:Complesso dei Riti magici"
+ },
+ {
+  "type": "node",
+  "id": 318033597,
+  "lat": 40.74982,
+  "lon": 14.48934,
+  "name": "Cornelivm",
+  "historic": "ruins",
+  "tourism": "attraction"
+ },
+ {
+  "type": "node",
+  "id": 5842363687,
+  "lat": 40.74827,
+  "lon": 14.48393,
+  "name": "Daedalus",
+  "name:it": "Dedalo",
+  "tourism": "artwork"
+ },
+ {
+  "type": "node",
+  "id": 2239361336,
+  "lat": 40.74727,
+  "lon": 14.49051,
+  "name": "Degli Amici",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 2239361386,
+  "lat": 40.74735,
+  "lon": 14.4907,
+  "name": "Degli Amici",
+  "tourism": "hotel"
+ },
+ {
+  "type": "node",
+  "id": 10132224066,
+  "lat": 40.74753,
+  "lon": 14.49854,
+  "name": "Diego Armando Maradona",
+  "tourism": "artwork"
+ },
+ {
+  "type": "way",
+  "id": 240720604,
+  "lat": 40.75088,
+  "lon": 14.4824,
+  "name": "Direzione",
+  "building": "office"
+ },
+ {
+  "type": "way",
+  "id": 113686973,
+  "lat": 40.74638,
+  "lon": 14.48986,
+  "name": "Dodecà",
+  "building": "yes",
+  "opening_hours": "Mo-Sa 08:00-21:30; Su 08:00-21:00"
+ },
+ {
+  "type": "way",
+  "id": 59561373,
+  "lat": 40.75058,
+  "lon": 14.49197,
+  "name": "Domus",
+  "historic": "ruins"
+ },
+ {
+  "type": "node",
+  "id": 2483592895,
+  "lat": 40.75022,
+  "lon": 14.48622,
+  "name": "Domus L. Cornelli Diadumeni",
+  "historic": "ruins"
+ },
+ {
+  "type": "node",
+  "id": 4085294291,
+  "lat": 40.74719,
+  "lon": 14.4838,
+  "name": "Domus Pompeiana",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 2483592898,
+  "lat": 40.7496,
+  "lon": 14.48869,
+  "name": "Domus Popdi Secundi Augustiani",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1381434395,
+  "lat": 40.74977,
+  "lon": 14.49722,
+  "name": "Eden Park",
+  "tourism": "theme_park",
+  "access": "customers"
+ },
+ {
+  "type": "node",
+  "id": 9461954359,
+  "lat": 40.74868,
+  "lon": 14.48509,
+  "name": "Edifici della Pubblica Amministrazione (VIII.2.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688042"
+ },
+ {
+  "type": "way",
+  "id": 240715550,
+  "lat": 40.74942,
+  "lon": 14.48559,
+  "name": "Edificio di Eumachia (VII.9.1)",
+  "historic": "ruins",
+  "wikidata": "Q3719160",
+  "wikipedia": "it:Edificio di Eumachia",
+  "description": "VII,9,1"
+ },
+ {
+  "type": "way",
+  "id": 113687073,
+  "lat": 40.74808,
+  "lon": 14.49074,
+  "name": "Edificio di San Paolino",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1287210135,
+  "lat": 40.74588,
+  "lon": 14.48348,
+  "name": "ex Stazione Pompei Scavi",
+  "building": "train_station"
+ },
+ {
+  "type": "node",
+  "id": 318610830,
+  "lat": 40.7513,
+  "lon": 14.48209,
+  "name": "Fabbrica del sapone (VI.1.14)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q27686050"
+ },
+ {
+  "type": "way",
+  "id": 28901434,
+  "lat": 40.75343,
+  "lon": 14.48347,
+  "name": "Fabbricato servizi",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 12863266816,
+  "lat": 40.74858,
+  "lon": 14.48136,
+  "name": "Family Restaurant",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 2484224014,
+  "lat": 40.75108,
+  "lon": 14.48463,
+  "name": "Fawn Statue",
+  "name:en": "Dancing Faun",
+  "tourism": "artwork",
+  "wikidata": "Q15943251"
+ },
+ {
+  "type": "way",
+  "id": 395802069,
+  "lat": 40.74933,
+  "lon": 14.48485,
+  "name": "Foro di Pompei (VII.8)",
+  "name:en": "Forum (VII.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q3748443",
+  "wikipedia": "it:Foro di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 1363332206,
+  "lat": 40.74851,
+  "lon": 14.48814,
+  "name": "Foro Triangolare (VIII.7.30)",
+  "name:en": "Triangular Forum (VIII.7.30)",
+  "historic": "archaeological_site",
+  "wikidata": "Q3748439",
+  "wikipedia": "it:Foro Triangolare"
+ },
+ {
+  "type": "way",
+  "id": 622818272,
+  "lat": 40.74631,
+  "lon": 14.48461,
+  "name": "Fortuna Village",
+  "tourism": "camp_site"
+ },
+ {
+  "type": "node",
+  "id": 10651356257,
+  "lat": 40.75144,
+  "lon": 14.48369,
+  "name": "Fountain of Mercury",
+  "historic": "fountain"
+ },
+ {
+  "type": "way",
+  "id": 1256982478,
+  "lat": 40.75235,
+  "lon": 14.48539,
+  "name": "Fountain with relief of head of panther",
+  "historic": "archaeological_site",
+  "archaeological_site": "fountain"
+ },
+ {
+  "type": "node",
+  "id": 2033057382,
+  "lat": 40.75029,
+  "lon": 14.48912,
+  "name": "Fullonica di Stephanus (I.6.7)",
+  "name:en": "Fullonica of Stephanus (I.6.7)",
+  "historic": "ruins",
+  "wikidata": "Q27070414"
+ },
+ {
+  "type": "way",
+  "id": 1026201567,
+  "lat": 40.74951,
+  "lon": 14.48893,
+  "name": "Fullonica of Sestius Venustus (I.3.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070358"
+ },
+ {
+  "type": "way",
+  "id": 59561365,
+  "lat": 40.7521,
+  "lon": 14.49429,
+  "name": "Giardino (II.5.5)",
+  "landuse": "vineyard",
+  "wikidata": "Q27685742"
+ },
+ {
+  "type": "way",
+  "id": 28929636,
+  "lat": 40.749,
+  "lon": 14.48672,
+  "name": "Giardino (VIII.5.38)",
+  "leisure": "garden",
+  "wikidata": "Q27688281"
+ },
+ {
+  "type": "way",
+  "id": 28929967,
+  "lat": 40.75013,
+  "lon": 14.49325,
+  "name": "Giardino di Ercole",
+  "name:en": "Garden of Hercules",
+  "leisure": "garden"
+ },
+ {
+  "type": "way",
+  "id": 28930585,
+  "lat": 40.75142,
+  "lon": 14.49273,
+  "name": "Giardino di Octavius Quartio",
+  "name:en": "Garden of Octavius Quartio",
+  "leisure": "garden",
+  "wikidata": "Q126287774"
+ },
+ {
+  "type": "way",
+  "id": 240573973,
+  "lat": 40.74964,
+  "lon": 14.48422,
+  "name": "Granai del Foro (VII.7.29)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27687329"
+ },
+ {
+  "type": "node",
+  "id": 12207648691,
+  "lat": 40.7465,
+  "lon": 14.49677,
+  "name": "Grand Hotel Royal",
+  "tourism": "hotel"
+ },
+ {
+  "type": "way",
+  "id": 28901438,
+  "lat": 40.75264,
+  "lon": 14.47841,
+  "name": "Guardiola",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 2482979567,
+  "lat": 40.74817,
+  "lon": 14.48172,
+  "name": "Hortus",
+  "amenity": "cafe"
+ },
+ {
+  "type": "way",
+  "id": 1026226649,
+  "lat": 40.74858,
+  "lon": 14.48989,
+  "name": "Hospitium (I.1.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27055760"
+ },
+ {
+  "type": "way",
+  "id": 1058610887,
+  "lat": 40.75205,
+  "lon": 14.48217,
+  "name": "Hospitium (VI.2.20)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686106"
+ },
+ {
+  "type": "way",
+  "id": 501845279,
+  "lat": 40.75058,
+  "lon": 14.49041,
+  "name": "Hospitium dei Pulcinella (I.8.10)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070454",
+  "description": "Regio I, 8, 10"
+ },
+ {
+  "type": "way",
+  "id": 1026221918,
+  "lat": 40.74868,
+  "lon": 14.48981,
+  "name": "Hospitium di Hermes (I.1.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27055768"
+ },
+ {
+  "type": "way",
+  "id": 1026231391,
+  "lat": 40.7484,
+  "lon": 14.48967,
+  "name": "Hospitium e stalla (VIII.7.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688299"
+ },
+ {
+  "type": "node",
+  "id": 9774804217,
+  "lat": 40.74882,
+  "lon": 14.49451,
+  "name": "Hotel Del Sole",
+  "tourism": "hotel"
+ },
+ {
+  "type": "node",
+  "id": 1670782366,
+  "lat": 40.74922,
+  "lon": 14.49634,
+  "name": "Hotel Forum",
+  "tourism": "hotel"
+ },
+ {
+  "type": "node",
+  "id": 4085294289,
+  "lat": 40.74713,
+  "lon": 14.48359,
+  "name": "Hotel Suisse",
+  "tourism": "hotel"
+ },
+ {
+  "type": "way",
+  "id": 95164034,
+  "lat": 40.75066,
+  "lon": 14.47906,
+  "name": "Hotel Villa dei Misteri",
+  "tourism": "hotel",
+  "building": "hotel"
+ },
+ {
+  "type": "node",
+  "id": 4085294293,
+  "lat": 40.747,
+  "lon": 14.48506,
+  "name": "Hotel Vittoria",
+  "tourism": "hotel"
+ },
+ {
+  "type": "way",
+  "id": 1026248524,
+  "lat": 40.74935,
+  "lon": 14.48803,
+  "name": "House",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688204"
+ },
+ {
+  "type": "way",
+  "id": 1026247355,
+  "lat": 40.74933,
+  "lon": 14.48815,
+  "name": "House (VIII.4.30)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688201"
+ },
+ {
+  "type": "way",
+  "id": 1086757196,
+  "lat": 40.75095,
+  "lon": 14.48375,
+  "name": "House and Officina Fullonica of L. Veranius Hypsaeus (VI.8.20)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686278"
+ },
+ {
+  "type": "way",
+  "id": 1086757197,
+  "lat": 40.7511,
+  "lon": 14.48379,
+  "name": "House of L. Veranius Hypsaeus (VI.8.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686279"
+ },
+ {
+  "type": "way",
+  "id": 512384048,
+  "lat": 40.75044,
+  "lon": 14.49287,
+  "name": "House of the Floral Lararium",
+  "building": "yes",
+  "wikidata": "Q27685764"
+ },
+ {
+  "type": "way",
+  "id": 965398649,
+  "lat": 40.75111,
+  "lon": 14.48364,
+  "name": "House of the Large Fountain",
+  "name:en": "House of the Large Fountain",
+  "historic": "ruins",
+  "wikidata": "Q27686280"
+ },
+ {
+  "type": "way",
+  "id": 1026248250,
+  "lat": 40.74927,
+  "lon": 14.48791,
+  "name": "House with a tetrastyle atrium (VIII.4.34)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688205"
+ },
+ {
+  "type": "way",
+  "id": 1026226338,
+  "lat": 40.74874,
+  "lon": 14.4903,
+  "name": "Identificazione incerta (I.5.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070407"
+ },
+ {
+  "type": "way",
+  "id": 1155618862,
+  "lat": 40.75205,
+  "lon": 14.49291,
+  "name": "II, 3, 5",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685717"
+ },
+ {
+  "type": "node",
+  "id": 14111751093,
+  "lat": 40.75208,
+  "lon": 14.47791,
+  "name": "Il Giardino Dei Sensi Pompei",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1395625095,
+  "lat": 40.75189,
+  "lon": 14.48642,
+  "name": "impluvium",
+  "building": "ruins"
+ },
+ {
+  "type": "node",
+  "id": 9721007417,
+  "lat": 40.74719,
+  "lon": 14.48467,
+  "name": "infopoint",
+  "tourism": "information"
+ },
+ {
+  "type": "way",
+  "id": 1026532775,
+  "lat": 40.75074,
+  "lon": 14.48828,
+  "name": "Ingresso per piano superiore (IX.7.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688545"
+ },
+ {
+  "type": "way",
+  "id": 1300378417,
+  "lat": 40.75023,
+  "lon": 14.4846,
+  "name": "Ingresso per piano superiore (VII.4.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686889"
+ },
+ {
+  "type": "node",
+  "id": 14005048336,
+  "lat": 40.75128,
+  "lon": 14.49127,
+  "name": "Ingresso secondario (I.12.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070515"
+ },
+ {
+  "type": "way",
+  "id": 674292889,
+  "lat": 40.75183,
+  "lon": 14.48623,
+  "name": "Ingresso secondario (V.1.3)",
+  "ref": "V.1.3",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q27685887"
+ },
+ {
+  "type": "node",
+  "id": 7526685758,
+  "lat": 40.75272,
+  "lon": 14.47941,
+  "name": "L’atelier de potier",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "node",
+  "id": 10781825205,
+  "lat": 40.74852,
+  "lon": 14.47675,
+  "name": "La Cantina Di Pinio",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1026247050,
+  "lat": 40.74963,
+  "lon": 14.48837,
+  "name": "Lares Compitales (VIII.4.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688191"
+ },
+ {
+  "type": "node",
+  "id": 7015826086,
+  "lat": 40.74928,
+  "lon": 14.49708,
+  "name": "Le Delizie",
+  "amenity": "restaurant",
+  "opening_hours": "Mo-Su 11:00-00:00"
+ },
+ {
+  "type": "node",
+  "id": 6015692792,
+  "lat": 40.74836,
+  "lon": 14.48266,
+  "name": "Little Paradise",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 350584536,
+  "lat": 40.75003,
+  "lon": 14.49274,
+  "name": "Locanda dei Gladiatori (I.20.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070603"
+ },
+ {
+  "type": "way",
+  "id": 240573967,
+  "lat": 40.75029,
+  "lon": 14.48679,
+  "name": "Lupanare (VII.12.18)",
+  "name:en": "Lupanar (VII.12.18)",
+  "historic": "ruins",
+  "building": "yes",
+  "wikidata": "Q157747",
+  "wikipedia": "it:Lupanare"
+ },
+ {
+  "type": "node",
+  "id": 8990723321,
+  "lat": 40.74971,
+  "lon": 14.48369,
+  "name": "Lupanare (VII.6.35)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687232"
+ },
+ {
+  "type": "node",
+  "id": 2028514802,
+  "lat": 40.74758,
+  "lon": 14.48223,
+  "name": "M.E.C.",
+  "tourism": "hotel"
+ },
+ {
+  "type": "way",
+  "id": 240715560,
+  "lat": 40.75007,
+  "lon": 14.48512,
+  "name": "Macellum (VII.9.7)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q1882599",
+  "wikipedia": "it:Macellum (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 11738494216,
+  "lat": 40.74826,
+  "lon": 14.48163,
+  "name": "Marius & Sons",
+  "amenity": "cafe"
+ },
+ {
+  "type": "way",
+  "id": 240573977,
+  "lat": 40.74946,
+  "lon": 14.48427,
+  "name": "Mensa Ponderaria (VII.7.31)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q27687336"
+ },
+ {
+  "type": "node",
+  "id": 12863269535,
+  "lat": 40.74757,
+  "lon": 14.48226,
+  "name": "Miza Sushi Restaurant",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 395792282,
+  "lat": 40.75104,
+  "lon": 14.4886,
+  "name": "Mura di Pompei",
+  "historic": "citywalls",
+  "wikidata": "Q125810729"
+ },
+ {
+  "type": "node",
+  "id": 10584017163,
+  "lat": 40.75214,
+  "lon": 14.47699,
+  "name": "Museo Gracco",
+  "tourism": "museum",
+  "wikidata": "Q55671674"
+ },
+ {
+  "type": "node",
+  "id": 9056142381,
+  "lat": 40.74917,
+  "lon": 14.49935,
+  "name": "Na Pasta",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 28929968,
+  "lat": 40.75073,
+  "lon": 14.49388,
+  "name": "Natatio",
+  "historic": "ruins"
+ },
+ {
+  "type": "node",
+  "id": 2032760188,
+  "lat": 40.75234,
+  "lon": 14.48006,
+  "name": "Necropoli di Porta Ercolano",
+  "historic": "ruins",
+  "wikidata": "Q3874154",
+  "wikipedia": "it:Necropoli di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 1537547632,
+  "lat": 40.74926,
+  "lon": 14.49394,
+  "name": "Necropoli di Porta Nocera",
+  "historic": "cemetery",
+  "landuse": "cemetery",
+  "wikidata": "Q29886478"
+ },
+ {
+  "type": "way",
+  "id": 1537547634,
+  "lat": 40.75399,
+  "lon": 14.49095,
+  "name": "Necropoli di Porta Nola",
+  "historic": "cemetery",
+  "landuse": "cemetery",
+  "wikidata": "Q29886472"
+ },
+ {
+  "type": "way",
+  "id": 1537547631,
+  "lat": 40.74804,
+  "lon": 14.49067,
+  "name": "Necropoli di Porta Stabia",
+  "historic": "cemetery",
+  "landuse": "cemetery",
+  "wikidata": "Q29886481"
+ },
+ {
+  "type": "way",
+  "id": 1537547633,
+  "lat": 40.75345,
+  "lon": 14.48384,
+  "name": "Necropoli di Porta Vesuvio",
+  "historic": "cemetery",
+  "landuse": "cemetery",
+  "wikidata": "Q29886469"
+ },
+ {
+  "type": "node",
+  "id": 10782523905,
+  "lat": 40.74874,
+  "lon": 14.49792,
+  "name": "New Machiaveli",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 501868638,
+  "lat": 40.74954,
+  "lon": 14.49014,
+  "name": "officina",
+  "historic": "ruins"
+ },
+ {
+  "type": "node",
+  "id": 3672416754,
+  "lat": 40.74875,
+  "lon": 14.49013,
+  "name": "Officina coriariorum di M. Vesonius Primus (I.5.2)",
+  "historic": "ruins",
+  "wikidata": "Q27070406"
+ },
+ {
+  "type": "way",
+  "id": 501820655,
+  "lat": 40.75024,
+  "lon": 14.4907,
+  "name": "Officina di A. Granius romanus (I.8.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070457",
+  "description": "Regio I, 8, 13"
+ },
+ {
+  "type": "way",
+  "id": 1026220744,
+  "lat": 40.749,
+  "lon": 14.48998,
+  "name": "officina libraria of Acilius Cedrus (I.2.24)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070335"
+ },
+ {
+  "type": "way",
+  "id": 1038057260,
+  "lat": 40.75194,
+  "lon": 14.48502,
+  "name": "Officina lignaria (VI.14.37)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686435"
+ },
+ {
+  "type": "way",
+  "id": 501845912,
+  "lat": 40.75054,
+  "lon": 14.49019,
+  "name": "Officina tinctoria di Terentius (I.8.19)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070463",
+  "description": "Regio I, 8, 19"
+ },
+ {
+  "type": "node",
+  "id": 9456697215,
+  "lat": 40.75103,
+  "lon": 14.48655,
+  "name": "Officina tintoria di Ubonius (VII.2.11)",
+  "ref": "VII.2.11",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686654"
+ },
+ {
+  "type": "node",
+  "id": 14005991642,
+  "lat": 40.74929,
+  "lon": 14.49722,
+  "name": "Old Wild West",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1026424332,
+  "lat": 40.7487,
+  "lon": 14.48666,
+  "name": "Orto (VIII.6.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688287"
+ },
+ {
+  "type": "way",
+  "id": 28929572,
+  "lat": 40.74953,
+  "lon": 14.49258,
+  "name": "Orto dei Fuggiaschi (I.21.6)",
+  "name:en": "Garden of the Fugitives (I.21.6)",
+  "landuse": "vineyard",
+  "wikidata": "Q27070614"
+ },
+ {
+  "type": "node",
+  "id": 12863271716,
+  "lat": 40.75135,
+  "lon": 14.47682,
+  "name": "Osteria Nonna Cherubina",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 5010108089,
+  "lat": 40.7482,
+  "lon": 14.48594,
+  "name": "Palestra dei Iuvenes (VIII.2.23)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688072"
+ },
+ {
+  "type": "way",
+  "id": 28929970,
+  "lat": 40.75074,
+  "lon": 14.49389,
+  "name": "Palestra Grande (II.7.1)",
+  "name:en": "Large Palaestra (II.7.1)",
+  "historic": "yes",
+  "leisure": "garden",
+  "wikidata": "Q18925063",
+  "wikipedia": "it:Palestra Grande"
+ },
+ {
+  "type": "way",
+  "id": 240639249,
+  "lat": 40.74903,
+  "lon": 14.48795,
+  "name": "Palestra Sannitica (VIII.7.29)",
+  "name:en": "Samnite Gymnasium",
+  "historic": "archaeological_site",
+  "wikidata": "Q3891745",
+  "wikipedia": "it:Palestra Sannitica"
+ },
+ {
+  "type": "node",
+  "id": 9943366883,
+  "lat": 40.74989,
+  "lon": 14.48838,
+  "name": "Panificio (I.4.13)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27070389"
+ },
+ {
+  "type": "way",
+  "id": 1084923351,
+  "lat": 40.7504,
+  "lon": 14.48778,
+  "name": "Panificio (IX.1.3)",
+  "name:en": "Bakery (IX.1.3)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688347"
+ },
+ {
+  "type": "way",
+  "id": 1084922454,
+  "lat": 40.7495,
+  "lon": 14.48842,
+  "name": "Panificio di Felix (VIII.4.27)",
+  "name:en": "Bakery and workshop of Felix (VIII.4.27)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688198"
+ },
+ {
+  "type": "node",
+  "id": 9944061157,
+  "lat": 40.75064,
+  "lon": 14.48694,
+  "name": "Panificio di Modestus (VII.1.36)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27686616"
+ },
+ {
+  "type": "way",
+  "id": 1086248713,
+  "lat": 40.75088,
+  "lon": 14.48572,
+  "name": "Panificio di Popidius Priscus (VII.2.22)",
+  "name:en": "Bakery of Popidius Priscus (VII.2.22)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27686667"
+ },
+ {
+  "type": "node",
+  "id": 9938776083,
+  "lat": 40.75093,
+  "lon": 14.48723,
+  "name": "Panificio di T. Terentius Proculus (IX.3.12)",
+  "historic": "archaeological_site",
+  "archaeological_site": "building",
+  "wikidata": "Q27688438"
+ },
+ {
+  "type": "node",
+  "id": 317680027,
+  "lat": 40.7528,
+  "lon": 14.4825,
+  "name": "Panorama",
+  "tourism": "viewpoint"
+ },
+ {
+  "type": "way",
+  "id": 29045157,
+  "lat": 40.74779,
+  "lon": 14.49984,
+  "name": "Parco Fonte Salutare",
+  "leisure": "park"
+ },
+ {
+  "type": "way",
+  "id": 113686962,
+  "lat": 40.74832,
+  "lon": 14.49784,
+  "name": "Parrocchia Sacro Cuore",
+  "amenity": "place_of_worship",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1026203040,
+  "lat": 40.74911,
+  "lon": 14.48921,
+  "name": "Pasticceria (I.3.1)",
+  "name:en": "Pastry Shop (I.3.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070344"
+ },
+ {
+  "type": "way",
+  "id": 406492415,
+  "lat": 40.75032,
+  "lon": 14.49864,
+  "name": "Piazzale Giovanni XXIII",
+  "leisure": "park"
+ },
+ {
+  "type": "way",
+  "id": 1026213334,
+  "lat": 40.74941,
+  "lon": 14.48952,
+  "name": "Pistrinum (I.3.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070370"
+ },
+ {
+  "type": "way",
+  "id": 399284417,
+  "lat": 40.74857,
+  "lon": 14.47624,
+  "name": "Pizzeria da Franco",
+  "amenity": "restaurant",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 7887239486,
+  "lat": 40.7471,
+  "lon": 14.48487,
+  "name": "Pompeï",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 318018943,
+  "lat": 40.74929,
+  "lon": 14.49296,
+  "name": "Pompei Map",
+  "tourism": "information"
+ },
+ {
+  "type": "way",
+  "id": 162126349,
+  "lat": 40.7486,
+  "lon": 14.48128,
+  "name": "Pompei Scavi - Villa Dei Misteri",
+  "building": "train_station",
+  "wikidata": "Q3970525"
+ },
+ {
+  "type": "way",
+  "id": 59562191,
+  "lat": 40.75263,
+  "lon": 14.49463,
+  "name": "Pompeii Children's Museum",
+  "tourism": "museum",
+  "building": "museum",
+  "opening_hours": "Mo-Fr 09:00-17:00"
+ },
+ {
+  "type": "node",
+  "id": 12078533961,
+  "lat": 40.7503,
+  "lon": 14.49257,
+  "name": "Pompeii I.14.1",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070550"
+ },
+ {
+  "type": "way",
+  "id": 28952175,
+  "lat": 40.74837,
+  "lon": 14.49585,
+  "name": "Pontificio Ospizio Femm. Sacro Cuore",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 8936142589,
+  "lat": 40.74843,
+  "lon": 14.48608,
+  "name": "Popina (VIII.3.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688125"
+ },
+ {
+  "type": "node",
+  "id": 6858992022,
+  "lat": 40.75424,
+  "lon": 14.48678,
+  "name": "Porta di Capua",
+  "historic": "city_gate",
+  "wikidata": "Q134944159"
+ },
+ {
+  "type": "node",
+  "id": 316434187,
+  "lat": 40.75183,
+  "lon": 14.48111,
+  "name": "Porta di Ercolano",
+  "historic": "city_gate",
+  "wikidata": "Q94579468"
+ },
+ {
+  "type": "node",
+  "id": 305070757,
+  "lat": 40.74833,
+  "lon": 14.48996,
+  "name": "Porta di Stabia",
+  "historic": "city_gate",
+  "wikidata": "Q125810167"
+ },
+ {
+  "type": "node",
+  "id": 317723948,
+  "lat": 40.74851,
+  "lon": 14.48309,
+  "name": "Porta Marina",
+  "historic": "city_gate",
+  "wikidata": "Q107305663"
+ },
+ {
+  "type": "node",
+  "id": 738804679,
+  "lat": 40.74951,
+  "lon": 14.49344,
+  "name": "Porta Nocera",
+  "name:en": "Nocera Gate",
+  "historic": "city_gate",
+  "wikidata": "Q125810166"
+ },
+ {
+  "type": "node",
+  "id": 317672536,
+  "lat": 40.75372,
+  "lon": 14.4908,
+  "name": "Porta Nola",
+  "historic": "city_gate",
+  "wikidata": "Q125996673"
+ },
+ {
+  "type": "way",
+  "id": 193055545,
+  "lat": 40.75371,
+  "lon": 14.49077,
+  "name": "Porta Nola",
+  "historic": "city_gate",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 305070718,
+  "lat": 40.75281,
+  "lon": 14.49442,
+  "name": "Porta Sarno",
+  "historic": "city_gate",
+  "wikidata": "Q138655328"
+ },
+ {
+  "type": "node",
+  "id": 317736807,
+  "lat": 40.75338,
+  "lon": 14.4841,
+  "name": "Porta Vesuvio",
+  "historic": "city_gate",
+  "wikidata": "Q125810728"
+ },
+ {
+  "type": "way",
+  "id": 356648459,
+  "lat": 40.75203,
+  "lon": 14.49335,
+  "name": "Praedia di Giulia Felice (II.4.3)",
+  "name:en": "House of Julia Felix",
+  "historic": "archaeological_site",
+  "wikidata": "Q5915068",
+  "wikipedia": "en:House of Julia Felix"
+ },
+ {
+  "type": "node",
+  "id": 12533680503,
+  "lat": 40.75213,
+  "lon": 14.48474,
+  "name": "Priapo con la bilancia",
+  "tourism": "artwork"
+ },
+ {
+  "type": "node",
+  "id": 2032026654,
+  "lat": 40.74835,
+  "lon": 14.48888,
+  "name": "Quadriportico dei Teatri (VIII.7.16)",
+  "name:en": "Quadriporticus of the theatres",
+  "historic": "archaeological_site",
+  "wikidata": "Q3926611",
+  "wikipedia": "it:Quadriportico dei Teatri"
+ },
+ {
+  "type": "way",
+  "id": 335251925,
+  "lat": 40.74997,
+  "lon": 14.49079,
+  "name": "Regio I",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931883",
+  "wikipedia": "it:Regio I degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 1087845427,
+  "lat": 40.74971,
+  "lon": 14.48987,
+  "name": "Regio I Insula 10",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q27048587"
+ },
+ {
+  "type": "way",
+  "id": 1084204551,
+  "lat": 40.75049,
+  "lon": 14.49035,
+  "name": "Regio I Insula 8",
+  "historic": "archaeological_site",
+  "wikidata": "Q27048585"
+ },
+ {
+  "type": "way",
+  "id": 1084205072,
+  "lat": 40.75066,
+  "lon": 14.49071,
+  "name": "Regio I Insula 9",
+  "historic": "archaeological_site",
+  "wikidata": "Q27048586"
+ },
+ {
+  "type": "way",
+  "id": 335251924,
+  "lat": 40.75116,
+  "lon": 14.49397,
+  "name": "Regio II",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931878",
+  "wikipedia": "it:Regio II degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335238586,
+  "lat": 40.75247,
+  "lon": 14.49173,
+  "name": "Regio III",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931875",
+  "wikipedia": "it:Regio III degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335235114,
+  "lat": 40.75341,
+  "lon": 14.48964,
+  "name": "Regio IV",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931881",
+  "wikipedia": "it:Regio IV degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335245563,
+  "lat": 40.75145,
+  "lon": 14.4884,
+  "name": "Regio IX",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931882",
+  "wikipedia": "it:Regio IX degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335234830,
+  "lat": 40.75288,
+  "lon": 14.48652,
+  "name": "Regio V",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931890",
+  "wikipedia": "it:Regio V degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335210266,
+  "lat": 40.75177,
+  "lon": 14.48361,
+  "name": "Regio VI",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931889",
+  "wikipedia": "it:Regio VI degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 1088711562,
+  "lat": 40.75164,
+  "lon": 14.48235,
+  "name": "Regio VI Insula 2",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q27680295"
+ },
+ {
+  "type": "way",
+  "id": 335245567,
+  "lat": 40.75,
+  "lon": 14.48508,
+  "name": "Regio VII",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931887",
+  "wikipedia": "it:Regio VII degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 335253451,
+  "lat": 40.74879,
+  "lon": 14.48667,
+  "name": "Regio VIII",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q3931888",
+  "wikipedia": "it:Regio VIII degli scavi archeologici di Pompei"
+ },
+ {
+  "type": "way",
+  "id": 1086220708,
+  "lat": 40.74832,
+  "lon": 14.48589,
+  "name": "Regio VIII Insula 2",
+  "historic": "archaeological_site",
+  "archaeological_site": "regiones",
+  "wikidata": "Q27680344"
+ },
+ {
+  "type": "node",
+  "id": 5103605622,
+  "lat": 40.74674,
+  "lon": 14.48537,
+  "name": "Ristorante Pizzeria Pompei",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 240715563,
+  "lat": 40.74975,
+  "lon": 14.48502,
+  "name": "Santuario dei Lari Pubblici (VII.9.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q3949594",
+  "wikipedia": "it:Santuario dei Lari Pubblici"
+ },
+ {
+  "type": "way",
+  "id": 977418869,
+  "lat": 40.74726,
+  "lon": 14.49683,
+  "name": "santuario extraurbano del Fondo Iozzino",
+  "historic": "archaeological_site",
+  "archaeological_site": "sanctuary",
+  "wikidata": "Q108310917"
+ },
+ {
+  "type": "node",
+  "id": 318021222,
+  "lat": 40.74971,
+  "lon": 14.49543,
+  "name": "Scavi archeologici di Pompei",
+  "tourism": "information"
+ },
+ {
+  "type": "way",
+  "id": 26707240,
+  "lat": 40.75092,
+  "lon": 14.4869,
+  "name": "Scavi archeologici di Pompei",
+  "name:en": "Pompeii",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "city",
+  "wikidata": "Q18222399",
+  "wikipedia": "it:Scavi archeologici di Pompei",
+  "heritage": "1"
+ },
+ {
+  "type": "relation",
+  "id": 13602232,
+  "lat": 40.75092,
+  "lon": 14.4869,
+  "name": "Scavi archeologici di Pompei",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1551466751,
+  "lat": 40.74743,
+  "lon": 14.48523,
+  "name": "Scavi Archeologici di Pompei - Biglietteria Piazza Esedra",
+  "name:en": "Archaeological Park of Pompeii - Ticket Office Piazza Esedra",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 732444752,
+  "lat": 40.753,
+  "lon": 14.48743,
+  "name": "Scavi archeologici Regio V",
+  "name:en": "Regio V excavations",
+  "landuse": "construction"
+ },
+ {
+  "type": "way",
+  "id": 530468336,
+  "lat": 40.75165,
+  "lon": 14.49161,
+  "name": "Schola Armaturarum (III.3.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q2248597",
+  "wikipedia": "de:Schola Armaturarum"
+ },
+ {
+  "type": "way",
+  "id": 1026248054,
+  "lat": 40.74916,
+  "lon": 14.48765,
+  "name": "Shop",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688210"
+ },
+ {
+  "type": "way",
+  "id": 1026248067,
+  "lat": 40.74914,
+  "lon": 14.48771,
+  "name": "Shop",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688209"
+ },
+ {
+  "type": "way",
+  "id": 1026248082,
+  "lat": 40.74918,
+  "lon": 14.48776,
+  "name": "Shop",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688207"
+ },
+ {
+  "type": "way",
+  "id": 1026248115,
+  "lat": 40.74919,
+  "lon": 14.4878,
+  "name": "Shop",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688206"
+ },
+ {
+  "type": "way",
+  "id": 1026252213,
+  "lat": 40.74935,
+  "lon": 14.48655,
+  "name": "Shop",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688241"
+ },
+ {
+  "type": "way",
+  "id": 1038056100,
+  "lat": 40.75187,
+  "lon": 14.4849,
+  "name": "Shop (VI.13.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686372"
+ },
+ {
+  "type": "way",
+  "id": 1086694490,
+  "lat": 40.75074,
+  "lon": 14.48411,
+  "name": "Shop (VI.8.11)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686268"
+ },
+ {
+  "type": "way",
+  "id": 1087036459,
+  "lat": 40.7508,
+  "lon": 14.48404,
+  "name": "Shop (VI.8.13)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686270"
+ },
+ {
+  "type": "way",
+  "id": 1087036461,
+  "lat": 40.75085,
+  "lon": 14.48398,
+  "name": "Shop (VI.8.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686273"
+ },
+ {
+  "type": "way",
+  "id": 1087036462,
+  "lat": 40.75089,
+  "lon": 14.48397,
+  "name": "Shop (VI.8.16)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686274"
+ },
+ {
+  "type": "way",
+  "id": 1087036463,
+  "lat": 40.75093,
+  "lon": 14.48395,
+  "name": "Shop (VI.8.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686275"
+ },
+ {
+  "type": "way",
+  "id": 1087036464,
+  "lat": 40.75097,
+  "lon": 14.48394,
+  "name": "Shop (VI.8.18)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686276"
+ },
+ {
+  "type": "way",
+  "id": 1087036465,
+  "lat": 40.75101,
+  "lon": 14.48392,
+  "name": "Shop (VI.8.19)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686277"
+ },
+ {
+  "type": "way",
+  "id": 1156399018,
+  "lat": 40.75048,
+  "lon": 14.48425,
+  "name": "Shop (VII.5.26)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687110"
+ },
+ {
+  "type": "way",
+  "id": 1156404766,
+  "lat": 40.75052,
+  "lon": 14.48422,
+  "name": "Shop (VII.5.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687113"
+ },
+ {
+  "type": "way",
+  "id": 1156404765,
+  "lat": 40.75056,
+  "lon": 14.4842,
+  "name": "Shop (VII.5.28)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687115"
+ },
+ {
+  "type": "way",
+  "id": 1156318179,
+  "lat": 40.75055,
+  "lon": 14.48409,
+  "name": "Shop (VII.5.3)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687038"
+ },
+ {
+  "type": "way",
+  "id": 1156318180,
+  "lat": 40.75053,
+  "lon": 14.48404,
+  "name": "Shop (VII.5.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687041"
+ },
+ {
+  "type": "way",
+  "id": 1156319993,
+  "lat": 40.75051,
+  "lon": 14.48399,
+  "name": "Shop (VII.5.5)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687043"
+ },
+ {
+  "type": "way",
+  "id": 1156320807,
+  "lat": 40.75049,
+  "lon": 14.48394,
+  "name": "Shop (VII.5.6)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27687047"
+ },
+ {
+  "type": "way",
+  "id": 1026428473,
+  "lat": 40.74858,
+  "lon": 14.48739,
+  "name": "Shop (VIII.2.38)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688098"
+ },
+ {
+  "type": "way",
+  "id": 1026247499,
+  "lat": 40.74911,
+  "lon": 14.4876,
+  "name": "Shop (VIII.4.40)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688211"
+ },
+ {
+  "type": "way",
+  "id": 1026409880,
+  "lat": 40.74937,
+  "lon": 14.48671,
+  "name": "Shop (VIII.5.19)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688252"
+ },
+ {
+  "type": "way",
+  "id": 1026410586,
+  "lat": 40.7494,
+  "lon": 14.48681,
+  "name": "Shop (VIII.5.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688255"
+ },
+ {
+  "type": "way",
+  "id": 1026410681,
+  "lat": 40.74942,
+  "lon": 14.48689,
+  "name": "Shop (VIII.5.22)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688256"
+ },
+ {
+  "type": "way",
+  "id": 1026411030,
+  "lat": 40.74947,
+  "lon": 14.487,
+  "name": "Shop (VIII.5.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688260"
+ },
+ {
+  "type": "way",
+  "id": 1026411504,
+  "lat": 40.74949,
+  "lon": 14.48707,
+  "name": "Shop (VIII.5.27)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688264"
+ },
+ {
+  "type": "way",
+  "id": 1026411916,
+  "lat": 40.74954,
+  "lon": 14.48723,
+  "name": "Shop (VIII.5.30)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688267"
+ },
+ {
+  "type": "way",
+  "id": 1026412304,
+  "lat": 40.74949,
+  "lon": 14.48726,
+  "name": "Shop (VIII.5.32)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688270"
+ },
+ {
+  "type": "way",
+  "id": 1026412923,
+  "lat": 40.74944,
+  "lon": 14.48728,
+  "name": "Shop (VIII.5.33)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688271"
+ },
+ {
+  "type": "way",
+  "id": 1156300329,
+  "lat": 40.7506,
+  "lon": 14.48418,
+  "name": "Shop of Acastus (VII.5.29)",
+  "historic": "archaeological_site",
+  "archaeological_site": "city",
+  "wikidata": "Q27687118"
+ },
+ {
+  "type": "way",
+  "id": 905594443,
+  "lat": 40.75081,
+  "lon": 14.48425,
+  "name": "Shop VI.10.10",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686312"
+ },
+ {
+  "type": "way",
+  "id": 905594444,
+  "lat": 40.75085,
+  "lon": 14.48435,
+  "name": "Shop VI.10.12",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686314"
+ },
+ {
+  "type": "way",
+  "id": 905594445,
+  "lat": 40.75088,
+  "lon": 14.48441,
+  "name": "Shop VI.10.13",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686315"
+ },
+ {
+  "type": "way",
+  "id": 905594446,
+  "lat": 40.75092,
+  "lon": 14.4845,
+  "name": "Shop VI.10.15",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686317"
+ },
+ {
+  "type": "node",
+  "id": 9774804018,
+  "lat": 40.74881,
+  "lon": 14.49444,
+  "name": "Snack Bar Pompeji",
+  "amenity": "cafe"
+ },
+ {
+  "type": "way",
+  "id": 76016569,
+  "lat": 40.74639,
+  "lon": 14.4839,
+  "name": "Spartacus",
+  "tourism": "camp_site"
+ },
+ {
+  "type": "way",
+  "id": 59561376,
+  "lat": 40.7501,
+  "lon": 14.49238,
+  "name": "Stable",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1026247920,
+  "lat": 40.74917,
+  "lon": 14.48758,
+  "name": "Stable",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688215"
+ },
+ {
+  "type": "way",
+  "id": 502223159,
+  "lat": 40.7512,
+  "lon": 14.48324,
+  "name": "Stalla",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 966007130,
+  "lat": 40.75243,
+  "lon": 14.49333,
+  "name": "Stalla (III.7.4)",
+  "name:en": "Stable (III.7.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685806"
+ },
+ {
+  "type": "node",
+  "id": 10883072797,
+  "lat": 40.74823,
+  "lon": 14.4781,
+  "name": "Stella",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1086694492,
+  "lat": 40.75064,
+  "lon": 14.48393,
+  "name": "Steps to upper Floor",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686263"
+ },
+ {
+  "type": "node",
+  "id": 9721007418,
+  "lat": 40.7472,
+  "lon": 14.48359,
+  "name": "Suisse",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 502139103,
+  "lat": 40.75064,
+  "lon": 14.49157,
+  "name": "taberna",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1026486628,
+  "lat": 40.75048,
+  "lon": 14.48764,
+  "name": "Taberna Attiorum I (IX.2.11)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688407"
+ },
+ {
+  "type": "way",
+  "id": 1026486629,
+  "lat": 40.7505,
+  "lon": 14.4876,
+  "name": "Taberna Attiorum II (IX.2.12)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688408"
+ },
+ {
+  "type": "node",
+  "id": 2483592917,
+  "lat": 40.74995,
+  "lon": 14.48822,
+  "name": "Taberna di D. Juni Proculi (I.4.15)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070391"
+ },
+ {
+  "type": "way",
+  "id": 674292887,
+  "lat": 40.75197,
+  "lon": 14.48586,
+  "name": "Taberna di Felicio (V.1.25)",
+  "ref": "V.1.25",
+  "historic": "ruins",
+  "wikidata": "Q27685910"
+ },
+ {
+  "type": "node",
+  "id": 9952463335,
+  "lat": 40.75053,
+  "lon": 14.48659,
+  "name": "Taberna di M. Noni Campani (VII.1.41)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686621"
+ },
+ {
+  "type": "node",
+  "id": 4163374197,
+  "lat": 40.75008,
+  "lon": 14.49008,
+  "name": "Taberna di Niraemius (I.7.18)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070442"
+ },
+ {
+  "type": "node",
+  "id": 2239281729,
+  "lat": 40.75058,
+  "lon": 14.48638,
+  "name": "Taberna Hedones",
+  "historic": "ruins",
+  "wikidata": "Q27686708"
+ },
+ {
+  "type": "way",
+  "id": 674292879,
+  "lat": 40.75181,
+  "lon": 14.48604,
+  "name": "Taberna of Auxilio",
+  "ref": "V.1.29",
+  "historic": "ruins",
+  "wikidata": "Q27685915"
+ },
+ {
+  "type": "way",
+  "id": 674292880,
+  "lat": 40.75179,
+  "lon": 14.4861,
+  "name": "Taberna of Canices",
+  "ref": "V.1.30",
+  "historic": "ruins"
+ },
+ {
+  "type": "way",
+  "id": 1086187186,
+  "lat": 40.75024,
+  "lon": 14.48887,
+  "name": "Taberna of Iunianus (I.6.12 )",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070419"
+ },
+ {
+  "type": "way",
+  "id": 1026252246,
+  "lat": 40.74924,
+  "lon": 14.48611,
+  "name": "Taberna offectoris (VIII.5.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688230"
+ },
+ {
+  "type": "node",
+  "id": 3621100166,
+  "lat": 40.75172,
+  "lon": 14.49175,
+  "name": "Taberna vasaria di Zosimus (III.4.1)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685783"
+ },
+ {
+  "type": "way",
+  "id": 1026215043,
+  "lat": 40.74903,
+  "lon": 14.49013,
+  "name": "Tavern of Verecundus (I.2.23)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070334"
+ },
+ {
+  "type": "relation",
+  "id": 14673806,
+  "lat": 40.74882,
+  "lon": 14.4884,
+  "name": "Teatro Grande (VIII.7.20)",
+  "name:en": "Large Theatre (VIII.7.20)",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "amenity": "theatre",
+  "building": "yes",
+  "wikidata": "Q3982012",
+  "wikipedia": "it:Teatro Grande (Pompei)"
+ },
+ {
+  "type": "relation",
+  "id": 18714331,
+  "lat": 40.74883,
+  "lon": 14.48902,
+  "name": "Teatro Piccolo (VIII.7.17)",
+  "name:en": "Small Theater (VIII.7.17)",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "amenity": "theatre",
+  "building": "yes",
+  "wikidata": "Q3982091",
+  "wikipedia": "it:Teatro Piccolo (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 2482979597,
+  "lat": 40.74859,
+  "lon": 14.48128,
+  "name": "Tempio",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1101753181,
+  "lat": 40.74918,
+  "lon": 14.48827,
+  "name": "Tempio d'Iside (VIII.7.28)",
+  "name:en": "Temple of Isis",
+  "historic": "archaeological_site",
+  "wikidata": "Q3517528",
+  "wikipedia": "en:Temple of Isis (Pompeii)"
+ },
+ {
+  "type": "way",
+  "id": 355834242,
+  "lat": 40.75071,
+  "lon": 14.48441,
+  "name": "Tempio della Fortuna Augusta",
+  "historic": "archaeological_site",
+  "archaeological_site": "temple",
+  "wikidata": "Q3983204",
+  "wikipedia": "it:Tempio della Fortuna Augusta"
+ },
+ {
+  "type": "way",
+  "id": 240573968,
+  "lat": 40.74921,
+  "lon": 14.48442,
+  "name": "Tempio di Apollo (VII.7.32)",
+  "name:en": "Temple of Apollo (VII.7.32)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q2699249",
+  "wikipedia": "it:Tempio di Apollo (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 2032299679,
+  "lat": 40.74931,
+  "lon": 14.48862,
+  "name": "Tempio di Asclepio (VIII.7.25)",
+  "name:en": "Temple of Asclepius (VIII.7.25)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688330"
+ },
+ {
+  "type": "way",
+  "id": 240715566,
+  "lat": 40.74995,
+  "lon": 14.48451,
+  "name": "Tempio di Giove (VII.8.1)",
+  "name:en": "Temple of Jupiter (VII.8.1)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q3309400",
+  "wikipedia": "it:Tempio di Giove (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 318031901,
+  "lat": 40.74842,
+  "lon": 14.48372,
+  "name": "Tempio di Venere (VIII.1.3)",
+  "name:en": "Temple of Venus (VIII.1.3)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q3983283",
+  "wikipedia": "it:Tempio di Venere (Pompei)"
+ },
+ {
+  "type": "way",
+  "id": 240715565,
+  "lat": 40.7496,
+  "lon": 14.48519,
+  "name": "Tempio di Vespasiano",
+  "historic": "ruins",
+  "tourism": "attraction",
+  "wikidata": "Q3983287",
+  "wikipedia": "it:Tempio di Vespasiano (Pompei)"
+ },
+ {
+  "type": "way",
+  "id": 1026234548,
+  "lat": 40.74829,
+  "lon": 14.48799,
+  "name": "Tempioa Dorico – Santuario di Atena ed Eracle (VIII.7.31)",
+  "name:en": "Doric Temple - Shrine of Athena and Heracles (VIII.7.31)",
+  "historic": "archaeological_site",
+  "wikidata": "Q3983179",
+  "wikipedia": "it:Tempio Dorico (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 5103621521,
+  "lat": 40.7467,
+  "lon": 14.48483,
+  "name": "Terazza Pompeiana",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 356867685,
+  "lat": 40.75155,
+  "lon": 14.48678,
+  "name": "Terme centrali di Pompei",
+  "historic": "archaeological_site",
+  "archaeological_site": "baths",
+  "wikidata": "Q27688458"
+ },
+ {
+  "type": "way",
+  "id": 182553083,
+  "lat": 40.75034,
+  "lon": 14.48412,
+  "name": "Terme del Foro (VII.5.2)",
+  "name:en": "Forum Baths (VII.5.2)",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "baths",
+  "wikidata": "Q17638213",
+  "wikipedia": "it:Terme del Foro (Pompei)"
+ },
+ {
+  "type": "way",
+  "id": 1026423507,
+  "lat": 40.7491,
+  "lon": 14.4873,
+  "name": "Terme Repubblicane (VIII.5.36)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27688276"
+ },
+ {
+  "type": "node",
+  "id": 9951350807,
+  "lat": 40.74808,
+  "lon": 14.48541,
+  "name": "Terme Sarno (VIII.2.20)",
+  "historic": "archaeological_site",
+  "archaeological_site": "baths",
+  "wikidata": "Q27688067"
+ },
+ {
+  "type": "way",
+  "id": 240639210,
+  "lat": 40.74999,
+  "lon": 14.48756,
+  "name": "Terme Stabiane (VII.1.8)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "baths",
+  "wikidata": "Q3984382",
+  "wikipedia": "it:Terme Stabiane"
+ },
+ {
+  "type": "node",
+  "id": 2029586594,
+  "lat": 40.74868,
+  "lon": 14.48278,
+  "name": "Terme Suburbane",
+  "historic": "archaeological_site",
+  "archaeological_site": "baths",
+  "wikidata": "Q7632319",
+  "wikipedia": "it:Terme Suburbane (Pompei)"
+ },
+ {
+  "type": "node",
+  "id": 3747530325,
+  "lat": 40.74665,
+  "lon": 14.48459,
+  "name": "Terrazza Pompeiana",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 308903105,
+  "lat": 40.75053,
+  "lon": 14.48319,
+  "name": "Thermopolium",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1193490047,
+  "lat": 40.75034,
+  "lon": 14.4833,
+  "name": "Thermopolium",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1537643868,
+  "lat": 40.75279,
+  "lon": 14.4867,
+  "name": "Thermopolium",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 1026221589,
+  "lat": 40.74868,
+  "lon": 14.4897,
+  "name": "Thermopolium (I.1.9)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27055770"
+ },
+ {
+  "type": "way",
+  "id": 1026220194,
+  "lat": 40.74899,
+  "lon": 14.48931,
+  "name": "Thermopolium (I.2.11)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070319"
+ },
+ {
+  "type": "way",
+  "id": 1026213630,
+  "lat": 40.74904,
+  "lon": 14.48929,
+  "name": "Thermopolium (I.2.13)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070321"
+ },
+ {
+  "type": "way",
+  "id": 1026215703,
+  "lat": 40.74917,
+  "lon": 14.48991,
+  "name": "Thermopolium (I.2.21)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070332"
+ },
+ {
+  "type": "way",
+  "id": 1026198509,
+  "lat": 40.74941,
+  "lon": 14.4888,
+  "name": "Thermopolium (I.3.11)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070354"
+ },
+ {
+  "type": "way",
+  "id": 1026203922,
+  "lat": 40.74913,
+  "lon": 14.48912,
+  "name": "Thermopolium (I.3.2)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070345"
+ },
+ {
+  "type": "node",
+  "id": 9958941426,
+  "lat": 40.74966,
+  "lon": 14.48917,
+  "name": "Thermopolium (I.3.22)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070365"
+ },
+ {
+  "type": "way",
+  "id": 1026213105,
+  "lat": 40.74941,
+  "lon": 14.48968,
+  "name": "Thermopolium (I.3.28)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27070372"
+ },
+ {
+  "type": "node",
+  "id": 9958873412,
+  "lat": 40.7502,
+  "lon": 14.48879,
+  "name": "Thermopolium (I.4.27)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070403"
+ },
+ {
+  "type": "node",
+  "id": 9958943610,
+  "lat": 40.75068,
+  "lon": 14.48989,
+  "name": "Thermopolium (I.7.8)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070431"
+ },
+ {
+  "type": "node",
+  "id": 9955240776,
+  "lat": 40.75096,
+  "lon": 14.49049,
+  "name": "Thermopolium (I.9.4)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070467"
+ },
+ {
+  "type": "way",
+  "id": 1038026840,
+  "lat": 40.75188,
+  "lon": 14.48472,
+  "name": "Thermopolium (VI.13.17)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686374"
+ },
+ {
+  "type": "way",
+  "id": 1038115970,
+  "lat": 40.7521,
+  "lon": 14.48494,
+  "name": "Thermopolium (VI.16.40)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686523"
+ },
+ {
+  "type": "way",
+  "id": 1086694488,
+  "lat": 40.75073,
+  "lon": 14.48393,
+  "name": "Thermopolium (VI.8.8)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686264"
+ },
+ {
+  "type": "way",
+  "id": 1156401174,
+  "lat": 40.75061,
+  "lon": 14.48451,
+  "name": "Thermopolium (VII.4.4)",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686854"
+ },
+ {
+  "type": "way",
+  "id": 1086694489,
+  "lat": 40.75074,
+  "lon": 14.48402,
+  "name": "Thermopolium Caupona (VI.8.9)",
+  "historic": "archaeological_site",
+  "archaeological_site": "ruins",
+  "wikidata": "Q27686265"
+ },
+ {
+  "type": "node",
+  "id": 9957073836,
+  "lat": 40.75044,
+  "lon": 14.49123,
+  "name": "thermopolium della Fenice (I.11.11)",
+  "historic": "archaeological_site",
+  "archaeological_site": "caupona;thermopolium",
+  "wikidata": "Q27070508"
+ },
+ {
+  "type": "way",
+  "id": 1086888137,
+  "lat": 40.74892,
+  "lon": 14.4894,
+  "name": "Thermopolium di C. Hostilius Conops (I.2.8)",
+  "ref": "I.2.8",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070316"
+ },
+ {
+  "type": "node",
+  "id": 9958737207,
+  "lat": 40.74886,
+  "lon": 14.48981,
+  "name": "thermopolium di Polybius (I.2.29)",
+  "historic": "archaeological_site",
+  "archaeological_site": "thermopolium",
+  "wikidata": "Q27070340"
+ },
+ {
+  "type": "way",
+  "id": 674292888,
+  "lat": 40.75231,
+  "lon": 14.48562,
+  "name": "Thermopolium di Salvius (V.1.13)",
+  "ref": "V.1.13",
+  "historic": "archaeological_site",
+  "wikidata": "Q27685898"
+ },
+ {
+  "type": "node",
+  "id": 318613844,
+  "lat": 40.75132,
+  "lon": 14.48216,
+  "name": "Thermopolium e popina di Phoebus (VI.1.18)",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q27686055"
+ },
+ {
+  "type": "node",
+  "id": 6044650587,
+  "lat": 40.74756,
+  "lon": 14.49912,
+  "name": "Todisco",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "relation",
+  "id": 17846011,
+  "lat": 40.74802,
+  "lon": 14.49036,
+  "name": "Tomb of Alleius Minius;Tomb of Marcus Tullius;Tomb of Gnaeus Alleius Nigidius Maius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887379;Q127510222;Q127510242"
+ },
+ {
+  "type": "way",
+  "id": 506036761,
+  "lat": 40.74987,
+  "lon": 14.49661,
+  "name": "Tomb of Asia or A.S.I.A.",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 506036763,
+  "lat": 40.74985,
+  "lon": 14.49653,
+  "name": "Tomb of C. Auficius Clemens and Secundus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 506028484,
+  "lat": 40.74996,
+  "lon": 14.49647,
+  "name": "Tomb of Caecilia Agathia",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q133631186"
+ },
+ {
+  "type": "way",
+  "id": 506036762,
+  "lat": 40.74986,
+  "lon": 14.49657,
+  "name": "Tomb of E. M. and Valentinus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 506028486,
+  "lat": 40.74998,
+  "lon": 14.4966,
+  "name": "Tomb of G. Veranius Rufus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887326"
+ },
+ {
+  "type": "way",
+  "id": 504574294,
+  "lat": 40.74902,
+  "lon": 14.49341,
+  "name": "Tomb of Gaius Minatius Iucundus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505060835,
+  "lat": 40.75251,
+  "lon": 14.47913,
+  "name": "tomb of M. Arrius Diomedes",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1373745624,
+  "lat": 40.7531,
+  "lon": 14.495,
+  "name": "Tomb of Marcus Venerius Secundio",
+  "historic": "archaeological_site",
+  "archaeological_site": "tomb",
+  "wikidata": "Q133798256"
+ },
+ {
+  "type": "way",
+  "id": 506028485,
+  "lat": 40.74998,
+  "lon": 14.49653,
+  "name": "Tomb of Novia Amoena",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887322"
+ },
+ {
+  "type": "way",
+  "id": 505060834,
+  "lat": 40.7525,
+  "lon": 14.47916,
+  "name": "tomb of Numerius Velasius Gratus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505060838,
+  "lat": 40.7526,
+  "lon": 14.47917,
+  "name": "tomb of P. Sittius Diophantus?",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505060831,
+  "lat": 40.75251,
+  "lon": 14.47923,
+  "name": "tomb of Salvius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887238"
+ },
+ {
+  "type": "way",
+  "id": 506028488,
+  "lat": 40.75001,
+  "lon": 14.49672,
+  "name": "Tomb of the Blaesii",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q133631052"
+ },
+ {
+  "type": "way",
+  "id": 505060833,
+  "lat": 40.75256,
+  "lon": 14.47923,
+  "name": "tomb of the Ceii",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 506028489,
+  "lat": 40.75001,
+  "lon": 14.49676,
+  "name": "Tomb of the Lollii",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887333"
+ },
+ {
+  "type": "way",
+  "id": 505054341,
+  "lat": 40.75195,
+  "lon": 14.48091,
+  "name": "Tomb of Titus Terentius Felix",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505054344,
+  "lat": 40.75198,
+  "lon": 14.48078,
+  "name": "Tomb of Titus Terentius Felix",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887191"
+ },
+ {
+  "type": "way",
+  "id": 473872983,
+  "lat": 40.75244,
+  "lon": 14.47929,
+  "name": "Tomba degli Allei",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887230"
+ },
+ {
+  "type": "way",
+  "id": 503557416,
+  "lat": 40.7488,
+  "lon": 14.49289,
+  "name": "Tomba degli Stronnii",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503576068,
+  "lat": 40.74911,
+  "lon": 14.49372,
+  "name": "Tomba dei Clodii",
+  "name:en": "Tomb of the Clodii",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503576067,
+  "lat": 40.74909,
+  "lon": 14.49366,
+  "name": "Tomba dei Flavii",
+  "name:en": "Tomb of the Flavii",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q131760741"
+ },
+ {
+  "type": "way",
+  "id": 504574296,
+  "lat": 40.7489,
+  "lon": 14.4933,
+  "name": "Tomba dei Muttii",
+  "name:en": "Tomb of the Muttii",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503576063,
+  "lat": 40.74896,
+  "lon": 14.49333,
+  "name": "Tomba dei Tilli",
+  "name:en": "Tomb of the Tilli",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 504193898,
+  "lat": 40.74912,
+  "lon": 14.49395,
+  "name": "Tomba del finanziatore",
+  "name:en": "Tomb of the Moneylender",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 4679074978,
+  "lat": 40.75203,
+  "lon": 14.48057,
+  "name": "Tomba del Vaso di Vetro Blu",
+  "historic": "tomb",
+  "wikidata": "Q29887205"
+ },
+ {
+  "type": "way",
+  "id": 473873042,
+  "lat": 40.75172,
+  "lon": 14.48075,
+  "name": "Tomba della Gens Istacidia",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887264"
+ },
+ {
+  "type": "way",
+  "id": 473873036,
+  "lat": 40.752,
+  "lon": 14.48065,
+  "name": "Tomba delle Ghirlande",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887201"
+ },
+ {
+  "type": "way",
+  "id": 505041124,
+  "lat": 40.75393,
+  "lon": 14.49111,
+  "name": "Tomba di Aesquillia Polla",
+  "name:en": "Tomb of Aesquillia Polla",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887302"
+ },
+ {
+  "type": "way",
+  "id": 503755476,
+  "lat": 40.74929,
+  "lon": 14.49399,
+  "name": "Tomba di Aninia Didime",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503557417,
+  "lat": 40.74881,
+  "lon": 14.49292,
+  "name": "Tomba di Annedia e Lucius Caesius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q127510370"
+ },
+ {
+  "type": "way",
+  "id": 505038030,
+  "lat": 40.75347,
+  "lon": 14.48386,
+  "name": "Tomba di Arellia Tertulla",
+  "name:en": "Tomb of Arellia Tertulla",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887296"
+ },
+ {
+  "type": "way",
+  "id": 503558997,
+  "lat": 40.74882,
+  "lon": 14.49296,
+  "name": "Tomba di Aulus Campius Antiocus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473873011,
+  "lat": 40.75218,
+  "lon": 14.47971,
+  "name": "Tomba di Aulus Umbricius Scaurus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q126684845"
+ },
+ {
+  "type": "way",
+  "id": 473873046,
+  "lat": 40.75178,
+  "lon": 14.48095,
+  "name": "Tomba di Aulus Veius",
+  "historic": "tomb",
+  "wikidata": "Q29887256"
+ },
+ {
+  "type": "way",
+  "id": 504193902,
+  "lat": 40.74942,
+  "lon": 14.49466,
+  "name": "Tomba di Aulus Veius Atticus",
+  "name:en": "Tomb of Aulus Veius Atticus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473872981,
+  "lat": 40.75229,
+  "lon": 14.47932,
+  "name": "Tomba di C. Calventius Quietus",
+  "name:en": "Tomb of Gaius Calventius Quietus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887283"
+ },
+ {
+  "type": "way",
+  "id": 473873007,
+  "lat": 40.75223,
+  "lon": 14.47948,
+  "name": "Tomba di C. Fabius Secundus",
+  "name:en": "Tomb of Caius Fabius Secundus",
+  "historic": "tomb",
+  "wikidata": "Q29887277"
+ },
+ {
+  "type": "way",
+  "id": 505038029,
+  "lat": 40.75341,
+  "lon": 14.48384,
+  "name": "Tomba di Caio Vestorio Prisco",
+  "name:en": "Tomb of Gaius Vestorius Priscus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887294"
+ },
+ {
+  "type": "way",
+  "id": 503558998,
+  "lat": 40.74887,
+  "lon": 14.49312,
+  "name": "Tomba di Castricia Prisca",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 12059984137,
+  "lat": 40.74811,
+  "lon": 14.48988,
+  "name": "Tomba di Cn Clovatius",
+  "historic": "archaeological_site",
+  "wikidata": "Q56258101"
+ },
+ {
+  "type": "way",
+  "id": 473873038,
+  "lat": 40.75199,
+  "lon": 14.4807,
+  "name": "Tomba di Curtius N. F. Spurianus",
+  "historic": "tomb",
+  "wikidata": "Q29887199"
+ },
+ {
+  "type": "way",
+  "id": 503765646,
+  "lat": 40.74973,
+  "lon": 14.495,
+  "name": "Tomba di Derecia Methe",
+  "name:en": "Tomb of Derecia Methe",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503576065,
+  "lat": 40.74897,
+  "lon": 14.49357,
+  "name": "Tomba di Eumachia",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q94592884"
+ },
+ {
+  "type": "way",
+  "id": 504193905,
+  "lat": 40.7495,
+  "lon": 14.49487,
+  "name": "Tomba di Gaius Cuspius Cyrus",
+  "name:en": "Tomb of Gaius Cuspius Cyrus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 504193901,
+  "lat": 40.74941,
+  "lon": 14.49462,
+  "name": "Tomba di Gaius Munatius Faustus (& Navoleia Tyche)",
+  "name:en": "Tomb of Gaius Munatius Faustus (& Navoleia Tyche)",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1301825771,
+  "lat": 40.74795,
+  "lon": 14.49057,
+  "name": "Tomba di Gnaeus Alleius Nigidius Maius",
+  "name:en": "Tomb of Gnaeus Alleius Nigidius Maius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q127510242"
+ },
+ {
+  "type": "way",
+  "id": 504574297,
+  "lat": 40.74891,
+  "lon": 14.49333,
+  "name": "Tomba di Helle",
+  "name:en": "Tomb of Helle",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 504193904,
+  "lat": 40.74948,
+  "lon": 14.49483,
+  "name": "Tomba di Lucius Barbidius Communis",
+  "name:en": "Tomb of Lucius Barbidius Communis",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q127512395"
+ },
+ {
+  "type": "way",
+  "id": 473872984,
+  "lat": 40.75239,
+  "lon": 14.47946,
+  "name": "Tomba di Lucius Caltilius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887220"
+ },
+ {
+  "type": "way",
+  "id": 503576070,
+  "lat": 40.74905,
+  "lon": 14.4938,
+  "name": "Tomba di Lucius Ceius Serapio",
+  "name:en": "Tomb of Lucius Ceius Serapio",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q104539797"
+ },
+ {
+  "type": "way",
+  "id": 503755474,
+  "lat": 40.74927,
+  "lon": 14.4939,
+  "name": "Tomba di Lucius Cellius",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503761651,
+  "lat": 40.74945,
+  "lon": 14.49439,
+  "name": "Tomba di Lucius Publicius Syneros",
+  "name:en": "Tomb of Lucius Publicius Syneros",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473873045,
+  "lat": 40.75177,
+  "lon": 14.481,
+  "name": "Tomba di M. Cerrinius Restitutus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887252"
+ },
+ {
+  "type": "way",
+  "id": 473872985,
+  "lat": 40.75246,
+  "lon": 14.47924,
+  "name": "Tomba di M. Popidius",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473873043,
+  "lat": 40.75179,
+  "lon": 14.48087,
+  "name": "Tomba di M. Porcius",
+  "historic": "tomb",
+  "wikidata": "Q29887258"
+ },
+ {
+  "type": "way",
+  "id": 473873041,
+  "lat": 40.75183,
+  "lon": 14.4808,
+  "name": "Tomba di Mamia",
+  "historic": "tomb",
+  "wikidata": "Q29887260"
+ },
+ {
+  "type": "way",
+  "id": 505043439,
+  "lat": 40.7481,
+  "lon": 14.49035,
+  "name": "Tomba di Marcus Alleius Minius",
+  "name:en": "Tomb of Marcus Alleius Minius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887379"
+ },
+ {
+  "type": "way",
+  "id": 505041127,
+  "lat": 40.75399,
+  "lon": 14.49085,
+  "name": "Tomba di Marcus Obellius Firmus",
+  "name:en": "Tomb of Marcus Obellius Firmus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887310"
+ },
+ {
+  "type": "way",
+  "id": 503576064,
+  "lat": 40.74899,
+  "lon": 14.49343,
+  "name": "Tomba di Marcus Octavius",
+  "name:en": "Tomb of Marcus Octavius",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505043438,
+  "lat": 40.74813,
+  "lon": 14.49032,
+  "name": "Tomba di Marcus Tullius",
+  "name:en": "Tomb of Marcus Tullius",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q127510222"
+ },
+ {
+  "type": "way",
+  "id": 505038028,
+  "lat": 40.75337,
+  "lon": 14.48381,
+  "name": "Tomba di Marcus Veius Marcellus",
+  "name:en": "Tomb of Marcus Veius Marcellus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q104538183"
+ },
+ {
+  "type": "way",
+  "id": 503761655,
+  "lat": 40.74953,
+  "lon": 14.49457,
+  "name": "Tomba di Melissaea",
+  "name:en": "Tomb of Melissaea",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473873008,
+  "lat": 40.75222,
+  "lon": 14.47955,
+  "name": "Tomba di N. Festius Ampliatus",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887275"
+ },
+ {
+  "type": "way",
+  "id": 473872982,
+  "lat": 40.75234,
+  "lon": 14.47921,
+  "name": "Tomba di Naevoleia Tyche",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887287"
+ },
+ {
+  "type": "node",
+  "id": 12057916331,
+  "lat": 40.74808,
+  "lon": 14.49108,
+  "name": "Tomba di Numerius Agrestinus Equitius Pulcher",
+  "name:en": "Tomb of Numerius Agrestinus Equitius Pulcher",
+  "historic": "ruins",
+  "wikidata": "Q127510359"
+ },
+ {
+  "type": "way",
+  "id": 503755480,
+  "lat": 40.74936,
+  "lon": 14.49413,
+  "name": "Tomba di Numerius Alleius Auctus",
+  "name:en": "Tomb of Numerius Alleius Auctus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505051798,
+  "lat": 40.75232,
+  "lon": 14.47927,
+  "name": "Tomba di Numerius Istacidus Helenus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503558999,
+  "lat": 40.7489,
+  "lon": 14.49315,
+  "name": "Tomba di Publius Vesonius Phileros",
+  "name:en": "Tomb of Publius Vesonius Phileros",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q108322786"
+ },
+ {
+  "type": "way",
+  "id": 505038031,
+  "lat": 40.75353,
+  "lon": 14.48382,
+  "name": "Tomba di Septumia",
+  "name:en": "Tomb of Septumia",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887298"
+ },
+ {
+  "type": "way",
+  "id": 503761656,
+  "lat": 40.74958,
+  "lon": 14.49459,
+  "name": "Tomba di Sepunius Sandilianus",
+  "name:en": "Tomb of Lucius Sepunius Sandilianus",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503576061,
+  "lat": 40.74892,
+  "lon": 14.49324,
+  "name": "Tomba di Stallia Haphe (& Bebrix)",
+  "name:en": "Tomb of Stallia Haphe (& Bebrix)",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 504193897,
+  "lat": 40.74918,
+  "lon": 14.49414,
+  "name": "Tomba di Veia Barchilla",
+  "name:en": "Tomb of Veia Barchilla",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q127510423"
+ },
+ {
+  "type": "way",
+  "id": 503755473,
+  "lat": 40.74926,
+  "lon": 14.49386,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503755475,
+  "lat": 40.74929,
+  "lon": 14.49394,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503755477,
+  "lat": 40.74932,
+  "lon": 14.49401,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503755478,
+  "lat": 40.74933,
+  "lon": 14.49405,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503755479,
+  "lat": 40.74934,
+  "lon": 14.4941,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503761648,
+  "lat": 40.7494,
+  "lon": 14.49424,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503761652,
+  "lat": 40.74946,
+  "lon": 14.49442,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes",
+  "description": "Collapsed in February 2014 & has since been reconstructed."
+ },
+ {
+  "type": "way",
+  "id": 503761653,
+  "lat": 40.74948,
+  "lon": 14.49446,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503761654,
+  "lat": 40.7495,
+  "lon": 14.4945,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503765640,
+  "lat": 40.74964,
+  "lon": 14.4948,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503765641,
+  "lat": 40.74964,
+  "lon": 14.49484,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503765643,
+  "lat": 40.74962,
+  "lon": 14.49477,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503765644,
+  "lat": 40.74961,
+  "lon": 14.49474,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503765649,
+  "lat": 40.7497,
+  "lon": 14.49495,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes",
+  "description": "Hidden under modern ramp."
+ },
+ {
+  "type": "way",
+  "id": 503765650,
+  "lat": 40.74969,
+  "lon": 14.49491,
+  "name": "Tomba sconosciuta",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 503761650,
+  "lat": 40.74942,
+  "lon": 14.49433,
+  "name": "Tomba sconosciuta P.XXIV.2.20",
+  "ref": "P.XXIV.2.20",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 473873039,
+  "lat": 40.7519,
+  "lon": 14.48104,
+  "name": "Tomba senza nome",
+  "ref": "HGE01",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505054342,
+  "lat": 40.75192,
+  "lon": 14.48086,
+  "name": "Tomba senza nome",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505054345,
+  "lat": 40.75202,
+  "lon": 14.48061,
+  "name": "Tomba senza nome",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505054347,
+  "lat": 40.75207,
+  "lon": 14.48051,
+  "name": "Tomba senza nome",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 505047447,
+  "lat": 40.75169,
+  "lon": 14.48079,
+  "name": "Tombs of the Buccii & Melissaei",
+  "historic": "tomb",
+  "building": "yes",
+  "wikidata": "Q29887268"
+ },
+ {
+  "type": "way",
+  "id": 506036765,
+  "lat": 40.74984,
+  "lon": 14.49643,
+  "name": "Tombs of the Calventii",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 193055552,
+  "lat": 40.75275,
+  "lon": 14.48286,
+  "name": "Torre di Mercurio XI",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "wikidata": "Q104532054"
+ },
+ {
+  "type": "way",
+  "id": 732466818,
+  "lat": 40.74815,
+  "lon": 14.48751,
+  "name": "Torre I",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 192888892,
+  "lat": 40.74893,
+  "lon": 14.49243,
+  "name": "Torre II",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 192888893,
+  "lat": 40.74995,
+  "lon": 14.49439,
+  "name": "Torre III",
+  "historic": "archaeological_site"
+ },
+ {
+  "type": "way",
+  "id": 29017559,
+  "lat": 40.75046,
+  "lon": 14.49525,
+  "name": "Torre IV",
+  "historic": "archaeological_site",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 193055547,
+  "lat": 40.7542,
+  "lon": 14.48667,
+  "name": "Torre IX",
+  "historic": "archaeological_site",
+  "wikidata": "Q134944137"
+ },
+ {
+  "type": "way",
+  "id": 28916979,
+  "lat": 40.75099,
+  "lon": 14.49609,
+  "name": "Torre V",
+  "historic": "archaeological_site",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 59562188,
+  "lat": 40.75195,
+  "lon": 14.49538,
+  "name": "Torre VI",
+  "historic": "archaeological_site",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 193055548,
+  "lat": 40.75345,
+  "lon": 14.49289,
+  "name": "Torre VII",
+  "historic": "archaeological_site",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 193055549,
+  "lat": 40.75407,
+  "lon": 14.4889,
+  "name": "Torre VIII",
+  "historic": "archaeological_site",
+  "archaeological_site": "tower"
+ },
+ {
+  "type": "way",
+  "id": 193055550,
+  "lat": 40.75315,
+  "lon": 14.48364,
+  "name": "Torre X",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "fortification"
+ },
+ {
+  "type": "way",
+  "id": 193055551,
+  "lat": 40.75236,
+  "lon": 14.48211,
+  "name": "Torre XII",
+  "historic": "archaeological_site",
+  "building": "yes",
+  "archaeological_site": "fortification",
+  "wikidata": "Q141819486"
+ },
+ {
+  "type": "way",
+  "id": 473872986,
+  "lat": 40.75235,
+  "lon": 14.47911,
+  "name": "Triclinio funebre di Vibrius Saturninus",
+  "historic": "tomb",
+  "wikidata": "Q56258919"
+ },
+ {
+  "type": "way",
+  "id": 505054346,
+  "lat": 40.75204,
+  "lon": 14.48056,
+  "name": "Unknown tomb",
+  "historic": "tomb",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 1194160594,
+  "lat": 40.75099,
+  "lon": 14.48441,
+  "name": "Unnamed house VI.10.14",
+  "historic": "archaeological_site",
+  "wikidata": "Q27686316"
+ },
+ {
+  "type": "node",
+  "id": 10782432906,
+  "lat": 40.74879,
+  "lon": 14.49813,
+  "name": "V&V Suite & Breakfast",
+  "tourism": "guest_house"
+ },
+ {
+  "type": "node",
+  "id": 11939526208,
+  "lat": 40.74885,
+  "lon": 14.49459,
+  "name": "Varnelli",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 12585833563,
+  "lat": 40.75172,
+  "lon": 14.49291,
+  "name": "Venere Anadiomene",
+  "name:en": "Venus Anadyomenes",
+  "tourism": "artwork",
+  "wikidata": "Q125810153"
+ },
+ {
+  "type": "node",
+  "id": 11939526207,
+  "lat": 40.74758,
+  "lon": 14.49039,
+  "name": "Ventuno Grammi",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "node",
+  "id": 4980225021,
+  "lat": 40.74714,
+  "lon": 14.48245,
+  "name": "Vesuvio",
+  "name:it": "Vesuvio",
+  "amenity": "restaurant"
+ },
+ {
+  "type": "way",
+  "id": 1230956516,
+  "lat": 40.75372,
+  "lon": 14.47753,
+  "name": "Villa dei Misteri",
+  "name:en": "Villa of the Mysteries",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "archaeological_site": "roman_villa",
+  "wikidata": "Q1241298",
+  "wikipedia": "it:Villa dei Misteri"
+ },
+ {
+  "type": "node",
+  "id": 319120209,
+  "lat": 40.75239,
+  "lon": 14.47865,
+  "name": "Villa di Diomede",
+  "historic": "archaeological_site",
+  "tourism": "attraction",
+  "wikidata": "Q2525951",
+  "wikipedia": "it:Villa of Diomedes"
+ },
+ {
+  "type": "way",
+  "id": 450417834,
+  "lat": 40.75227,
+  "lon": 14.47712,
+  "name": "Villa Diomede",
+  "tourism": "hotel",
+  "building": "yes"
+ },
+ {
+  "type": "way",
+  "id": 450418241,
+  "lat": 40.75226,
+  "lon": 14.47677,
+  "name": "Villa Franca",
+  "tourism": "hotel",
+  "building": "yes"
+ },
+ {
+  "type": "node",
+  "id": 11887260993,
+  "lat": 40.75114,
+  "lon": 14.47755,
+  "name": "Villa Porpora",
+  "tourism": "hotel"
+ },
+ {
+  "type": "way",
+  "id": 95164035,
+  "lat": 40.7499,
+  "lon": 14.48004,
+  "name": "Zeus",
+  "tourism": "camp_site"
+ },
+ {
+  "type": "node",
+  "id": 5882469635,
+  "lat": 40.74948,
+  "lon": 14.49799,
+  "name": "Zì Caterina",
+  "amenity": "restaurant"
+ }
+]
