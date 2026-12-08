@@ -1,10 +1,10 @@
 // A Piedi service worker: makes the app installable and keeps the plan usable offline.
 // App files: network first (so updates show up), cache as fallback.
 // Map tiles are not cached here (OpenStreetMap's tile policy discourages offline caching).
-const CACHE = "apiedi-v2";
+const CACHE = "apiedi-v3";
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
-  "./cities/rome.js", "./cities/naples.js",
+  "./cities/rome.js", "./cities/naples.js", "./cities/pompeii.js",
   "./icons/icon-192.png", "./icons/icon-512.png",
   "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js",
   "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"

@@ -97,6 +97,20 @@ ol{list-style:none;margin:0;padding:0}
 .city small{font:400 .78rem var(--body);color:var(--muted)}
 .city[aria-current="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .drawer .close{align-self:flex-end;margin-top:auto;font:600 .85rem var(--body);padding:.5rem .9rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.links button.listen{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:1500;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+.player .t{flex:1;min-width:0;font-size:.8rem;color:var(--muted)}
+.player .t b{display:block;color:var(--ink);font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player button{height:44px;min-width:48px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 .85rem var(--body);cursor:pointer}
+.player button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+body.hasplayer .wrap{padding-bottom:96px}
+.guidec a.on{background:var(--accent)!important;color:var(--accent-ink)!important}
+.me{width:18px;height:18px;border-radius:50%;background:#1f6f8b;border:3px solid #fff;box-shadow:0 0 0 6px rgba(31,111,139,.25)}
+.mk.end,.hm.end{background:var(--muted)}
+.drawer select{width:100%;font:500 .95rem var(--body);padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.drawer .row{display:flex;gap:8px}.drawer .row>*{flex:1}
+.drawer .test{font:600 .85rem var(--body);padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ahint{font-size:.72rem;color:var(--muted);margin:2px 4px 0}
 </style></head>
 <body>
 <div class="wrap">
@@ -112,16 +126,19 @@ ol{list-style:none;margin:0;padding:0}
 <section id="listView" hidden></section>
 <div class="notes">
 <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The H is your base; the dotted line is the route, in order, door to door. Colours mark the five stretches of the day. “Walk here” and “Walk home” open Google Maps walking directions from where you are. Distances and times are rough.</p>
-<p>“Free” describes what the stop costs from the street. Ticket rules and fees change, so check locally. Churches ask for covered shoulders and knees, and many close for a few hours around midday, so you may need to come back to one or two.</p>
+<p id="note2"></p>
 </div></div>
 <div class="scrim" id="scrim" hidden></div>
-<nav class="drawer" id="drawer" aria-label="Cities" hidden><h2>A Piedi</h2><div class="lbl">Your cities</div><div id="cityList"></div><button class="close" id="closeD">Close</button></nav>
+<nav class="drawer" id="drawer" aria-label="Cities" hidden><h2>A Piedi</h2><div class="lbl">Your cities</div><div id="cityList"></div><div class="lbl">Audio guide voice</div><select id="voiceSel" aria-label="Voice"></select><div class="row"><select id="rateSel" aria-label="Speed"><option value="0.9">Slower</option><option value="1">Normal speed</option><option value="1.1">Faster</option></select><button class="test" id="testV">Test</button></div><p class="ahint">Voices come from your phone. On Android, Google voices sound best: Settings → Text-to-speech.</p><button class="close" id="closeD">Close</button></nav>
+<div class="player" id="player" hidden role="region" aria-label="Audio guide"><div class="t" id="ptext"></div><button id="pPause" class="pri">Pause</button><button id="pStop">Stop</button></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="cities/rome.js"></script>
 <script src="cities/naples.js"></script>
+<script src="cities/pompeii.js"></script>
 <script>
 {
-const ORDER=["rome","naples"];
+const ORDER=["rome","naples","pompeii"];
+const NOTE2="“Free” describes what the stop costs from the street. Ticket rules and fees change, so check locally. Churches ask for covered shoulders and knees, and many close for a few hours around midday, so you may need to come back to one or two.";
 const CITIES=ORDER.map(id=>window.CITIES&&window.CITIES[id]).filter(Boolean);
 const zc=z=>`var(--z${z})`;
 const $=id=>document.getElementById(id);
@@ -142,6 +159,8 @@ const map=L.map("map",{zoomSnap:.5}).setView([41.9,12.5],14);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
 const FitC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomUtil.create("div","leaflet-bar"),a=L.DomUtil.create("a","fitc",d);a.href="#";a.textContent="ALL";a.title="Fit all stops";a.setAttribute("role","button");L.DomEvent.on(a,"click",e=>{L.DomEvent.preventDefault(e);fitTo(P.filter(vis))});L.DomEvent.disableClickPropagation(d);return d}});
 map.addControl(new FitC());
+const GuideC=L.Control.extend({options:{position:"topleft"},onAdd(){const d=L.DomUtil.create("div","leaflet-bar guidec"),a=L.DomUtil.create("a","fitc",d);a.href="#";a.id="guideBtn";a.textContent="GUIDE";a.title="Guide mode: play audio when you reach a stop";a.setAttribute("role","button");a.setAttribute("aria-pressed","false");L.DomEvent.on(a,"click",e=>{L.DomEvent.preventDefault(e);setGuide(!guide.on)});L.DomEvent.disableClickPropagation(d);return d}});
+map.addControl(new GuideC());
 const layer=L.layerGroup().addTo(map);
 let lines={},marks=[];
 map.on("dragstart",()=>touched=true);
@@ -153,13 +172,16 @@ function loadCity(id){
  try{seen=JSON.parse(store.get("apiedi-seen-"+C.id)||(C.id==="rome"?store.get("ro-seen-v2"):null)||"{}")||{}}catch(e){seen={}}
  // old Rome storage was keyed by index of a different stop list; only trust name keys
  for(const k in seen)if(!isNaN(+k))delete seen[k];
- document.title=C.title;$("title").textContent=C.title;$("sub").textContent=C.sub;
+ stopAudio();guide.done=new Set();guide.me=null;
+ document.title=C.title;$("title").textContent=C.title;$("sub").textContent=C.sub;$("note2").textContent=C.note||NOTE2;
  store.set("apiedi-city",C.id);
  if(location.hash.slice(1)!==C.id)history.replaceState(null,"","#"+C.id);
  layer.clearLayers();lines={};
  Z.forEach(z=>lines[z.id]=L.polyline([],{className:"zl-"+z.id,weight:3,dashArray:"1 7",lineCap:"round",interactive:false}).addTo(layer));
  marks=P.map(p=>{const m=L.marker([p.lat,p.lon],{keyboard:true,title:p.n});m.on("click",()=>{touched=true;sel=p.i;renderCard();draw()});return m});
  L.marker([HOME.lat,HOME.lon],{title:HOME.n,zIndexOffset:2000,icon:L.divIcon({className:"",iconSize:[30,30],iconAnchor:[15,15],html:`<div class="hm">${esc(HOME.k||"H")}</div>`})}).bindPopup(`<b>${esc(HOME.n)}</b><br>${esc(HOME.a)}<br>The loop starts and ends here.`).addTo(layer);
+ if(C.end)L.marker([C.end.lat,C.end.lon],{title:C.end.n,zIndexOffset:2000,icon:L.divIcon({className:"",iconSize:[34,30],iconAnchor:[17,15],html:`<div class="hm end" style="width:34px;font-size:11px">${esc(C.end.k||"END")}</div>`})}).bindPopup(`<b>${esc(C.end.n)}</b><br>The route ends here.`).addTo(layer);
+ if(guide.pos)guide.me=L.marker([guide.pos.lat,guide.pos.lon],{interactive:false,zIndexOffset:3000,icon:L.divIcon({className:"",iconSize:[18,18],iconAnchor:[9,9],html:'<div class="me"></div>'})}).addTo(layer);
  renderMenu();renderChips();renderList();renderCard();draw();map.invalidateSize();fitTo(P);
 }
 const isSeen=p=>!!seen[p.n];
@@ -168,10 +190,10 @@ function icon(p){const on=p.i===sel,sn=isSeen(p),r=on?30:24;
 function draw(){
  const hm=[HOME.lat,HOME.lon],onlyZone=filter.length===1;
  Z.forEach((z,zi)=>{const l=P.filter(p=>p.z===z.id&&vis(p)).map(p=>[p.lat,p.lon]);if(!l.length){lines[z.id].setLatLngs([]);return}
-  if(zi===0)l.unshift(hm);if(zi===Z.length-1)l.push(hm);else if(!onlyZone){const lastI=P.filter(q=>q.z===z.id).pop().i,nx=P.find(p=>p.i>lastI&&vis(p));if(nx)l.push([nx.lat,nx.lon])}
+  if(zi===0)l.unshift(hm);if(zi===Z.length-1)l.push(C.end?[C.end.lat,C.end.lon]:hm);else if(!onlyZone){const lastI=P.filter(q=>q.z===z.id).pop().i,nx=P.find(p=>p.i>lastI&&vis(p));if(nx)l.push([nx.lat,nx.lon])}
   lines[z.id].setLatLngs(l)});
  P.forEach(p=>{const m=marks[p.i];if(vis(p)){m.setIcon(icon(p));m.setZIndexOffset(p.i===sel?1000:0);if(!layer.hasLayer(m))m.addTo(layer)}else if(layer.hasLayer(m))layer.removeLayer(m)})}
-function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds([...l,HOME].map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
+function fitTo(l){if(!l.length)return;map.fitBounds(L.latLngBounds([...l,HOME,...(C.end?[C.end]:[])].map(p=>[p.lat,p.lon])),{padding:[36,36],maxZoom:17})}
 
 // menu
 function renderMenu(){
@@ -192,9 +214,9 @@ $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)
 function renderCard(){
  const p=P[sel],z=Z.find(z=>z.id===p.z),zl=P.filter(q=>q.z===p.z),first=zl[0]===p,last=zl[zl.length-1]===p;
  $("card").innerHTML=`<div class="eyebrow"><span class="dot" style="background:${zc(p.z)}"></span>${esc(z.n)} · Stop ${p.no}${p.must?' · <span style="color:var(--accent)">★ Essential</span>':""}</div>
- <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p>${last&&z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}
- <div class="links"><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
- $("seenB").onclick=()=>toggle(p);$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
+ <h2>${esc(p.n)}</h2>${first?`<p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>`:""}<p>${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p>${last&&z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}
+ <div class="links"><button id="listenB" class="listen">${cur&&cur.p.n===p.n?"■ Stop audio":"▶ Listen"}${p.au?"":" (short)"}</button><a class="primary" href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gHome()}" target="_blank" rel="noopener">Walk home</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a><a href="${gMap(p)}" target="_blank" rel="noopener">Google</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><button id="seenB" class="${isSeen(p)?"isseen":""}">${isSeen(p)?"✓ Seen":"Mark seen"}</button><span class="sp"></span><button id="prevB" aria-label="Previous stop">←</button><button id="nextB" aria-label="Next stop">→</button></div>`;
+ $("seenB").onclick=()=>toggle(p);$("listenB").onclick=()=>{if(cur&&cur.p.n===p.n)stopAudio();else speak(p)};$("prevB").onclick=()=>step(-1);$("nextB").onclick=()=>step(1)}
 function step(d){touched=true;let i=sel;do{i+=d}while(d&&i>=0&&i<P.length&&!vis(P[i]));if(i<0||i>=P.length)return;sel=i;map.setView([P[i].lat,P[i].lon],Math.max(map.getZoom(),16));renderCard();draw()}
 function toggle(p){if(seen[p.n])delete seen[p.n];else seen[p.n]=1;save();renderCard();renderList();draw()}
 
@@ -205,16 +227,60 @@ function renderList(){
  Z.forEach(z=>{const l=P.filter(p=>p.z===z.id&&vis(p));if(!l.length)return;
   const done=l.filter(isSeen).length;
   o+=`<section class="zone" style="--zc:${zc(z.id)}"><header><h3>${esc(z.n)}</h3><span class="meta">${esc(z.k)} · ${done}/${l.length} seen</span></header><p class="intro">${esc(z.i)}</p><p class="leg"><b>Getting here:</b> ${esc(z.go)}</p>${z.bk?`<p class="leg"><b>Home:</b> ${esc(z.bk)}</p>`:""}<ol>`;
-  l.forEach(p=>{const sn=isSeen(p);o+=`<li class="poi${sn?" seen":""}"><span class="num">${sn?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>Free:</b> ${esc(p.f)}</p><div class="acts"><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${sn?"checked":""}>Seen</label></li>`});
+  l.forEach(p=>{const sn=isSeen(p);o+=`<li class="poi${sn?" seen":""}"><span class="num">${sn?"✓":p.no}</span><div><p class="name">${esc(p.n)}${p.must?'<span class="star">★</span>':""}</p><p class="desc">${esc(p.d)}</p><p class="free"><b>${esc(C.fLabel||"Free")}:</b> ${esc(p.f)}</p><div class="acts"><button data-listen="${p.i}">▶ Listen</button><button data-show="${p.i}">Show on map</button><a href="${gRoute(p)}" target="_blank" rel="noopener">Walk here</a><a href="${gOsm(p)}" target="_blank" rel="noopener">OSM</a><a href="${gPic(p)}" target="_blank" rel="noopener">Photos</a></div></div><label class="seenbox"><input type="checkbox" data-seen="${p.i}" ${sn?"checked":""}>Seen</label></li>`});
   o+=`</ol></section>`});
  Lv.innerHTML=o}
-Lv.addEventListener("click",e=>{const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});
+Lv.addEventListener("click",e=>{const a=e.target.closest("[data-listen]");if(a){speak(P[+a.dataset.listen]);return}const b=e.target.closest("[data-show]");if(b){sel=+b.dataset.show;setTab("map");window.scrollTo({top:0});step(0)}});
 Lv.addEventListener("change",e=>{const c=e.target.closest("[data-seen]");if(c)toggle(P[+c.dataset.seen])});
 
 // tabs
 function setTab(t){const m=t==="map";$("mapView").hidden=!m;Lv.hidden=m;$("tabMap").setAttribute("aria-pressed",m);$("tabList").setAttribute("aria-pressed",!m);store.set("ro-tab",t);if(m)setTimeout(()=>map.invalidateSize(),0)}
 $("tabMap").onclick=()=>setTab("map");$("tabList").onclick=()=>setTab("list");
 
+// ---------- audio guide (speech synthesis) ----------
+const synth=window.speechSynthesis||null;let voices=[],cur=null;
+const prefVoice=()=>store.get("apiedi-voice")||"",prefRate=()=>+(store.get("apiedi-rate")||1);
+function loadVoices(){if(!synth)return;voices=synth.getVoices().filter(v=>/^en/i.test(v.lang));renderVoiceOpts()}
+function vScore(v){return(/google|natural|enhanced|premium|neural/i.test(v.name)?4:0)+(/en[-_]GB/i.test(v.lang)?2:/en[-_]US/i.test(v.lang)?1:0)}
+function pickVoice(){if(!voices.length)return null;return voices.find(v=>v.name===prefVoice())||[...voices].sort((a,b)=>vScore(b)-vScore(a))[0]}
+function renderVoiceOpts(){const sel=$("voiceSel");if(!sel)return;const best=pickVoice();sel.innerHTML=voices.length?[...voices].sort((a,b)=>vScore(b)-vScore(a)).map(v=>`<option value="${esc(v.name)}"${best&&v.name===best.name?" selected":""}>${esc(v.name)} (${esc(v.lang)})</option>`).join(""):'<option value="">Default voice</option>';$("rateSel").value=String(prefRate())}
+if(synth){loadVoices();synth.onvoiceschanged=loadVoices}
+$("voiceSel").onchange=e=>store.set("apiedi-voice",e.target.value);
+$("rateSel").onchange=e=>store.set("apiedi-rate",e.target.value);
+$("testV").onclick=()=>sayRaw("This is your audio guide. Enjoy the walk.");
+const scriptFor=p=>p.au||`${p.n}. ${p.d}`;
+const chunksOf=t=>(t.match(/[^.!?]+[.!?]+[”’"]?\s*|[^.!?]+$/g)||[t]).map(x=>x.trim()).filter(Boolean);
+function mkUtt(text){const u=new SpeechSynthesisUtterance(text),v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-GB";u.rate=prefRate();return u}
+function sayRaw(t){if(!synth)return noSpeech();stopAudio();synth.speak(mkUtt(t))}
+function noSpeech(){$("ptext").innerHTML="<b>Audio not available</b>This browser has no speech engine.";$("player").hidden=false;document.body.classList.add("hasplayer")}
+function speak(p){if(!synth)return noSpeech();stopAudio();cur={p,ch:chunksOf(scriptFor(p)),i:0,paused:false,city:C.id};sayNext();renderCard()}
+function sayNext(){if(!cur)return;if(cur.i>=cur.ch.length){const done=cur;cur=null;if(done.city===C.id&&!seen[done.p.n]){seen[done.p.n]=1;save();renderList();draw()}renderPlayer();renderCard();return}
+ const tok=cur,u=mkUtt(cur.ch[cur.i]);u.onend=()=>{if(cur!==tok||tok.paused)return;tok.i++;sayNext()};u.onerror=e=>{if(cur!==tok||tok.paused||e.error==="interrupted"||e.error==="canceled")return;tok.i++;sayNext()};synth.speak(u);renderPlayer()}
+function pauseAudio(){if(!cur)return;if(cur.paused){cur.paused=false;sayNext()}else{cur.paused=true;synth.cancel();renderPlayer()}}
+function stopAudio(){const had=!!cur;cur=null;if(synth)synth.cancel();renderPlayer();if(had&&P)renderCard()}
+$("pPause").onclick=pauseAudio;$("pStop").onclick=()=>{if(cur)stopAudio();else setGuide(false)};
+function renderPlayer(){const show=!!cur||guide.on;$("player").hidden=!show;document.body.classList.toggle("hasplayer",show);if(!show)return;
+ $("pPause").hidden=!cur;$("pStop").textContent=cur?"Stop":"Guide off";
+ if(cur){$("ptext").innerHTML=`<b>${esc(cur.p.no+". "+cur.p.n)}</b>${cur.paused?"Paused":"Playing"} · ${Math.min(cur.i+1,cur.ch.length)}/${cur.ch.length}`;$("pPause").textContent=cur.paused?"Resume":"Pause"}
+ else{const n=guide.near;$("ptext").innerHTML=`<b>Guide on</b>${guide.pos?(n?`Nearest: ${esc(n.p.n)} · ${Math.round(n.d)} m${guide.acc>60?" · weak GPS":""}`:""):"Waiting for your location…"}`}}
+// ---------- guide mode (GPS) ----------
+const guide={on:false,watch:null,pos:null,acc:0,me:null,lock:null,near:null,done:new Set(),centered:false};
+const metres=(a,b)=>{const kx=Math.cos(a.lat*Math.PI/180)*111320;return Math.hypot((a.lon-b.lon)*kx,(a.lat-b.lat)*110540)};
+async function wake(){try{if(guide.on&&"wakeLock" in navigator&&document.visibilityState==="visible")guide.lock=await navigator.wakeLock.request("screen")}catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(guide.on&&document.visibilityState==="visible")wake()});
+function setGuide(on){if(on&&!navigator.geolocation){alertBar("This browser cannot share your location.");return}
+ guide.on=on;const b=$("guideBtn");if(b){b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)}
+ if(on){guide.centered=false;guide.watch=navigator.geolocation.watchPosition(onPos,onGeoErr,{enableHighAccuracy:true,maximumAge:5000,timeout:30000});wake();if(synth)sayRaw("Guide on. Your story starts as you reach each stop.")}
+ else{if(guide.watch!=null)navigator.geolocation.clearWatch(guide.watch);guide.watch=null;try{guide.lock&&guide.lock.release()}catch(e){}guide.lock=null;if(guide.me){layer.removeLayer(guide.me);guide.me=null}guide.pos=null;stopAudio()}
+ renderPlayer()}
+function alertBar(t){$("player").hidden=false;document.body.classList.add("hasplayer");$("pPause").hidden=true;$("ptext").innerHTML=`<b>Guide</b>${esc(t)}`}
+function onGeoErr(e){if(e.code===1){setGuide(false);alertBar("Location permission was refused. Allow it for this site to use Guide.")}else if(!cur)$("ptext").innerHTML="<b>Guide on</b>Looking for GPS signal…"}
+function onPos(e){const c=e.coords;guide.pos={lat:c.latitude,lon:c.longitude};guide.acc=c.accuracy||0;
+ if(!guide.me)guide.me=L.marker([guide.pos.lat,guide.pos.lon],{interactive:false,zIndexOffset:3000,icon:L.divIcon({className:"",iconSize:[18,18],iconAnchor:[9,9],html:'<div class="me"></div>'})}).addTo(layer);else guide.me.setLatLng([guide.pos.lat,guide.pos.lon]);
+ const ds=P.filter(vis).map(p=>({p,d:metres(guide.pos,p)})).sort((a,b)=>a.d-b.d);guide.near=ds[0]||null;
+ if(!guide.centered&&guide.near&&guide.near.d<3000){guide.centered=true;touched=true;map.setView([guide.pos.lat,guide.pos.lon],Math.max(map.getZoom(),17))}
+ const R=Math.max(30,Math.min(guide.acc,60)),hit=ds.find(x=>x.d<=R&&!isSeen(x.p)&&!guide.done.has(x.p.n));
+ if(hit&&!cur){guide.done.add(hit.p.n);sel=hit.p.i;draw();speak(hit.p)}else renderPlayer()}
 const start=location.hash.slice(1)||store.get("apiedi-city")||"rome";
 loadCity(start);
 const ro=new ResizeObserver(()=>{map.invalidateSize();if(!touched)fitTo(P.filter(vis))});ro.observe($("map"));
