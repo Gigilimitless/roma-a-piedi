@@ -35,6 +35,7 @@ jobs:
           git add audio
           if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
           git commit -m "Update audio guides"
+          git pull --rebase
           git push
           echo "pushed=1" >> "$GITHUB_OUTPUT"
         id: commit
